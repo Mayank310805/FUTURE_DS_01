@@ -1,0 +1,2201 @@
+order_id,order_date,region,category,product,quantity,unit_price,discount,sales,profit
+SO-00108,2025-01-01,Central,Technology,Router,3,123.72,0.05,352.6,75.22
+SO-00516,2025-01-01,East,Technology,Monitor,8,272.9,0.0,2183.2,518.92
+SO-01674,2025-01-01,West,Technology,Keyboard,8,52.2,0.15,354.96,64.47
+SO-02146,2025-01-01,South,Office Supplies,Paper Ream,8,5.76,0.1,41.47,13.55
+SO-01066,2025-01-02,West,Technology,Printer,6,201.82,0.15,1029.28,210.38
+SO-01211,2025-01-02,West,Furniture,Desk,7,267.61,0.05,1779.61,351.63
+SO-01198,2025-01-02,North,Furniture,Desk,3,325.91,0.0,977.73,145.13
+SO-00203,2025-01-02,West,Furniture,Bookshelf,8,243.66,0.1,1754.35,373.62
+SO-01638,2025-01-02,West,Furniture,Bookshelf,1,229.39,0.05,217.92,41.92
+SO-00464,2025-01-02,Central,Technology,Keyboard,5,56.34,0.0,281.7,53.68
+SO-01521,2025-01-02,Central,Furniture,Table,3,255.56,0.0,766.68,121.53
+SO-00119,2025-01-02,Central,Office Supplies,Paper Ream,5,5.82,0.0,29.1,7.98
+SO-02002,2025-01-03,South,Technology,Laptop,6,1055.81,0.0,6334.86,1768.23
+SO-00438,2025-01-03,West,Furniture,Desk,4,313.41,0.0,1253.64,254.41
+SO-01991,2025-01-03,South,Technology,Keyboard,6,54.92,0.0,329.52,64.82
+SO-00169,2025-01-03,South,Technology,Monitor,4,258.39,0.1,930.2,197.32
+SO-00184,2025-01-03,West,Technology,Printer,5,227.35,0.05,1079.91,315.41
+SO-01153,2025-01-03,Central,Technology,Router,5,132.95,0.0,664.75,163.47
+SO-00769,2025-01-03,Central,Technology,Laptop,1,776.0,0.0,776.0,207.87
+SO-01551,2025-01-04,North,Office Supplies,Stapler,4,12.16,0.05,46.21,14.81
+SO-01267,2025-01-04,West,Furniture,Cabinet,7,248.88,0.05,1655.05,296.84
+SO-00759,2025-01-04,South,Technology,Monitor,1,244.66,0.0,244.66,54.07
+SO-00293,2025-01-05,North,Office Supplies,Notebook,5,8.15,0.0,40.75,14.05
+SO-01636,2025-01-05,North,Office Supplies,Folders,5,5.53,0.15,23.5,7.72
+SO-01272,2025-01-05,West,Technology,Keyboard,5,51.97,0.1,233.87,43.81
+SO-02025,2025-01-05,South,Office Supplies,Paper Ream,1,6.16,0.05,5.85,1.47
+SO-01298,2025-01-05,East,Furniture,Desk,2,297.63,0.1,535.73,94.87
+SO-02122,2025-01-05,East,Technology,Monitor,5,255.07,0.15,1084.05,213.63
+SO-00546,2025-01-06,Central,Office Supplies,Paper Ream,4,6.13,0.1,22.07,6.92
+SO-01043,2025-01-06,Central,Furniture,Cabinet,6,310.84,0.05,1771.79,127.12
+SO-01953,2025-01-06,East,Technology,Monitor,6,233.81,0.0,1402.86,248.53
+SO-01590,2025-01-06,East,Furniture,Table,2,230.47,0.0,460.94,65.22
+SO-00664,2025-01-07,North,Office Supplies,Notebook,1,7.46,0.05,7.09,1.9
+SO-00440,2025-01-07,East,Furniture,Bookshelf,1,200.43,0.0,200.43,30.99
+SO-01454,2025-01-07,South,Furniture,Office Chair,7,188.28,0.0,1317.96,231.23
+SO-01901,2025-01-07,East,Technology,Router,8,118.78,0.1,855.22,171.55
+SO-01709,2025-01-07,West,Technology,Printer,2,195.18,0.0,390.36,79.43
+SO-00684,2025-01-07,South,Office Supplies,Notebook,6,7.0,0.0,42.0,12.03
+SO-00633,2025-01-08,East,Furniture,Desk,1,316.18,0.05,300.37,52.08
+SO-00923,2025-01-08,Central,Technology,Monitor,3,271.98,0.1,734.35,210.73
+SO-00946,2025-01-08,West,Technology,Laptop,6,758.58,0.0,4551.48,756.5
+SO-02011,2025-01-09,North,Technology,Laptop,4,806.39,0.0,3225.56,703.2
+SO-00841,2025-01-09,South,Technology,Monitor,7,278.67,0.0,1950.69,428.13
+SO-01514,2025-01-09,West,Furniture,Desk,5,338.63,0.05,1608.49,201.49
+SO-00793,2025-01-09,East,Office Supplies,Pen Set,4,12.86,0.05,48.87,13.83
+SO-02138,2025-01-09,North,Office Supplies,Pen Set,5,12.09,0.0,60.45,21.2
+SO-01473,2025-01-09,East,Furniture,Desk,6,331.84,0.05,1891.49,277.91
+SO-00476,2025-01-09,North,Furniture,Cabinet,8,258.01,0.0,2064.08,302.61
+SO-01828,2025-01-09,North,Furniture,Cabinet,7,261.3,0.0,1829.1,190.72
+SO-01429,2025-01-09,West,Office Supplies,Stapler,4,11.93,0.0,47.72,15.79
+SO-01118,2025-01-09,Central,Office Supplies,Paper Ream,4,5.56,0.0,22.24,7.7
+SO-00959,2025-01-10,North,Furniture,Table,4,249.43,0.0,997.72,230.91
+SO-00356,2025-01-10,North,Technology,Laptop,4,858.63,0.0,3434.52,334.69
+SO-00414,2025-01-10,East,Office Supplies,Folders,4,4.62,0.1,16.63,6.12
+SO-01995,2025-01-10,East,Technology,Printer,7,175.85,0.05,1169.4,228.73
+SO-00736,2025-01-11,East,Office Supplies,Paper Ream,1,6.0,0.0,6.0,2.05
+SO-02091,2025-01-11,West,Technology,Laptop,2,861.83,0.0,1723.66,308.15
+SO-00878,2025-01-11,West,Furniture,Table,6,244.41,0.05,1393.14,276.93
+SO-00591,2025-01-11,West,Furniture,Table,1,222.6,0.1,200.34,39.75
+SO-01649,2025-01-12,North,Technology,Laptop,1,842.45,0.1,758.2,182.45
+SO-00226,2025-01-12,East,Furniture,Office Chair,5,137.44,0.0,687.2,89.41
+SO-00842,2025-01-12,South,Office Supplies,Notebook,2,8.64,0.0,17.28,6.2
+SO-01004,2025-01-12,West,Office Supplies,Stapler,5,12.73,0.05,60.47,17.18
+SO-01377,2025-01-12,East,Office Supplies,Stapler,7,13.61,0.1,85.74,30.47
+SO-01661,2025-01-13,North,Technology,Monitor,2,292.18,0.15,496.71,115.05
+SO-01129,2025-01-13,South,Technology,Keyboard,8,50.81,0.0,406.48,65.38
+SO-01536,2025-01-13,Central,Furniture,Cabinet,6,254.31,0.0,1525.86,209.16
+SO-01705,2025-01-13,Central,Technology,Laptop,2,836.15,0.0,1672.3,427.31
+SO-00529,2025-01-13,Central,Technology,Laptop,6,831.09,0.1,4487.89,1027.88
+SO-01634,2025-01-13,East,Office Supplies,Folders,1,4.92,0.0,4.92,1.38
+SO-01857,2025-01-14,Central,Furniture,Bookshelf,2,237.68,0.0,475.36,123.92
+SO-01260,2025-01-14,South,Technology,Monitor,1,262.41,0.0,262.41,51.09
+SO-01232,2025-01-14,North,Office Supplies,Stapler,2,13.99,0.0,27.98,9.47
+SO-00349,2025-01-14,East,Office Supplies,Notebook,6,8.18,0.1,44.17,14.55
+SO-00111,2025-01-14,Central,Furniture,Office Chair,6,146.59,0.0,879.54,124.41
+SO-00065,2025-01-14,North,Office Supplies,Folders,2,4.48,0.05,8.51,2.13
+SO-01403,2025-01-14,East,Office Supplies,Pen Set,5,10.72,0.0,53.6,16.46
+SO-01222,2025-01-15,East,Office Supplies,Pen Set,8,12.36,0.0,98.88,32.52
+SO-01560,2025-01-15,East,Office Supplies,Stapler,5,13.83,0.0,69.15,19.34
+SO-01356,2025-01-15,North,Office Supplies,Paper Ream,7,5.8,0.0,40.6,12.64
+SO-00067,2025-01-15,North,Office Supplies,Paper Ream,1,6.65,0.0,6.65,2.09
+SO-00813,2025-01-15,Central,Furniture,Bookshelf,1,225.74,0.0,225.74,41.28
+SO-01877,2025-01-15,Central,Office Supplies,Folders,6,5.02,0.0,30.12,7.84
+SO-00005,2025-01-16,North,Furniture,Bookshelf,6,203.17,0.05,1158.07,184.72
+SO-02077,2025-01-16,West,Furniture,Cabinet,5,254.55,0.0,1272.75,358.33
+SO-00618,2025-01-16,South,Office Supplies,Paper Ream,7,5.97,0.0,41.79,12.89
+SO-00934,2025-01-16,North,Office Supplies,Folders,3,4.68,0.05,13.34,4.09
+SO-01744,2025-01-16,North,Furniture,Cabinet,2,282.34,0.0,564.68,90.16
+SO-00765,2025-01-17,East,Technology,Printer,6,214.21,0.05,1221.0,260.23
+SO-01808,2025-01-17,North,Technology,Router,2,132.26,0.0,264.52,67.22
+SO-01033,2025-01-17,East,Technology,Printer,5,186.42,0.05,885.49,189.72
+SO-00548,2025-01-17,North,Office Supplies,Pen Set,7,11.77,0.05,78.27,28.4
+SO-01571,2025-01-17,Central,Furniture,Bookshelf,6,227.69,0.1,1229.53,130.89
+SO-00802,2025-01-17,West,Furniture,Office Chair,5,201.34,0.0,1006.7,200.53
+SO-01562,2025-01-17,North,Technology,Keyboard,6,56.33,0.1,304.18,75.73
+SO-01597,2025-01-18,South,Technology,Monitor,5,256.6,0.1,1154.7,197.31
+SO-00099,2025-01-18,South,Office Supplies,Pen Set,1,12.03,0.1,10.83,3.47
+SO-00425,2025-01-18,West,Office Supplies,Notebook,5,8.04,0.05,38.19,12.01
+SO-01165,2025-01-18,West,Office Supplies,Folders,4,5.08,0.05,19.3,6.95
+SO-00791,2025-01-18,North,Office Supplies,Folders,8,5.01,0.0,40.08,12.4
+SO-00672,2025-01-18,West,Furniture,Cabinet,3,286.65,0.0,859.95,157.36
+SO-00221,2025-01-18,North,Technology,Keyboard,8,58.06,0.0,464.48,106.94
+SO-00185,2025-01-19,West,Technology,Keyboard,3,50.61,0.0,151.83,32.89
+SO-00192,2025-01-19,North,Technology,Router,1,108.52,0.05,103.09,28.14
+SO-00045,2025-01-19,Central,Office Supplies,Notebook,6,8.29,0.1,44.77,11.89
+SO-00634,2025-01-20,North,Furniture,Table,4,238.1,0.0,952.4,186.64
+SO-01589,2025-01-20,South,Furniture,Office Chair,5,166.98,0.1,751.41,113.67
+SO-00848,2025-01-20,South,Furniture,Table,8,251.76,0.05,1913.38,417.77
+SO-02057,2025-01-20,East,Furniture,Desk,4,296.05,0.0,1184.2,264.18
+SO-00563,2025-01-20,West,Technology,Printer,1,163.02,0.0,163.02,44.97
+SO-00881,2025-01-20,North,Technology,Laptop,2,916.31,0.05,1740.99,259.29
+SO-01172,2025-01-20,East,Furniture,Bookshelf,5,187.62,0.0,938.1,161.18
+SO-00152,2025-01-20,West,Office Supplies,Folders,7,5.65,0.05,37.57,11.84
+SO-01873,2025-01-20,Central,Technology,Monitor,7,243.01,0.0,1701.07,364.42
+SO-00709,2025-01-20,South,Furniture,Table,1,274.45,0.0,274.45,32.95
+SO-01735,2025-01-20,South,Office Supplies,Notebook,7,6.99,0.0,48.93,14.11
+SO-01499,2025-01-21,East,Office Supplies,Pen Set,3,11.94,0.0,35.82,11.18
+SO-01398,2025-01-21,East,Technology,Monitor,3,235.58,0.0,706.74,84.2
+SO-01761,2025-01-21,Central,Furniture,Cabinet,6,285.45,0.1,1541.43,246.24
+SO-00424,2025-01-21,West,Furniture,Office Chair,7,184.35,0.15,1096.88,192.46
+SO-00079,2025-01-21,South,Office Supplies,Folders,5,5.37,0.0,26.85,6.36
+SO-01024,2025-01-22,Central,Furniture,Office Chair,1,163.57,0.0,163.57,27.91
+SO-02131,2025-01-22,West,Technology,Laptop,7,818.58,0.0,5730.06,1536.74
+SO-00624,2025-01-22,East,Furniture,Bookshelf,2,191.12,0.0,382.24,75.53
+SO-01255,2025-01-23,Central,Technology,Laptop,2,816.45,0.0,1632.9,298.47
+SO-01892,2025-01-23,South,Office Supplies,Notebook,7,8.25,0.0,57.75,21.11
+SO-01612,2025-01-23,East,Office Supplies,Paper Ream,4,6.38,0.05,24.24,7.0
+SO-02039,2025-01-23,North,Technology,Laptop,7,913.62,0.1,5755.81,1329.47
+SO-01868,2025-01-23,West,Furniture,Desk,6,368.2,0.0,2209.2,389.07
+SO-00803,2025-01-23,South,Furniture,Cabinet,1,260.27,0.05,247.26,30.99
+SO-00022,2025-01-24,West,Furniture,Desk,1,394.59,0.0,394.59,77.57
+SO-00470,2025-01-24,West,Technology,Printer,4,208.99,0.0,835.96,206.91
+SO-01532,2025-01-24,South,Technology,Router,8,119.27,0.0,954.16,202.37
+SO-02047,2025-01-24,Central,Technology,Laptop,1,979.55,0.0,979.55,156.18
+SO-00835,2025-01-24,West,Technology,Laptop,6,910.68,0.0,5464.08,1270.94
+SO-02184,2025-01-24,East,Office Supplies,Pen Set,8,13.13,0.0,105.04,41.02
+SO-00849,2025-01-24,South,Technology,Printer,5,189.39,0.05,899.6,223.66
+SO-01430,2025-01-24,Central,Technology,Keyboard,6,57.62,0.05,328.43,66.78
+SO-01667,2025-01-25,West,Technology,Monitor,5,289.06,0.1,1300.77,313.98
+SO-01482,2025-01-25,East,Furniture,Cabinet,2,251.92,0.0,503.84,142.57
+SO-00371,2025-01-25,Central,Furniture,Office Chair,7,178.35,0.0,1248.45,304.27
+SO-00406,2025-01-25,West,Office Supplies,Pen Set,8,12.68,0.0,101.44,24.92
+SO-01522,2025-01-25,North,Office Supplies,Folders,4,5.93,0.0,23.72,6.56
+SO-01325,2025-01-25,South,Office Supplies,Notebook,5,8.01,0.0,40.05,13.31
+SO-00964,2025-01-25,West,Office Supplies,Paper Ream,3,5.83,0.05,16.62,4.46
+SO-01036,2025-01-25,South,Office Supplies,Pen Set,4,12.56,0.05,47.73,14.95
+SO-01774,2025-01-25,West,Technology,Laptop,4,848.02,0.0,3392.08,560.08
+SO-01266,2025-01-25,Central,Furniture,Desk,3,346.46,0.0,1039.38,215.38
+SO-00004,2025-01-25,South,Office Supplies,Paper Ream,8,5.79,0.1,41.69,12.34
+SO-00602,2025-01-26,East,Technology,Printer,3,188.57,0.0,565.71,186.45
+SO-01000,2025-01-26,South,Furniture,Cabinet,7,275.14,0.0,1925.98,256.46
+SO-01867,2025-01-26,East,Furniture,Office Chair,4,173.33,0.15,589.32,126.66
+SO-01603,2025-01-26,Central,Technology,Monitor,2,231.47,0.0,462.94,114.29
+SO-00588,2025-01-26,West,Furniture,Office Chair,5,177.14,0.15,752.84,97.21
+SO-00214,2025-01-26,East,Technology,Printer,8,186.14,0.05,1414.66,289.85
+SO-01678,2025-01-26,East,Furniture,Cabinet,3,263.94,0.0,791.82,138.66
+SO-01942,2025-01-26,West,Furniture,Bookshelf,2,234.34,0.0,468.68,83.64
+SO-00352,2025-01-27,North,Technology,Printer,6,189.17,0.0,1135.02,302.63
+SO-01028,2025-01-27,West,Technology,Laptop,5,819.33,0.1,3686.99,997.19
+SO-00603,2025-01-27,North,Technology,Monitor,7,252.75,0.05,1680.79,375.93
+SO-01071,2025-01-27,Central,Furniture,Bookshelf,5,196.72,0.05,934.42,195.96
+SO-00271,2025-01-28,North,Office Supplies,Notebook,5,8.05,0.05,38.24,11.91
+SO-00889,2025-01-28,West,Furniture,Cabinet,5,264.82,0.0,1324.1,283.34
+SO-00360,2025-01-28,West,Office Supplies,Stapler,1,13.45,0.0,13.45,3.69
+SO-01747,2025-01-28,Central,Technology,Monitor,5,282.71,0.0,1413.55,278.92
+SO-00277,2025-01-28,East,Office Supplies,Stapler,1,14.94,0.0,14.94,4.08
+SO-00584,2025-01-29,East,Furniture,Office Chair,3,220.97,0.05,629.76,103.92
+SO-01046,2025-01-29,South,Technology,Printer,4,216.95,0.0,867.8,211.05
+SO-01188,2025-01-29,West,Technology,Router,7,119.57,0.0,836.99,140.58
+SO-01115,2025-01-29,Central,Office Supplies,Notebook,4,8.22,0.0,32.88,10.12
+SO-01958,2025-01-29,West,Technology,Monitor,6,256.23,0.0,1537.38,382.32
+SO-01905,2025-01-29,West,Technology,Printer,5,171.5,0.0,857.5,234.07
+SO-00190,2025-01-29,North,Furniture,Cabinet,2,245.98,0.1,442.76,67.08
+SO-00766,2025-01-29,East,Technology,Router,2,112.0,0.05,212.8,39.54
+SO-00211,2025-01-30,West,Office Supplies,Pen Set,8,11.23,0.05,85.35,27.92
+SO-00611,2025-01-30,South,Furniture,Cabinet,1,226.34,0.0,226.34,62.89
+SO-01273,2025-01-30,East,Furniture,Table,2,219.85,0.05,417.72,86.49
+SO-00142,2025-01-30,North,Furniture,Bookshelf,3,227.63,0.0,682.89,104.45
+SO-00288,2025-01-30,East,Technology,Printer,5,193.34,0.0,966.7,202.67
+SO-01120,2025-01-30,North,Furniture,Desk,8,341.77,0.0,2734.16,515.33
+SO-02012,2025-01-30,South,Technology,Printer,4,220.18,0.0,880.72,170.63
+SO-01008,2025-01-30,North,Technology,Router,4,134.77,0.0,539.08,125.94
+SO-00202,2025-01-31,East,Office Supplies,Folders,1,4.13,0.05,3.92,0.9
+SO-01656,2025-01-31,South,Office Supplies,Paper Ream,1,6.33,0.0,6.33,1.75
+SO-01693,2025-01-31,East,Technology,Printer,1,200.73,0.05,190.69,45.92
+SO-01450,2025-01-31,West,Technology,Monitor,5,269.0,0.15,1143.25,237.0
+SO-02098,2025-01-31,North,Office Supplies,Stapler,8,13.27,0.05,100.85,32.78
+SO-00901,2025-01-31,Central,Office Supplies,Folders,7,4.66,0.0,32.62,9.87
+SO-01982,2025-02-01,South,Technology,Keyboard,7,56.4,0.1,355.32,84.77
+SO-01204,2025-02-01,West,Technology,Printer,1,180.75,0.0,180.75,48.29
+SO-00132,2025-02-02,East,Technology,Monitor,6,268.24,0.05,1528.97,431.87
+SO-00573,2025-02-02,West,Furniture,Office Chair,2,185.8,0.1,334.44,54.45
+SO-00148,2025-02-02,Central,Technology,Keyboard,4,56.36,0.15,191.62,46.68
+SO-00249,2025-02-02,South,Office Supplies,Stapler,3,15.06,0.0,45.18,12.23
+SO-01773,2025-02-02,West,Office Supplies,Stapler,8,12.16,0.0,97.28,26.34
+SO-00615,2025-02-02,West,Furniture,Table,8,219.72,0.0,1757.76,369.5
+SO-01348,2025-02-02,South,Office Supplies,Pen Set,4,8.61,0.05,32.72,10.22
+SO-01966,2025-02-02,Central,Furniture,Bookshelf,3,214.06,0.05,610.07,119.99
+SO-01557,2025-02-02,East,Technology,Router,8,136.64,0.0,1093.12,268.31
+SO-01187,2025-02-02,Central,Technology,Router,3,108.62,0.0,325.86,97.45
+SO-01378,2025-02-02,West,Office Supplies,Stapler,4,14.54,0.05,55.25,15.97
+SO-01080,2025-02-03,West,Furniture,Desk,6,322.36,0.0,1934.16,255.03
+SO-01245,2025-02-03,East,Office Supplies,Folders,2,4.92,0.05,9.35,2.08
+SO-00565,2025-02-03,East,Furniture,Cabinet,2,244.08,0.0,488.16,76.55
+SO-00358,2025-02-04,East,Technology,Keyboard,6,65.02,0.1,351.11,90.88
+SO-00188,2025-02-04,Central,Technology,Laptop,4,832.55,0.0,3330.2,832.57
+SO-00199,2025-02-04,North,Technology,Keyboard,5,58.5,0.0,292.5,59.12
+SO-01895,2025-02-04,East,Technology,Printer,6,182.66,0.05,1041.16,240.88
+SO-01517,2025-02-04,Central,Technology,Laptop,6,915.06,0.0,5490.36,1194.36
+SO-01945,2025-02-05,North,Office Supplies,Notebook,4,7.57,0.05,28.77,9.2
+SO-00262,2025-02-05,Central,Furniture,Cabinet,3,258.14,0.05,735.7,85.4
+SO-00485,2025-02-05,North,Office Supplies,Pen Set,5,13.28,0.05,63.08,17.9
+SO-00508,2025-02-05,North,Office Supplies,Paper Ream,1,6.12,0.0,6.12,2.02
+SO-00312,2025-02-05,North,Furniture,Bookshelf,7,213.89,0.1,1347.51,294.57
+SO-01975,2025-02-05,West,Office Supplies,Paper Ream,5,6.41,0.0,32.05,9.0
+SO-01029,2025-02-05,Central,Office Supplies,Paper Ream,2,5.66,0.05,10.75,3.87
+SO-02183,2025-02-06,South,Furniture,Desk,2,311.47,0.1,560.65,68.72
+SO-01900,2025-02-06,Central,Technology,Router,1,130.04,0.15,110.53,24.06
+SO-00678,2025-02-06,West,Office Supplies,Notebook,3,7.24,0.05,20.63,7.66
+SO-01076,2025-02-06,South,Technology,Printer,8,188.41,0.15,1281.19,341.25
+SO-02067,2025-02-06,West,Technology,Printer,5,176.99,0.05,840.7,208.44
+SO-01456,2025-02-07,East,Technology,Printer,5,174.49,0.0,872.45,183.54
+SO-01531,2025-02-07,West,Office Supplies,Folders,5,5.4,0.0,27.0,8.99
+SO-01075,2025-02-07,West,Furniture,Office Chair,3,186.93,0.1,504.71,79.02
+SO-01653,2025-02-07,North,Office Supplies,Stapler,6,13.81,0.05,78.72,29.89
+SO-01339,2025-02-07,South,Furniture,Office Chair,2,172.9,0.0,345.8,76.21
+SO-01763,2025-02-08,South,Office Supplies,Notebook,5,8.43,0.0,42.15,14.58
+SO-00063,2025-02-08,Central,Office Supplies,Notebook,1,8.49,0.05,8.07,2.58
+SO-00372,2025-02-08,West,Office Supplies,Notebook,1,8.03,0.05,7.63,2.34
+SO-00894,2025-02-08,East,Furniture,Office Chair,8,192.49,0.1,1385.93,75.84
+SO-01041,2025-02-08,East,Technology,Laptop,4,784.35,0.05,2980.53,457.69
+SO-01236,2025-02-08,North,Technology,Printer,3,182.0,0.15,464.1,117.81
+SO-00870,2025-02-08,West,Technology,Keyboard,8,57.17,0.0,457.36,90.02
+SO-01256,2025-02-09,South,Office Supplies,Paper Ream,8,6.06,0.0,48.48,16.05
+SO-00862,2025-02-09,South,Office Supplies,Notebook,6,7.22,0.0,43.32,13.73
+SO-01817,2025-02-09,West,Office Supplies,Folders,1,5.12,0.0,5.12,1.5
+SO-01878,2025-02-09,West,Furniture,Table,8,258.53,0.0,2068.24,320.02
+SO-00983,2025-02-09,Central,Furniture,Desk,5,316.95,0.0,1584.75,332.39
+SO-02048,2025-02-09,East,Technology,Laptop,3,905.31,0.05,2580.13,401.48
+SO-00712,2025-02-10,Central,Office Supplies,Folders,1,4.73,0.05,4.49,1.27
+SO-00461,2025-02-10,North,Furniture,Bookshelf,7,207.78,0.0,1454.46,275.02
+SO-01694,2025-02-10,West,Technology,Monitor,3,247.78,0.15,631.84,126.92
+SO-01334,2025-02-10,South,Technology,Keyboard,2,54.77,0.0,109.54,34.95
+SO-00645,2025-02-11,East,Furniture,Desk,1,338.76,0.05,321.82,45.05
+SO-01156,2025-02-11,Central,Office Supplies,Pen Set,6,12.2,0.1,65.88,16.73
+SO-00962,2025-02-11,North,Office Supplies,Folders,7,4.79,0.1,30.18,8.54
+SO-01863,2025-02-12,West,Technology,Monitor,3,258.48,0.0,775.44,106.48
+SO-01849,2025-02-12,Central,Furniture,Cabinet,4,250.15,0.0,1000.6,172.53
+SO-01548,2025-02-12,North,Technology,Monitor,8,257.37,0.0,2058.96,449.57
+SO-00930,2025-02-12,North,Technology,Router,5,105.76,0.0,528.8,130.36
+SO-02007,2025-02-12,Central,Furniture,Office Chair,1,169.23,0.0,169.23,35.14
+SO-00484,2025-02-13,Central,Technology,Monitor,8,280.16,0.0,2241.28,604.08
+SO-02096,2025-02-13,North,Furniture,Desk,6,292.72,0.0,1756.32,159.28
+SO-01967,2025-02-13,North,Office Supplies,Notebook,8,7.83,0.0,62.64,20.8
+SO-00207,2025-02-13,West,Furniture,Office Chair,2,188.14,0.0,376.28,95.37
+SO-00794,2025-02-13,West,Technology,Printer,8,185.78,0.15,1263.3,340.53
+SO-01155,2025-02-13,East,Technology,Laptop,1,796.07,0.1,716.46,159.88
+SO-01939,2025-02-13,East,Technology,Laptop,6,823.17,0.0,4939.02,1104.36
+SO-01463,2025-02-13,West,Furniture,Cabinet,4,268.06,0.05,1018.63,162.75
+SO-01186,2025-02-14,West,Technology,Printer,4,204.29,0.15,694.59,171.34
+SO-00410,2025-02-14,East,Furniture,Cabinet,4,294.47,0.1,1060.09,161.79
+SO-00338,2025-02-14,South,Technology,Router,5,112.86,0.05,536.08,106.75
+SO-00268,2025-02-14,East,Furniture,Table,4,259.68,0.05,986.78,171.15
+SO-01235,2025-02-15,West,Furniture,Cabinet,8,294.33,0.0,2354.64,354.56
+SO-01755,2025-02-15,West,Furniture,Desk,6,351.34,0.0,2108.04,270.9
+SO-00866,2025-02-15,East,Technology,Router,2,125.86,0.0,251.72,54.94
+SO-01050,2025-02-15,East,Furniture,Office Chair,3,179.99,0.0,539.97,86.61
+SO-00483,2025-02-15,North,Technology,Printer,4,182.06,0.0,728.24,146.5
+SO-01784,2025-02-15,West,Furniture,Cabinet,4,258.41,0.05,981.96,111.63
+SO-02059,2025-02-16,East,Technology,Printer,3,182.59,0.0,547.77,122.37
+SO-02055,2025-02-16,Central,Office Supplies,Folders,4,5.03,0.0,20.12,7.12
+SO-01979,2025-02-17,South,Furniture,Desk,7,334.65,0.1,2108.29,360.1
+SO-01114,2025-02-17,South,Technology,Router,7,121.87,0.0,853.09,148.62
+SO-00535,2025-02-17,West,Furniture,Desk,2,322.95,0.05,613.6,133.63
+SO-01123,2025-02-17,North,Technology,Monitor,5,288.83,0.15,1227.53,291.88
+SO-00479,2025-02-17,West,Furniture,Desk,6,307.85,0.0,1847.1,282.84
+SO-01689,2025-02-18,South,Technology,Router,2,111.09,0.0,222.18,39.69
+SO-00073,2025-02-18,South,Technology,Printer,1,195.06,0.0,195.06,42.71
+SO-00641,2025-02-18,North,Technology,Printer,8,163.18,0.0,1305.44,315.93
+SO-00610,2025-02-18,South,Technology,Keyboard,4,62.88,0.15,213.79,41.59
+SO-00977,2025-02-18,West,Technology,Laptop,1,838.37,0.05,796.45,133.27
+SO-00732,2025-02-19,North,Office Supplies,Paper Ream,6,6.07,0.0,36.42,11.69
+SO-00622,2025-02-19,North,Furniture,Table,7,272.66,0.0,1908.62,292.53
+SO-00947,2025-02-19,North,Office Supplies,Pen Set,5,11.85,0.0,59.25,16.63
+SO-00343,2025-02-19,South,Office Supplies,Paper Ream,8,6.35,0.0,50.8,13.86
+SO-01353,2025-02-19,East,Technology,Monitor,4,257.92,0.0,1031.68,287.62
+SO-01984,2025-02-19,West,Furniture,Table,8,240.53,0.0,1924.24,446.14
+SO-00298,2025-02-20,North,Furniture,Desk,7,347.43,0.1,2188.81,446.77
+SO-01212,2025-02-20,South,Furniture,Desk,2,286.76,0.0,573.52,76.4
+SO-00903,2025-02-20,West,Technology,Router,7,121.44,0.1,765.07,205.15
+SO-01096,2025-02-20,South,Furniture,Office Chair,1,158.97,0.0,158.97,22.95
+SO-00141,2025-02-20,South,Technology,Keyboard,2,47.5,0.0,95.0,17.73
+SO-00741,2025-02-20,West,Technology,Keyboard,4,64.86,0.05,246.47,32.13
+SO-00306,2025-02-21,West,Furniture,Office Chair,3,170.58,0.0,511.74,96.52
+SO-01386,2025-02-21,West,Furniture,Cabinet,3,269.59,0.0,808.77,133.23
+SO-00902,2025-02-21,North,Office Supplies,Paper Ream,7,5.71,0.0,39.97,15.47
+SO-00715,2025-02-21,North,Office Supplies,Stapler,4,14.5,0.0,58.0,17.74
+SO-02070,2025-02-22,West,Technology,Laptop,8,763.06,0.0,6104.48,1295.18
+SO-01618,2025-02-22,West,Furniture,Cabinet,5,256.24,0.15,1089.02,165.53
+SO-01127,2025-02-23,North,Furniture,Cabinet,8,275.37,0.0,2202.96,443.9
+SO-00488,2025-02-23,West,Technology,Monitor,7,275.58,0.0,1929.06,372.95
+SO-00443,2025-02-23,Central,Technology,Laptop,5,1019.59,0.05,4843.05,888.17
+SO-01957,2025-02-23,West,Technology,Router,1,111.7,0.1,100.53,16.33
+SO-00482,2025-02-23,West,Office Supplies,Folders,7,5.0,0.0,35.0,8.43
+SO-00909,2025-02-23,West,Furniture,Cabinet,8,248.3,0.0,1986.4,277.22
+SO-01268,2025-02-23,West,Technology,Keyboard,4,60.88,0.0,243.52,53.1
+SO-00995,2025-02-24,North,Office Supplies,Notebook,2,7.48,0.0,14.96,5.88
+SO-00117,2025-02-24,North,Office Supplies,Notebook,3,8.1,0.1,21.87,7.46
+SO-00085,2025-02-24,North,Furniture,Table,2,209.94,0.0,419.88,86.28
+SO-02085,2025-02-24,South,Furniture,Bookshelf,2,208.02,0.05,395.24,41.52
+SO-01731,2025-02-24,South,Office Supplies,Stapler,1,12.92,0.0,12.92,5.09
+SO-01329,2025-02-24,South,Furniture,Desk,5,309.43,0.0,1547.15,263.37
+SO-00985,2025-02-25,West,Technology,Laptop,5,855.05,0.05,4061.49,754.17
+SO-00942,2025-02-25,Central,Technology,Keyboard,6,48.35,0.05,275.6,72.37
+SO-00567,2025-02-25,South,Technology,Laptop,2,789.93,0.0,1579.86,414.05
+SO-01370,2025-02-25,South,Furniture,Cabinet,2,285.27,0.0,570.54,94.8
+SO-00526,2025-02-25,North,Technology,Printer,5,192.52,0.0,962.6,209.62
+SO-01887,2025-02-25,North,Furniture,Table,6,262.82,0.0,1576.92,280.31
+SO-00965,2025-02-25,West,Office Supplies,Folders,1,5.65,0.0,5.65,1.88
+SO-02009,2025-02-25,East,Office Supplies,Notebook,4,7.89,0.05,29.98,9.49
+SO-00028,2025-02-25,Central,Furniture,Desk,8,324.1,0.05,2463.16,431.68
+SO-01891,2025-02-26,North,Technology,Router,6,107.83,0.0,646.98,100.83
+SO-00177,2025-02-26,East,Technology,Monitor,3,260.06,0.0,780.18,148.24
+SO-01134,2025-02-26,East,Technology,Keyboard,6,49.23,0.0,295.38,70.03
+SO-00276,2025-02-26,West,Furniture,Desk,5,289.89,0.0,1449.45,215.82
+SO-00072,2025-02-27,Central,Furniture,Table,2,246.7,0.0,493.4,127.32
+SO-00186,2025-02-27,East,Office Supplies,Paper Ream,4,6.2,0.0,24.8,6.38
+SO-01845,2025-02-27,South,Office Supplies,Stapler,7,12.52,0.05,83.26,28.4
+SO-00912,2025-02-27,East,Technology,Laptop,3,1021.93,0.05,2912.5,595.18
+SO-01700,2025-02-27,North,Office Supplies,Paper Ream,8,4.62,0.0,36.96,12.45
+SO-02119,2025-02-27,North,Furniture,Office Chair,3,182.08,0.1,491.62,95.14
+SO-01311,2025-02-27,East,Furniture,Office Chair,1,180.4,0.0,180.4,46.35
+SO-00284,2025-02-27,East,Office Supplies,Stapler,7,11.81,0.1,74.4,17.19
+SO-00130,2025-02-28,South,Office Supplies,Stapler,6,12.72,0.0,76.32,22.19
+SO-01923,2025-02-28,North,Furniture,Table,1,242.31,0.05,230.19,25.63
+SO-01768,2025-02-28,West,Furniture,Bookshelf,4,216.67,0.05,823.35,61.19
+SO-02014,2025-02-28,East,Office Supplies,Notebook,8,8.82,0.0,70.56,26.48
+SO-01643,2025-02-28,South,Furniture,Desk,2,338.55,0.05,643.24,120.57
+SO-00827,2025-03-01,South,Technology,Laptop,5,875.8,0.0,4379.0,797.87
+SO-00541,2025-03-01,West,Furniture,Office Chair,3,167.82,0.0,503.46,95.38
+SO-00114,2025-03-01,Central,Technology,Monitor,1,234.71,0.0,234.71,36.96
+SO-02024,2025-03-01,Central,Technology,Laptop,8,853.94,0.0,6831.52,1429.58
+SO-01149,2025-03-02,North,Furniture,Table,1,236.22,0.05,224.41,40.86
+SO-01460,2025-03-02,North,Office Supplies,Stapler,6,13.54,0.0,81.24,26.17
+SO-00669,2025-03-02,East,Furniture,Office Chair,2,185.67,0.05,352.77,58.04
+SO-01699,2025-03-02,South,Furniture,Bookshelf,1,212.34,0.05,201.72,30.8
+SO-02083,2025-03-02,Central,Furniture,Table,3,239.68,0.0,719.04,95.63
+SO-02102,2025-03-02,South,Technology,Keyboard,7,52.44,0.1,330.37,84.55
+SO-00083,2025-03-02,West,Technology,Router,8,111.48,0.05,847.25,231.66
+SO-01743,2025-03-02,North,Furniture,Cabinet,8,244.24,0.0,1953.92,243.94
+SO-01639,2025-03-03,Central,Technology,Printer,6,204.71,0.05,1166.85,269.61
+SO-00176,2025-03-03,West,Office Supplies,Folders,4,5.04,0.1,18.14,5.68
+SO-00273,2025-03-03,West,Furniture,Office Chair,7,201.27,0.0,1408.89,282.15
+SO-00054,2025-03-03,West,Technology,Router,2,125.84,0.05,239.1,30.69
+SO-01281,2025-03-04,South,Technology,Keyboard,2,50.29,0.05,95.55,23.55
+SO-01357,2025-03-04,East,Office Supplies,Stapler,2,13.87,0.1,24.97,7.54
+SO-00359,2025-03-04,North,Technology,Monitor,5,284.23,0.0,1421.15,365.39
+SO-01875,2025-03-04,North,Furniture,Cabinet,1,236.97,0.1,213.27,35.82
+SO-00886,2025-03-04,North,Office Supplies,Folders,1,5.0,0.05,4.75,1.5
+SO-00600,2025-03-05,Central,Technology,Keyboard,3,51.59,0.1,139.29,38.62
+SO-01094,2025-03-05,East,Furniture,Table,5,254.21,0.05,1207.5,185.33
+SO-01964,2025-03-05,West,Furniture,Bookshelf,8,211.76,0.0,1694.08,333.83
+SO-00683,2025-03-05,North,Office Supplies,Stapler,5,11.55,0.05,54.86,19.13
+SO-01824,2025-03-05,West,Office Supplies,Stapler,8,12.53,0.15,85.2,22.89
+SO-00252,2025-03-05,North,Furniture,Desk,2,333.01,0.0,666.02,125.09
+SO-01141,2025-03-06,West,Furniture,Desk,3,315.05,0.0,945.15,184.82
+SO-01345,2025-03-06,South,Furniture,Office Chair,6,182.15,0.0,1092.9,184.29
+SO-01498,2025-03-06,West,Technology,Laptop,6,778.99,0.05,4440.24,784.88
+SO-01654,2025-03-06,North,Office Supplies,Stapler,2,13.58,0.0,27.16,8.57
+SO-01317,2025-03-06,West,Office Supplies,Folders,1,5.37,0.05,5.1,1.54
+SO-00245,2025-03-06,West,Technology,Router,8,121.34,0.1,873.65,163.67
+SO-01811,2025-03-06,North,Furniture,Desk,7,296.6,0.0,2076.2,410.14
+SO-01558,2025-03-07,South,Technology,Monitor,4,254.27,0.0,1017.08,250.35
+SO-00620,2025-03-07,West,Office Supplies,Pen Set,5,13.26,0.0,66.3,24.11
+SO-00782,2025-03-07,Central,Technology,Laptop,5,903.09,0.05,4289.68,952.26
+SO-01286,2025-03-07,Central,Office Supplies,Stapler,3,14.59,0.0,43.77,11.37
+SO-00856,2025-03-07,South,Office Supplies,Paper Ream,5,6.18,0.0,30.9,10.72
+SO-01793,2025-03-08,Central,Office Supplies,Notebook,7,6.86,0.15,40.82,10.83
+SO-01320,2025-03-08,East,Furniture,Cabinet,1,277.69,0.0,277.69,58.31
+SO-01206,2025-03-08,East,Office Supplies,Folders,1,4.64,0.15,3.94,1.13
+SO-01305,2025-03-08,North,Technology,Laptop,3,926.76,0.15,2363.24,516.95
+SO-00879,2025-03-08,Central,Technology,Laptop,4,823.43,0.15,2799.66,603.92
+SO-01467,2025-03-08,South,Furniture,Desk,6,322.78,0.0,1936.68,418.12
+SO-00702,2025-03-09,West,Office Supplies,Folders,8,5.68,0.0,45.44,12.18
+SO-01894,2025-03-09,West,Furniture,Bookshelf,1,210.17,0.0,210.17,49.45
+SO-00613,2025-03-09,East,Furniture,Bookshelf,7,199.06,0.0,1393.42,263.15
+SO-00210,2025-03-09,South,Technology,Keyboard,1,56.19,0.1,50.57,11.96
+SO-02015,2025-03-09,North,Technology,Router,5,124.44,0.05,591.09,109.64
+SO-00724,2025-03-10,West,Office Supplies,Folders,1,5.03,0.0,5.03,1.73
+SO-00421,2025-03-10,East,Technology,Router,8,101.67,0.0,813.36,137.31
+SO-00020,2025-03-10,East,Technology,Keyboard,3,61.44,0.0,184.32,31.79
+SO-00755,2025-03-10,Central,Furniture,Bookshelf,4,234.69,0.05,891.82,139.63
+SO-00658,2025-03-10,West,Furniture,Bookshelf,8,205.68,0.0,1645.44,296.76
+SO-00308,2025-03-10,North,Technology,Router,6,122.29,0.0,733.74,158.82
+SO-00503,2025-03-11,West,Technology,Laptop,1,780.29,0.0,780.29,203.41
+SO-01497,2025-03-11,West,Technology,Keyboard,7,59.21,0.0,414.47,102.34
+SO-00376,2025-03-11,West,Office Supplies,Notebook,6,7.45,0.05,42.46,10.36
+SO-00341,2025-03-11,Central,Furniture,Desk,7,333.0,0.05,2214.45,452.01
+SO-00456,2025-03-12,West,Furniture,Bookshelf,6,241.72,0.05,1377.8,247.94
+SO-01794,2025-03-12,South,Office Supplies,Pen Set,6,11.56,0.05,65.89,24.89
+SO-01970,2025-03-12,West,Office Supplies,Pen Set,3,11.83,0.0,35.49,9.84
+SO-01442,2025-03-12,West,Furniture,Table,5,239.36,0.0,1196.8,225.4
+SO-00370,2025-03-13,South,Office Supplies,Pen Set,5,13.42,0.0,67.1,23.81
+SO-00294,2025-03-13,West,Office Supplies,Folders,5,4.27,0.15,18.15,6.16
+SO-00475,2025-03-13,Central,Office Supplies,Pen Set,6,12.55,0.05,71.54,18.66
+SO-01179,2025-03-13,Central,Furniture,Bookshelf,3,262.36,0.0,787.08,151.91
+SO-01103,2025-03-13,North,Technology,Laptop,4,859.59,0.0,3438.36,835.03
+SO-01263,2025-03-13,West,Office Supplies,Folders,7,5.08,0.0,35.56,14.07
+SO-00880,2025-03-13,West,Office Supplies,Folders,1,5.08,0.05,4.83,1.63
+SO-01095,2025-03-13,East,Office Supplies,Stapler,4,14.78,0.0,59.12,20.89
+SO-01105,2025-03-13,South,Technology,Router,7,134.36,0.05,893.49,197.53
+SO-01241,2025-03-13,Central,Office Supplies,Folders,1,4.71,0.0,4.71,1.67
+SO-00351,2025-03-14,South,Office Supplies,Notebook,2,7.11,0.05,13.51,4.7
+SO-02027,2025-03-14,East,Technology,Router,7,113.59,0.0,795.13,160.04
+SO-01520,2025-03-14,South,Furniture,Cabinet,1,223.09,0.1,200.78,35.4
+SO-00233,2025-03-14,South,Technology,Monitor,3,266.86,0.1,720.52,180.93
+SO-01842,2025-03-14,North,Technology,Monitor,4,242.4,0.1,872.64,152.28
+SO-00401,2025-03-14,Central,Furniture,Desk,5,321.18,0.1,1445.31,336.94
+SO-00357,2025-03-14,East,Technology,Laptop,4,850.91,0.05,3233.46,854.27
+SO-01038,2025-03-14,West,Furniture,Cabinet,5,248.88,0.05,1182.18,181.85
+SO-01475,2025-03-15,East,Furniture,Desk,1,309.4,0.1,278.46,39.22
+SO-01447,2025-03-15,West,Technology,Printer,8,175.94,0.0,1407.52,238.67
+SO-01012,2025-03-15,North,Furniture,Desk,8,343.14,0.05,2607.86,603.86
+SO-00434,2025-03-15,East,Furniture,Desk,7,313.75,0.05,2086.44,361.89
+SO-01529,2025-03-15,North,Office Supplies,Paper Ream,6,6.12,0.0,36.72,9.7
+SO-01787,2025-03-15,West,Office Supplies,Stapler,2,14.55,0.0,29.1,8.0
+SO-02180,2025-03-15,West,Office Supplies,Notebook,5,7.6,0.1,34.2,10.4
+SO-00180,2025-03-15,West,Technology,Printer,5,216.13,0.05,1026.62,130.6
+SO-02175,2025-03-15,North,Office Supplies,Paper Ream,4,5.39,0.1,19.4,5.97
+SO-00865,2025-03-16,Central,Technology,Printer,7,168.57,0.0,1179.99,281.08
+SO-01338,2025-03-16,South,Technology,Router,3,117.07,0.0,351.21,90.51
+SO-00963,2025-03-16,East,Office Supplies,Folders,7,4.68,0.0,32.76,8.61
+SO-02176,2025-03-16,North,Technology,Keyboard,1,60.49,0.1,54.44,13.55
+SO-02118,2025-03-16,East,Technology,Monitor,7,280.85,0.0,1965.95,492.43
+SO-00643,2025-03-16,West,Technology,Router,7,134.1,0.05,891.76,197.25
+SO-01128,2025-03-17,Central,Technology,Printer,1,201.63,0.0,201.63,38.77
+SO-00458,2025-03-17,North,Furniture,Cabinet,5,245.93,0.05,1168.17,252.26
+SO-01133,2025-03-17,Central,Office Supplies,Paper Ream,6,6.53,0.0,39.18,10.67
+SO-02054,2025-03-17,West,Technology,Keyboard,1,55.64,0.0,55.64,11.43
+SO-01432,2025-03-17,West,Office Supplies,Stapler,8,13.3,0.0,106.4,38.44
+SO-00181,2025-03-18,West,Technology,Router,8,116.31,0.0,930.48,242.63
+SO-00774,2025-03-18,North,Technology,Router,8,138.14,0.0,1105.12,304.35
+SO-01229,2025-03-18,West,Office Supplies,Stapler,2,13.17,0.0,26.34,8.35
+SO-01288,2025-03-18,North,Furniture,Bookshelf,1,214.17,0.1,192.75,35.3
+SO-01716,2025-03-18,West,Technology,Laptop,6,802.93,0.05,4576.7,575.64
+SO-00561,2025-03-19,North,Furniture,Desk,8,372.03,0.05,2827.43,393.17
+SO-01458,2025-03-19,West,Technology,Keyboard,1,62.38,0.15,53.02,13.16
+SO-00703,2025-03-19,Central,Technology,Keyboard,7,50.73,0.0,355.11,82.72
+SO-00951,2025-03-20,East,Furniture,Table,1,190.22,0.0,190.22,49.88
+SO-01645,2025-03-20,West,Office Supplies,Pen Set,1,10.87,0.0,10.87,3.82
+SO-01169,2025-03-20,West,Technology,Keyboard,2,56.66,0.05,107.65,20.96
+SO-00729,2025-03-20,West,Furniture,Cabinet,1,258.26,0.0,258.26,37.52
+SO-00707,2025-03-20,Central,Furniture,Desk,7,275.49,0.1,1735.59,239.08
+SO-01909,2025-03-20,North,Office Supplies,Folders,8,4.28,0.0,34.24,10.23
+SO-01416,2025-03-20,West,Technology,Printer,4,182.96,0.1,658.66,197.2
+SO-02052,2025-03-20,East,Office Supplies,Folders,2,4.38,0.15,7.45,2.47
+SO-00753,2025-03-20,East,Technology,Printer,3,189.0,0.0,567.0,126.26
+SO-00321,2025-03-20,Central,Furniture,Desk,4,288.65,0.0,1154.6,261.35
+SO-01806,2025-03-20,West,Office Supplies,Paper Ream,2,5.64,0.0,11.28,3.83
+SO-01837,2025-03-21,South,Furniture,Table,3,242.76,0.0,728.28,141.3
+SO-01433,2025-03-21,Central,Furniture,Table,1,249.01,0.0,249.01,36.08
+SO-00688,2025-03-21,East,Furniture,Table,7,241.27,0.05,1604.45,259.0
+SO-00705,2025-03-21,North,Office Supplies,Folders,1,5.3,0.1,4.77,1.29
+SO-01838,2025-03-21,Central,Furniture,Bookshelf,4,213.24,0.0,852.96,115.52
+SO-01679,2025-03-22,North,Office Supplies,Folders,4,4.95,0.0,19.8,7.98
+SO-02036,2025-03-22,Central,Office Supplies,Stapler,6,13.52,0.05,77.06,24.01
+SO-01363,2025-03-22,Central,Furniture,Table,8,262.61,0.0,2100.88,385.8
+SO-00696,2025-03-22,South,Office Supplies,Pen Set,1,12.02,0.05,11.42,4.18
+SO-00303,2025-03-22,East,Technology,Monitor,5,231.92,0.05,1101.62,313.05
+SO-02080,2025-03-23,Central,Technology,Router,4,108.15,0.05,410.97,84.42
+SO-01646,2025-03-23,West,Office Supplies,Stapler,1,14.51,0.0,14.51,4.89
+SO-01936,2025-03-23,East,Technology,Printer,1,202.9,0.05,192.76,40.62
+SO-02079,2025-03-23,North,Furniture,Desk,7,337.7,0.0,2363.9,433.68
+SO-01352,2025-03-23,West,Furniture,Office Chair,5,153.57,0.05,729.46,145.87
+SO-01963,2025-03-23,North,Office Supplies,Stapler,4,13.24,0.0,52.96,17.54
+SO-00232,2025-03-23,West,Furniture,Desk,8,373.66,0.0,2989.28,363.84
+SO-01871,2025-03-23,East,Office Supplies,Paper Ream,7,6.63,0.1,41.77,12.36
+SO-01250,2025-03-23,East,Office Supplies,Paper Ream,1,5.69,0.0,5.69,2.37
+SO-00758,2025-03-23,West,Technology,Monitor,2,239.14,0.0,478.28,75.83
+SO-01224,2025-03-23,South,Office Supplies,Folders,1,5.06,0.0,5.06,1.89
+SO-00579,2025-03-24,East,Office Supplies,Paper Ream,6,5.98,0.15,30.5,8.37
+SO-01423,2025-03-24,East,Furniture,Cabinet,1,269.52,0.05,256.04,38.3
+SO-00465,2025-03-25,Central,Technology,Monitor,2,259.32,0.05,492.71,128.66
+SO-00415,2025-03-25,North,Office Supplies,Pen Set,5,10.98,0.15,46.67,10.92
+SO-00225,2025-03-25,West,Furniture,Table,8,222.16,0.1,1599.55,232.37
+SO-01064,2025-03-25,East,Technology,Monitor,5,299.95,0.0,1499.75,309.04
+SO-01081,2025-03-25,Central,Furniture,Table,4,248.95,0.15,846.43,124.04
+SO-00292,2025-03-25,West,Technology,Laptop,4,946.05,0.0,3784.2,987.54
+SO-00267,2025-03-26,North,Technology,Router,3,121.36,0.05,345.88,43.92
+SO-01247,2025-03-26,South,Furniture,Office Chair,8,176.15,0.05,1338.74,276.25
+SO-01943,2025-03-26,West,Office Supplies,Paper Ream,4,6.09,0.0,24.36,7.72
+SO-01775,2025-03-26,West,Furniture,Desk,1,333.75,0.0,333.75,57.25
+SO-00982,2025-03-26,North,Technology,Keyboard,4,54.65,0.0,218.6,46.32
+SO-01295,2025-03-26,West,Technology,Monitor,4,239.35,0.0,957.4,198.59
+SO-01585,2025-03-27,North,Office Supplies,Stapler,5,11.93,0.0,59.65,19.53
+SO-01916,2025-03-27,Central,Technology,Laptop,3,807.48,0.0,2422.44,458.75
+SO-00144,2025-03-27,North,Office Supplies,Paper Ream,8,6.03,0.0,48.24,12.88
+SO-01240,2025-03-28,South,Furniture,Table,4,240.28,0.05,913.06,135.85
+SO-00718,2025-03-28,East,Furniture,Cabinet,5,270.52,0.05,1284.97,308.48
+SO-01899,2025-03-28,North,Technology,Printer,8,159.47,0.1,1148.18,279.71
+SO-01104,2025-03-28,North,Technology,Laptop,3,969.74,0.0,2909.22,700.81
+SO-01312,2025-03-28,North,Technology,Monitor,4,255.57,0.0,1022.28,238.47
+SO-02097,2025-03-28,West,Furniture,Office Chair,6,154.49,0.1,834.25,95.16
+SO-00685,2025-03-28,West,Furniture,Table,4,237.46,0.0,949.84,153.02
+SO-00589,2025-03-28,South,Office Supplies,Paper Ream,5,6.28,0.0,31.4,9.65
+SO-01835,2025-03-28,Central,Technology,Keyboard,1,61.66,0.0,61.66,12.1
+SO-02023,2025-03-28,North,Office Supplies,Pen Set,6,10.08,0.0,60.48,18.36
+SO-00757,2025-03-28,Central,Office Supplies,Stapler,6,13.18,0.0,79.08,18.14
+SO-00558,2025-03-28,South,Office Supplies,Notebook,4,9.07,0.0,36.28,12.29
+SO-01952,2025-03-28,South,Furniture,Office Chair,6,186.33,0.0,1117.98,152.82
+SO-00466,2025-03-28,South,Furniture,Cabinet,8,266.61,0.05,2026.24,301.16
+SO-02112,2025-03-28,West,Technology,Keyboard,8,53.36,0.1,384.19,96.48
+SO-02156,2025-03-28,Central,Office Supplies,Pen Set,4,9.98,0.0,39.92,13.39
+SO-01719,2025-03-28,East,Furniture,Table,5,221.17,0.0,1105.85,227.48
+SO-01181,2025-03-29,West,Technology,Router,5,124.52,0.05,591.47,136.65
+SO-01940,2025-03-29,East,Technology,Router,8,121.07,0.0,968.56,209.29
+SO-00325,2025-03-29,South,Technology,Router,7,107.65,0.0,753.55,164.74
+SO-01490,2025-03-29,North,Office Supplies,Folders,8,4.46,0.1,32.11,10.25
+SO-00966,2025-03-29,South,Furniture,Bookshelf,4,232.28,0.1,836.21,88.74
+SO-01435,2025-03-29,North,Office Supplies,Pen Set,3,11.65,0.1,31.46,11.02
+SO-00008,2025-03-29,South,Furniture,Cabinet,6,274.12,0.0,1644.72,300.5
+SO-00931,2025-03-30,South,Furniture,Office Chair,1,195.1,0.0,195.1,60.15
+SO-00883,2025-03-30,East,Office Supplies,Folders,3,5.23,0.0,15.69,4.61
+SO-01911,2025-03-30,Central,Technology,Laptop,1,819.25,0.0,819.25,178.66
+SO-00403,2025-03-30,North,Technology,Router,5,119.3,0.1,536.85,126.29
+SO-01685,2025-03-30,West,Office Supplies,Paper Ream,5,6.33,0.1,28.48,10.53
+SO-00554,2025-03-31,West,Office Supplies,Stapler,3,13.09,0.0,39.27,12.45
+SO-00447,2025-03-31,Central,Technology,Printer,8,213.95,0.05,1626.02,353.76
+SO-00076,2025-03-31,South,Office Supplies,Paper Ream,7,5.45,0.0,38.15,11.84
+SO-00937,2025-03-31,North,Technology,Keyboard,8,57.5,0.0,460.0,98.23
+SO-01175,2025-04-01,East,Technology,Monitor,3,280.18,0.1,756.49,129.7
+SO-00296,2025-04-01,West,Furniture,Office Chair,5,157.52,0.05,748.22,150.93
+SO-00369,2025-04-01,East,Office Supplies,Pen Set,6,13.51,0.0,81.06,30.22
+SO-01610,2025-04-01,West,Technology,Laptop,2,917.78,0.0,1835.56,384.62
+SO-00285,2025-04-02,South,Technology,Monitor,6,279.4,0.15,1424.94,341.07
+SO-00790,2025-04-02,West,Technology,Laptop,1,778.65,0.0,778.65,171.21
+SO-00472,2025-04-02,North,Technology,Monitor,6,262.47,0.05,1496.08,388.22
+SO-01620,2025-04-02,North,Furniture,Bookshelf,8,208.46,0.05,1584.3,350.3
+SO-01651,2025-04-02,East,Technology,Printer,2,202.01,0.05,383.82,79.43
+SO-02062,2025-04-03,South,Office Supplies,Paper Ream,5,6.05,0.0,30.25,9.81
+SO-00149,2025-04-03,North,Technology,Laptop,4,910.27,0.1,3276.97,785.26
+SO-00247,2025-04-03,West,Furniture,Cabinet,5,229.77,0.0,1148.85,148.78
+SO-00392,2025-04-04,South,Technology,Router,4,131.69,0.0,526.76,135.26
+SO-00333,2025-04-04,East,Furniture,Bookshelf,1,201.2,0.0,201.2,39.61
+SO-02106,2025-04-04,South,Furniture,Desk,8,322.34,0.05,2449.78,340.81
+SO-01444,2025-04-04,East,Furniture,Cabinet,2,269.76,0.0,539.52,97.25
+SO-01097,2025-04-05,East,Technology,Keyboard,4,48.05,0.0,192.2,39.72
+SO-02072,2025-04-05,Central,Office Supplies,Folders,6,4.47,0.0,26.82,7.53
+SO-01253,2025-04-05,East,Office Supplies,Folders,8,5.16,0.0,41.28,10.0
+SO-01582,2025-04-05,East,Technology,Keyboard,5,58.63,0.05,278.49,55.83
+SO-02069,2025-04-06,Central,Office Supplies,Pen Set,1,12.72,0.15,10.81,3.2
+SO-01617,2025-04-06,North,Furniture,Office Chair,2,178.81,0.0,357.62,44.7
+SO-01346,2025-04-06,West,Technology,Laptop,8,929.01,0.1,6688.87,1176.5
+SO-01060,2025-04-06,South,Technology,Router,6,124.97,0.0,749.82,227.08
+SO-01485,2025-04-07,North,Furniture,Desk,5,367.39,0.0,1836.95,409.37
+SO-00527,2025-04-07,North,Furniture,Desk,1,320.77,0.0,320.77,54.11
+SO-00363,2025-04-07,South,Office Supplies,Stapler,1,14.47,0.0,14.47,5.21
+SO-00528,2025-04-07,West,Office Supplies,Notebook,3,7.05,0.1,19.04,5.46
+SO-01138,2025-04-08,South,Technology,Laptop,4,750.65,0.05,2852.47,680.05
+SO-00925,2025-04-08,East,Technology,Monitor,6,288.43,0.0,1730.58,493.18
+SO-01362,2025-04-08,East,Technology,Keyboard,5,52.9,0.0,264.5,55.9
+SO-01144,2025-04-08,Central,Office Supplies,Pen Set,7,11.73,0.0,82.11,22.64
+SO-01672,2025-04-08,West,Office Supplies,Paper Ream,8,5.78,0.0,46.24,12.1
+SO-01580,2025-04-08,South,Office Supplies,Notebook,6,6.9,0.05,39.33,12.66
+SO-01591,2025-04-08,East,Furniture,Bookshelf,7,209.0,0.0,1463.0,237.18
+SO-01124,2025-04-08,West,Furniture,Office Chair,2,184.87,0.0,369.74,60.03
+SO-01044,2025-04-09,Central,Technology,Router,4,127.79,0.0,511.16,110.15
+SO-00366,2025-04-09,Central,Office Supplies,Pen Set,1,12.81,0.05,12.17,4.49
+SO-02040,2025-04-09,West,Furniture,Office Chair,6,212.56,0.1,1147.82,289.16
+SO-01721,2025-04-09,East,Furniture,Office Chair,6,183.9,0.0,1103.4,228.25
+SO-02121,2025-04-10,West,Technology,Printer,1,175.28,0.05,166.52,50.2
+SO-01519,2025-04-10,West,Technology,Laptop,4,735.55,0.1,2647.98,671.73
+SO-01079,2025-04-10,North,Technology,Laptop,4,778.52,0.1,2802.67,574.61
+SO-00582,2025-04-10,North,Technology,Keyboard,1,56.24,0.0,56.24,12.48
+SO-01749,2025-04-10,South,Technology,Laptop,6,829.8,0.0,4978.8,1040.76
+SO-00524,2025-04-10,South,Office Supplies,Stapler,6,14.2,0.0,85.2,28.25
+SO-00419,2025-04-10,East,Technology,Keyboard,7,61.89,0.0,433.23,104.13
+SO-01335,2025-04-11,East,Office Supplies,Notebook,7,8.12,0.05,54.0,16.96
+SO-00938,2025-04-11,South,Office Supplies,Paper Ream,3,6.44,0.0,19.32,6.18
+SO-00291,2025-04-11,North,Office Supplies,Folders,1,4.93,0.05,4.68,1.65
+SO-01742,2025-04-11,West,Office Supplies,Paper Ream,6,7.02,0.0,42.12,13.74
+SO-01903,2025-04-12,West,Furniture,Bookshelf,5,199.58,0.05,948.0,170.97
+SO-00743,2025-04-12,East,Technology,Keyboard,1,56.11,0.0,56.11,14.03
+SO-01023,2025-04-12,South,Furniture,Office Chair,4,175.6,0.05,667.28,150.88
+SO-00575,2025-04-12,Central,Technology,Monitor,2,231.69,0.15,393.87,117.74
+SO-00457,2025-04-12,North,Furniture,Table,6,220.42,0.0,1322.52,286.31
+SO-00637,2025-04-13,Central,Furniture,Cabinet,3,213.92,0.05,609.67,104.39
+SO-01483,2025-04-13,South,Office Supplies,Notebook,3,7.73,0.05,22.03,7.3
+SO-00544,2025-04-13,East,Technology,Laptop,3,760.98,0.05,2168.79,530.12
+SO-01999,2025-04-13,West,Furniture,Table,1,257.19,0.05,244.33,44.71
+SO-01216,2025-04-13,South,Technology,Monitor,6,254.97,0.05,1453.33,381.28
+SO-01691,2025-04-13,South,Technology,Keyboard,1,56.06,0.1,50.45,9.98
+SO-01725,2025-04-14,Central,Office Supplies,Stapler,7,15.58,0.0,109.06,40.26
+SO-00313,2025-04-14,West,Office Supplies,Folders,5,5.89,0.1,26.5,7.74
+SO-01084,2025-04-14,East,Technology,Keyboard,3,54.12,0.0,162.36,42.51
+SO-00044,2025-04-14,South,Furniture,Table,1,245.01,0.0,245.01,33.2
+SO-00676,2025-04-15,East,Technology,Monitor,3,240.29,0.0,720.87,245.78
+SO-00551,2025-04-15,North,Furniture,Cabinet,1,244.87,0.0,244.87,44.47
+SO-02159,2025-04-16,Central,Office Supplies,Paper Ream,1,6.48,0.1,5.83,2.43
+SO-01381,2025-04-16,Central,Furniture,Office Chair,3,189.86,0.0,569.58,64.38
+SO-02108,2025-04-16,West,Technology,Laptop,2,820.01,0.05,1558.02,327.65
+SO-00824,2025-04-16,East,Technology,Laptop,8,842.86,0.05,6405.74,1023.09
+SO-01973,2025-04-16,Central,Technology,Printer,6,188.84,0.1,1019.74,290.53
+SO-00850,2025-04-17,West,Technology,Laptop,2,1005.55,0.1,1809.99,289.06
+SO-01077,2025-04-17,Central,Furniture,Bookshelf,3,201.83,0.0,605.49,109.01
+SO-02172,2025-04-17,South,Technology,Monitor,3,247.16,0.1,667.33,182.53
+SO-00198,2025-04-17,East,Furniture,Table,6,227.93,0.05,1299.2,274.1
+SO-00270,2025-04-17,North,Technology,Laptop,2,754.96,0.0,1509.92,292.16
+SO-01741,2025-04-17,South,Technology,Keyboard,4,53.16,0.05,202.01,33.79
+SO-00027,2025-04-17,East,Office Supplies,Stapler,8,14.5,0.1,104.4,30.46
+SO-01143,2025-04-18,West,Office Supplies,Pen Set,4,11.58,0.0,46.32,14.96
+SO-01829,2025-04-18,East,Office Supplies,Folders,2,5.58,0.05,10.6,3.56
+SO-01132,2025-04-18,West,Technology,Laptop,6,803.91,0.0,4823.46,1134.66
+SO-02082,2025-04-19,North,Office Supplies,Stapler,5,12.85,0.05,61.04,19.49
+SO-00103,2025-04-19,South,Office Supplies,Stapler,5,12.06,0.05,57.28,18.13
+SO-00143,2025-04-19,South,Office Supplies,Stapler,7,13.83,0.05,91.97,34.35
+SO-00679,2025-04-19,South,Technology,Monitor,4,260.6,0.0,1042.4,218.91
+SO-01292,2025-04-19,Central,Technology,Laptop,8,889.01,0.05,6756.48,1286.23
+SO-01239,2025-04-19,South,Furniture,Bookshelf,8,209.66,0.05,1593.42,357.91
+SO-01570,2025-04-19,West,Office Supplies,Pen Set,3,12.09,0.0,36.27,13.06
+SO-01594,2025-04-19,West,Furniture,Cabinet,1,251.98,0.05,239.38,68.9
+SO-00822,2025-04-19,West,Office Supplies,Notebook,3,9.09,0.05,25.91,9.56
+SO-00263,2025-04-20,West,Office Supplies,Stapler,2,14.41,0.05,27.38,7.69
+SO-01885,2025-04-20,North,Office Supplies,Notebook,3,8.07,0.0,24.21,10.03
+SO-01777,2025-04-20,North,Office Supplies,Notebook,8,8.34,0.0,66.72,17.81
+SO-00828,2025-04-20,West,Technology,Printer,4,176.36,0.0,705.44,164.76
+SO-01994,2025-04-20,North,Technology,Router,7,121.04,0.0,847.28,174.49
+SO-00523,2025-04-20,South,Technology,Keyboard,4,58.36,0.05,221.77,63.76
+SO-01098,2025-04-21,South,Technology,Router,2,116.22,0.05,220.82,49.92
+SO-00861,2025-04-21,East,Technology,Router,6,98.64,0.0,591.84,104.38
+SO-00671,2025-04-21,North,Office Supplies,Paper Ream,7,5.67,0.05,37.71,11.49
+SO-00320,2025-04-21,South,Technology,Router,6,106.76,0.0,640.56,115.45
+SO-02084,2025-04-21,South,Technology,Printer,7,188.53,0.0,1319.71,221.89
+SO-00481,2025-04-21,North,Technology,Laptop,4,908.42,0.0,3633.68,829.61
+SO-01596,2025-04-21,Central,Furniture,Table,5,229.36,0.0,1146.8,95.71
+SO-01294,2025-04-22,South,Furniture,Cabinet,4,273.87,0.1,985.93,196.43
+SO-00783,2025-04-22,East,Furniture,Bookshelf,3,213.94,0.05,609.73,70.96
+SO-01030,2025-04-22,South,Furniture,Office Chair,1,188.43,0.0,188.43,20.65
+SO-01455,2025-04-22,North,Technology,Monitor,7,257.31,0.05,1711.11,365.93
+SO-01092,2025-04-22,West,Office Supplies,Notebook,5,8.92,0.05,42.37,9.97
+SO-01737,2025-04-22,West,Office Supplies,Notebook,6,8.4,0.0,50.4,15.38
+SO-00534,2025-04-22,West,Office Supplies,Stapler,6,13.95,0.0,83.7,18.6
+SO-00646,2025-04-23,North,Office Supplies,Notebook,1,7.81,0.0,7.81,2.35
+SO-00547,2025-04-23,East,Technology,Monitor,3,289.97,0.0,869.91,189.93
+SO-00998,2025-04-23,Central,Technology,Monitor,6,293.51,0.0,1761.06,431.43
+SO-00700,2025-04-23,North,Office Supplies,Pen Set,7,12.85,0.0,89.95,25.44
+SO-01486,2025-04-23,South,Furniture,Table,5,275.05,0.1,1237.73,222.28
+SO-00559,2025-04-23,North,Technology,Printer,7,195.52,0.0,1368.64,297.14
+SO-01904,2025-04-24,South,Technology,Router,7,128.53,0.0,899.71,138.1
+SO-01508,2025-04-24,North,Furniture,Bookshelf,7,200.6,0.0,1404.2,220.93
+SO-00625,2025-04-24,East,Office Supplies,Notebook,8,7.56,0.0,60.48,20.2
+SO-00711,2025-04-24,East,Technology,Router,2,120.2,0.1,216.36,24.28
+SO-01791,2025-04-24,West,Office Supplies,Folders,2,4.65,0.15,7.9,2.2
+SO-00890,2025-04-25,South,Technology,Router,4,110.46,0.05,419.75,63.23
+SO-00978,2025-04-25,North,Office Supplies,Stapler,2,13.46,0.0,26.92,9.67
+SO-02192,2025-04-25,North,Furniture,Desk,8,377.05,0.15,2563.94,479.93
+SO-00628,2025-04-25,South,Furniture,Cabinet,8,274.29,0.0,2194.32,546.2
+SO-01547,2025-04-25,North,Furniture,Bookshelf,5,210.22,0.0,1051.1,201.1
+SO-02189,2025-04-25,North,Furniture,Office Chair,7,159.58,0.0,1117.06,306.86
+SO-00810,2025-04-26,South,Office Supplies,Folders,3,5.56,0.0,16.68,4.01
+SO-00029,2025-04-26,West,Furniture,Bookshelf,3,217.2,0.0,651.6,157.32
+SO-01067,2025-04-26,West,Office Supplies,Folders,2,5.02,0.0,10.04,2.9
+SO-00733,2025-04-26,North,Office Supplies,Paper Ream,8,6.77,0.0,54.16,17.01
+SO-00110,2025-04-27,East,Technology,Router,1,115.92,0.05,110.12,25.61
+SO-00121,2025-04-27,West,Office Supplies,Notebook,1,8.41,0.0,8.41,2.86
+SO-01881,2025-04-27,West,Technology,Printer,8,184.67,0.0,1477.36,491.85
+SO-00174,2025-04-27,Central,Office Supplies,Stapler,3,14.69,0.0,44.07,14.72
+SO-02158,2025-04-28,East,Furniture,Cabinet,6,239.28,0.1,1292.11,146.87
+SO-01053,2025-04-28,North,Furniture,Bookshelf,7,171.07,0.0,1197.49,268.72
+SO-01321,2025-04-28,South,Technology,Monitor,6,290.44,0.0,1742.64,401.77
+SO-02035,2025-04-28,South,Technology,Router,4,111.42,0.0,445.68,101.59
+SO-01627,2025-04-28,East,Furniture,Office Chair,5,159.22,0.0,796.1,130.34
+SO-00096,2025-04-29,East,Office Supplies,Notebook,8,7.63,0.0,61.04,22.03
+SO-01820,2025-04-29,West,Furniture,Desk,8,341.56,0.1,2459.23,430.2
+SO-01014,2025-04-30,West,Technology,Printer,7,192.49,0.0,1347.43,242.34
+SO-00800,2025-04-30,South,Office Supplies,Notebook,4,8.01,0.05,30.44,10.4
+SO-01083,2025-04-30,East,Technology,Printer,6,186.4,0.1,1006.56,204.65
+SO-01545,2025-04-30,Central,Technology,Router,4,100.18,0.0,400.72,73.77
+SO-00768,2025-04-30,West,Furniture,Bookshelf,5,223.19,0.0,1115.95,157.93
+SO-01740,2025-04-30,East,Furniture,Bookshelf,3,216.59,0.0,649.77,94.9
+SO-01736,2025-05-01,Central,Furniture,Office Chair,2,201.78,0.0,403.56,87.41
+SO-02127,2025-05-01,Central,Furniture,Bookshelf,5,196.81,0.0,984.05,255.31
+SO-02093,2025-05-01,North,Technology,Laptop,6,904.1,0.0,5424.6,1424.36
+SO-00493,2025-05-01,South,Technology,Laptop,5,970.82,0.05,4611.4,1058.62
+SO-00088,2025-05-01,West,Technology,Router,4,139.54,0.05,530.25,114.81
+SO-00716,2025-05-01,Central,Office Supplies,Notebook,3,8.28,0.0,24.84,8.74
+SO-00318,2025-05-01,South,Office Supplies,Paper Ream,5,5.76,0.15,24.48,8.23
+SO-00442,2025-05-01,East,Technology,Laptop,2,895.97,0.0,1791.94,320.31
+SO-00796,2025-05-02,North,Technology,Laptop,8,783.64,0.0,6269.12,1195.16
+SO-01572,2025-05-02,North,Technology,Router,8,108.66,0.1,782.35,171.78
+SO-00416,2025-05-02,South,Office Supplies,Stapler,5,14.3,0.15,60.78,16.53
+SO-00809,2025-05-02,East,Furniture,Cabinet,5,258.09,0.05,1225.93,199.49
+SO-00038,2025-05-02,South,Office Supplies,Stapler,5,13.41,0.05,63.7,17.51
+SO-00146,2025-05-02,South,Furniture,Desk,2,297.8,0.0,595.6,110.05
+SO-00289,2025-05-02,South,Office Supplies,Folders,5,4.4,0.0,22.0,5.67
+SO-01048,2025-05-02,North,Technology,Laptop,2,766.23,0.1,1379.21,337.83
+SO-01647,2025-05-03,Central,Technology,Laptop,1,822.31,0.05,781.19,225.75
+SO-01764,2025-05-03,North,Office Supplies,Paper Ream,4,6.81,0.1,24.52,8.38
+SO-00811,2025-05-03,North,Office Supplies,Paper Ream,3,6.18,0.15,15.76,4.21
+SO-00506,2025-05-03,West,Office Supplies,Notebook,1,7.71,0.0,7.71,2.86
+SO-01527,2025-05-03,South,Technology,Keyboard,4,54.14,0.0,216.56,57.19
+SO-00453,2025-05-03,North,Furniture,Office Chair,5,170.81,0.0,854.05,131.07
+SO-01015,2025-05-04,West,Technology,Router,1,117.62,0.0,117.62,24.86
+SO-00178,2025-05-04,North,Office Supplies,Notebook,6,7.94,0.1,42.88,12.87
+SO-01500,2025-05-05,Central,Technology,Router,2,119.72,0.0,239.44,48.78
+SO-01330,2025-05-05,South,Technology,Laptop,4,852.39,0.0,3409.56,778.71
+SO-00997,2025-05-05,Central,Technology,Laptop,2,852.36,0.0,1704.72,339.35
+SO-01440,2025-05-05,North,Technology,Keyboard,5,40.64,0.0,203.2,41.1
+SO-01786,2025-05-05,West,Office Supplies,Pen Set,7,12.12,0.0,84.84,31.66
+SO-01840,2025-05-05,East,Office Supplies,Pen Set,1,11.23,0.1,10.11,2.91
+SO-00326,2025-05-05,South,Furniture,Office Chair,3,185.57,0.0,556.71,74.52
+SO-00996,2025-05-05,North,Office Supplies,Stapler,3,14.82,0.15,37.79,13.45
+SO-00721,2025-05-06,East,Technology,Printer,1,198.47,0.0,198.47,42.75
+SO-00104,2025-05-06,East,Office Supplies,Notebook,2,7.29,0.0,14.58,4.86
+SO-00815,2025-05-06,West,Furniture,Office Chair,3,174.33,0.0,522.99,66.19
+SO-02046,2025-05-06,East,Office Supplies,Notebook,8,8.9,0.05,67.64,21.42
+SO-00659,2025-05-06,Central,Furniture,Office Chair,1,187.98,0.0,187.98,32.84
+SO-00322,2025-05-06,West,Technology,Monitor,2,249.75,0.1,449.55,66.35
+SO-01446,2025-05-06,Central,Office Supplies,Notebook,1,7.9,0.0,7.9,2.86
+SO-01006,2025-05-06,North,Office Supplies,Folders,4,4.99,0.0,19.96,6.7
+SO-00814,2025-05-07,North,Office Supplies,Paper Ream,2,5.77,0.0,11.54,3.15
+SO-02061,2025-05-07,North,Office Supplies,Notebook,1,8.65,0.15,7.35,2.36
+SO-00106,2025-05-07,South,Furniture,Desk,8,278.64,0.0,2229.12,444.22
+SO-01797,2025-05-07,South,Office Supplies,Pen Set,2,12.82,0.0,25.64,8.33
+SO-01436,2025-05-07,West,Office Supplies,Stapler,5,13.13,0.1,59.09,16.21
+SO-00223,2025-05-07,North,Office Supplies,Notebook,4,8.62,0.0,34.48,10.73
+SO-00324,2025-05-07,West,Technology,Monitor,1,255.92,0.1,230.33,47.52
+SO-00345,2025-05-07,East,Furniture,Desk,8,335.48,0.0,2683.84,599.13
+SO-01765,2025-05-07,South,Furniture,Cabinet,3,239.64,0.0,718.92,124.37
+SO-01100,2025-05-08,South,Office Supplies,Folders,3,5.6,0.0,16.8,6.08
+SO-01534,2025-05-08,Central,Office Supplies,Paper Ream,8,5.82,0.05,44.23,15.29
+SO-01971,2025-05-08,South,Office Supplies,Paper Ream,1,6.38,0.05,6.06,1.8
+SO-00101,2025-05-08,Central,Office Supplies,Paper Ream,8,5.85,0.05,44.46,13.27
+SO-00269,2025-05-08,East,Office Supplies,Notebook,2,8.08,0.15,13.74,3.94
+SO-01331,2025-05-08,West,Technology,Laptop,4,750.08,0.05,2850.3,622.81
+SO-01921,2025-05-09,Central,Furniture,Cabinet,8,266.98,0.05,2029.05,369.85
+SO-00396,2025-05-09,North,Technology,Laptop,1,923.6,0.0,923.6,183.17
+SO-00175,2025-05-09,West,Office Supplies,Stapler,6,15.46,0.1,83.48,28.68
+SO-01870,2025-05-09,Central,Office Supplies,Paper Ream,6,5.29,0.0,31.74,10.05
+SO-01140,2025-05-09,Central,Office Supplies,Stapler,1,14.61,0.0,14.61,4.3
+SO-00953,2025-05-09,North,Technology,Keyboard,5,62.97,0.05,299.11,57.6
+SO-00355,2025-05-09,South,Technology,Router,3,102.28,0.05,291.5,58.82
+SO-01934,2025-05-10,North,Office Supplies,Pen Set,6,12.54,0.0,75.24,19.45
+SO-01606,2025-05-10,North,Furniture,Office Chair,1,186.36,0.05,177.04,27.56
+SO-00788,2025-05-10,North,Technology,Monitor,1,229.4,0.0,229.4,57.01
+SO-00630,2025-05-10,East,Technology,Printer,7,175.34,0.0,1227.38,238.41
+SO-01049,2025-05-10,East,Furniture,Desk,6,344.31,0.05,1962.57,291.61
+SO-00617,2025-05-10,West,Furniture,Office Chair,2,182.85,0.0,365.7,76.11
+SO-02151,2025-05-10,East,Technology,Keyboard,4,50.95,0.0,203.8,47.95
+SO-01142,2025-05-10,South,Furniture,Desk,4,321.25,0.1,1156.5,211.47
+SO-00655,2025-05-10,West,Technology,Printer,7,196.07,0.1,1235.24,253.59
+SO-02021,2025-05-10,West,Furniture,Office Chair,7,136.4,0.0,954.8,133.22
+SO-00941,2025-05-11,South,Office Supplies,Notebook,7,8.45,0.0,59.15,20.14
+SO-00191,2025-05-11,South,Technology,Keyboard,8,54.18,0.0,433.44,82.99
+SO-00988,2025-05-11,Central,Furniture,Desk,2,373.7,0.05,710.03,77.77
+SO-01108,2025-05-11,Central,Furniture,Office Chair,5,175.19,0.0,875.95,125.71
+SO-00900,2025-05-11,Central,Office Supplies,Stapler,4,13.85,0.0,55.4,18.03
+SO-00367,2025-05-12,North,Office Supplies,Folders,3,4.93,0.15,12.57,3.55
+SO-01122,2025-05-12,North,Office Supplies,Notebook,3,7.12,0.0,21.36,8.15
+SO-01380,2025-05-12,North,Technology,Router,3,117.34,0.1,316.82,68.43
+SO-01065,2025-05-12,South,Office Supplies,Folders,7,4.95,0.05,32.92,11.01
+SO-00973,2025-05-12,East,Office Supplies,Folders,2,4.75,0.05,9.02,3.23
+SO-00295,2025-05-12,South,Furniture,Cabinet,6,250.5,0.0,1503.0,276.64
+SO-01196,2025-05-12,West,Office Supplies,Stapler,1,11.53,0.05,10.95,4.0
+SO-01641,2025-05-12,South,Furniture,Desk,1,290.38,0.0,290.38,50.11
+SO-01213,2025-05-13,West,Technology,Router,2,119.87,0.05,227.75,52.94
+SO-00248,2025-05-13,East,Technology,Router,8,131.42,0.0,1051.36,224.86
+SO-01833,2025-05-13,North,Office Supplies,Stapler,4,13.27,0.0,53.08,20.52
+SO-00168,2025-05-13,East,Technology,Keyboard,4,52.99,0.0,211.96,56.23
+SO-00136,2025-05-13,South,Technology,Keyboard,4,56.48,0.0,225.92,53.54
+SO-01757,2025-05-13,North,Office Supplies,Folders,4,4.85,0.0,19.4,5.78
+SO-01780,2025-05-14,North,Furniture,Cabinet,5,242.18,0.0,1210.9,242.35
+SO-00891,2025-05-14,North,Technology,Keyboard,4,53.45,0.0,213.8,44.74
+SO-01925,2025-05-14,West,Office Supplies,Folders,7,5.07,0.15,30.17,8.88
+SO-00016,2025-05-14,Central,Technology,Monitor,8,252.13,0.05,1916.19,521.14
+SO-01605,2025-05-14,North,Office Supplies,Notebook,8,8.36,0.05,63.54,19.56
+SO-00081,2025-05-14,Central,Technology,Keyboard,1,52.54,0.05,49.91,11.91
+SO-00708,2025-05-14,South,Technology,Router,3,108.6,0.0,325.8,68.6
+SO-01282,2025-05-14,East,Office Supplies,Folders,4,4.78,0.05,18.16,6.43
+SO-01063,2025-05-14,Central,Furniture,Office Chair,3,190.72,0.0,572.16,94.4
+SO-01469,2025-05-14,Central,Office Supplies,Pen Set,2,14.47,0.05,27.49,7.46
+SO-00805,2025-05-15,North,Office Supplies,Folders,6,5.05,0.1,27.27,10.18
+SO-00212,2025-05-15,East,Technology,Printer,8,194.97,0.15,1325.8,252.84
+SO-00847,2025-05-15,North,Furniture,Bookshelf,1,223.06,0.0,223.06,51.64
+SO-01171,2025-05-15,West,Office Supplies,Paper Ream,6,5.81,0.15,29.63,9.59
+SO-00435,2025-05-16,North,Technology,Keyboard,2,50.55,0.0,101.1,28.33
+SO-00564,2025-05-16,South,Technology,Laptop,8,854.77,0.05,6496.25,1638.64
+SO-00945,2025-05-16,East,Technology,Printer,1,185.4,0.0,185.4,44.82
+SO-02143,2025-05-16,East,Furniture,Table,8,239.54,0.05,1820.5,323.6
+SO-01715,2025-05-16,West,Office Supplies,Paper Ream,7,6.76,0.0,47.32,16.28
+SO-00719,2025-05-17,North,Technology,Printer,7,193.65,0.0,1355.55,282.35
+SO-02074,2025-05-17,North,Technology,Keyboard,8,56.55,0.05,429.78,76.49
+SO-00532,2025-05-17,South,Furniture,Desk,5,272.43,0.0,1362.15,218.25
+SO-01961,2025-05-17,East,Technology,Keyboard,2,57.21,0.0,114.42,25.03
+SO-00869,2025-05-17,North,Office Supplies,Paper Ream,6,5.92,0.0,35.52,11.81
+SO-00993,2025-05-17,East,Furniture,Office Chair,6,198.08,0.0,1188.48,215.36
+SO-01621,2025-05-17,Central,Technology,Keyboard,7,49.63,0.05,330.04,94.82
+SO-00311,2025-05-18,East,Office Supplies,Notebook,2,8.13,0.0,16.26,4.54
+SO-01344,2025-05-18,East,Office Supplies,Folders,5,4.67,0.0,23.35,7.31
+SO-01799,2025-05-18,East,Technology,Router,4,112.12,0.05,426.06,100.17
+SO-00662,2025-05-18,West,Technology,Router,7,131.16,0.1,826.31,205.08
+SO-00389,2025-05-18,North,Office Supplies,Notebook,7,8.54,0.0,59.78,21.83
+SO-00832,2025-05-18,North,Technology,Laptop,7,940.43,0.1,5924.71,845.68
+SO-00677,2025-05-19,North,Furniture,Desk,5,308.67,0.0,1543.35,342.32
+SO-00378,2025-05-19,West,Office Supplies,Stapler,5,13.29,0.05,63.13,21.13
+SO-01910,2025-05-19,East,Office Supplies,Pen Set,4,11.1,0.0,44.4,10.52
+SO-00590,2025-05-19,North,Furniture,Bookshelf,7,222.61,0.0,1558.27,253.1
+SO-00540,2025-05-19,North,Technology,Laptop,7,813.4,0.0,5693.8,1244.04
+SO-01027,2025-05-19,South,Furniture,Office Chair,1,176.6,0.0,176.6,28.59
+SO-01191,2025-05-19,South,Office Supplies,Notebook,8,7.01,0.1,50.47,14.28
+SO-01550,2025-05-20,North,Technology,Keyboard,7,53.92,0.0,377.44,77.19
+SO-01893,2025-05-20,North,Furniture,Bookshelf,3,209.36,0.05,596.68,76.11
+SO-00884,2025-05-20,North,Office Supplies,Pen Set,8,10.09,0.15,68.61,17.11
+SO-00381,2025-05-20,West,Office Supplies,Folders,7,4.33,0.0,30.31,8.2
+SO-00380,2025-05-20,Central,Technology,Monitor,5,228.34,0.0,1141.7,298.1
+SO-01670,2025-05-20,North,Technology,Keyboard,5,53.9,0.1,242.55,34.28
+SO-00336,2025-05-20,East,Technology,Printer,6,175.67,0.0,1054.02,271.37
+SO-00829,2025-05-21,East,Technology,Printer,7,199.42,0.0,1395.94,329.29
+SO-02051,2025-05-21,West,Furniture,Cabinet,1,241.08,0.0,241.08,25.86
+SO-00536,2025-05-21,East,Furniture,Cabinet,1,282.14,0.05,268.03,37.76
+SO-01280,2025-05-22,South,Office Supplies,Paper Ream,4,6.11,0.0,24.44,6.0
+SO-01843,2025-05-22,East,Office Supplies,Folders,1,4.34,0.05,4.12,1.38
+SO-01888,2025-05-22,West,Furniture,Table,2,229.02,0.0,458.04,121.73
+SO-00751,2025-05-22,Central,Furniture,Office Chair,7,192.18,0.1,1210.73,196.26
+SO-01117,2025-05-22,South,Furniture,Desk,1,300.27,0.05,285.26,44.98
+SO-02116,2025-05-22,North,Office Supplies,Notebook,7,7.98,0.0,55.86,20.89
+SO-01581,2025-05-23,West,Office Supplies,Notebook,4,9.47,0.05,35.99,9.61
+SO-01069,2025-05-23,Central,Office Supplies,Paper Ream,5,5.81,0.05,27.6,7.03
+SO-02133,2025-05-23,West,Technology,Monitor,8,283.73,0.1,2042.86,450.54
+SO-01616,2025-05-24,East,Furniture,Table,4,250.38,0.1,901.37,153.04
+SO-00623,2025-05-24,West,Technology,Router,5,123.14,0.0,615.7,129.16
+SO-00463,2025-05-24,West,Technology,Monitor,5,271.05,0.05,1287.49,289.11
+SO-00237,2025-05-24,South,Furniture,Desk,8,323.39,0.0,2587.12,472.71
+SO-00513,2025-05-24,North,Office Supplies,Pen Set,5,12.92,0.0,64.6,14.57
+SO-01946,2025-05-24,North,Office Supplies,Folders,2,5.19,0.1,9.34,3.54
+SO-01415,2025-05-24,East,Office Supplies,Pen Set,4,11.29,0.0,45.16,11.66
+SO-01301,2025-05-24,East,Office Supplies,Paper Ream,5,6.22,0.0,31.1,10.24
+SO-00319,2025-05-24,North,Technology,Keyboard,6,50.63,0.0,303.78,70.41
+SO-00599,2025-05-25,South,Furniture,Bookshelf,4,213.88,0.0,855.52,162.05
+SO-01782,2025-05-25,North,Office Supplies,Paper Ream,8,5.58,0.05,42.41,13.53
+SO-02064,2025-05-25,North,Office Supplies,Pen Set,7,12.87,0.0,90.09,23.35
+SO-01876,2025-05-25,West,Technology,Laptop,4,821.32,0.1,2956.75,683.92
+SO-00949,2025-05-25,South,Office Supplies,Pen Set,8,12.15,0.1,87.48,28.86
+SO-00744,2025-05-26,South,Technology,Printer,2,193.8,0.0,387.6,93.11
+SO-00771,2025-05-26,South,Technology,Keyboard,2,60.26,0.0,120.52,28.07
+SO-02126,2025-05-26,West,Technology,Printer,1,167.59,0.1,150.83,29.63
+SO-01602,2025-05-26,North,Office Supplies,Paper Ream,7,5.9,0.05,39.24,11.98
+SO-01601,2025-05-26,North,Office Supplies,Pen Set,4,11.22,0.0,44.88,14.26
+SO-01219,2025-05-26,Central,Furniture,Cabinet,4,256.66,0.15,872.64,142.87
+SO-00441,2025-05-27,East,Technology,Laptop,5,750.55,0.0,3752.75,942.67
+SO-00874,2025-05-27,North,Office Supplies,Stapler,2,15.68,0.1,28.22,7.56
+SO-01402,2025-05-27,North,Technology,Laptop,8,978.22,0.15,6651.9,1730.62
+SO-01565,2025-05-27,South,Technology,Router,3,104.87,0.0,314.61,47.95
+SO-00286,2025-05-27,Central,Furniture,Bookshelf,8,220.83,0.0,1766.64,255.83
+SO-00397,2025-05-27,West,Furniture,Office Chair,6,195.06,0.05,1111.84,161.65
+SO-01924,2025-05-28,East,Technology,Router,5,121.28,0.05,576.08,177.25
+SO-02181,2025-05-28,West,Office Supplies,Pen Set,7,11.88,0.0,83.16,30.94
+SO-00927,2025-05-28,North,Furniture,Table,8,292.04,0.0,2336.32,307.99
+SO-00251,2025-05-28,Central,Furniture,Cabinet,1,258.86,0.05,245.92,55.41
+SO-00254,2025-05-28,South,Furniture,Desk,7,300.54,0.0,2103.78,427.27
+SO-01692,2025-05-28,Central,Furniture,Desk,1,296.59,0.1,266.93,36.74
+SO-02152,2025-05-28,West,Technology,Keyboard,3,61.07,0.0,183.21,49.46
+SO-01518,2025-05-28,West,Technology,Router,4,119.69,0.0,478.76,115.72
+SO-00422,2025-05-29,Central,Technology,Laptop,7,914.9,0.1,5763.87,1382.24
+SO-01039,2025-05-29,West,Technology,Keyboard,3,54.2,0.0,162.6,33.68
+SO-01607,2025-05-29,Central,Technology,Laptop,4,830.92,0.0,3323.68,913.67
+SO-02042,2025-05-29,South,Technology,Laptop,8,775.41,0.0,6203.28,1291.67
+SO-02010,2025-05-30,Central,Office Supplies,Pen Set,7,12.99,0.0,90.93,28.64
+SO-01788,2025-05-30,East,Office Supplies,Notebook,7,8.21,0.1,51.72,15.18
+SO-01158,2025-05-30,West,Technology,Laptop,5,862.52,0.0,4312.6,1215.66
+SO-01494,2025-05-30,North,Office Supplies,Pen Set,1,11.6,0.05,11.02,3.68
+SO-02017,2025-05-30,West,Technology,Monitor,2,257.98,0.0,515.96,122.04
+SO-02200,2025-05-30,North,Technology,Printer,6,197.3,0.0,1183.8,265.07
+SO-00636,2025-05-30,North,Furniture,Desk,8,303.31,0.0,2426.48,375.77
+SO-00692,2025-05-30,Central,Office Supplies,Stapler,6,12.41,0.05,70.74,19.96
+SO-00723,2025-05-30,South,Furniture,Cabinet,4,201.5,0.0,806.0,112.75
+SO-01795,2025-05-31,Central,Technology,Printer,8,194.27,0.0,1554.16,349.54
+SO-01396,2025-05-31,North,Furniture,Cabinet,6,259.97,0.0,1559.82,250.65
+SO-00310,2025-05-31,North,Office Supplies,Pen Set,1,12.47,0.0,12.47,3.95
+SO-00145,2025-05-31,East,Technology,Router,2,131.11,0.05,249.11,69.12
+SO-00876,2025-05-31,South,Office Supplies,Notebook,8,8.2,0.0,65.6,19.84
+SO-00439,2025-06-01,North,Technology,Keyboard,7,51.24,0.05,340.75,76.45
+SO-00309,2025-06-01,East,Furniture,Cabinet,3,295.29,0.0,885.87,111.96
+SO-00331,2025-06-01,North,Technology,Printer,6,197.44,0.0,1184.64,248.34
+SO-00777,2025-06-02,North,Furniture,Bookshelf,7,212.11,0.0,1484.77,242.94
+SO-01792,2025-06-02,South,Furniture,Bookshelf,1,233.75,0.0,233.75,47.49
+SO-01315,2025-06-02,South,Office Supplies,Stapler,1,14.71,0.0,14.71,4.67
+SO-00694,2025-06-02,West,Technology,Monitor,7,299.69,0.0,2097.83,532.67
+SO-00491,2025-06-02,North,Office Supplies,Folders,2,4.55,0.0,9.1,3.28
+SO-01561,2025-06-02,North,Technology,Keyboard,1,60.38,0.05,57.36,10.39
+SO-00970,2025-06-03,Central,Furniture,Table,6,250.22,0.0,1501.32,256.97
+SO-00227,2025-06-03,North,Furniture,Table,6,237.23,0.0,1423.38,272.72
+SO-01289,2025-06-03,West,Office Supplies,Pen Set,4,12.19,0.0,48.76,12.82
+SO-01427,2025-06-03,East,Office Supplies,Paper Ream,1,5.73,0.0,5.73,1.77
+SO-02199,2025-06-03,East,Office Supplies,Stapler,5,11.77,0.05,55.91,18.15
+SO-00385,2025-06-03,North,Furniture,Cabinet,3,232.69,0.0,698.07,121.34
+SO-01593,2025-06-04,South,Technology,Laptop,8,769.52,0.0,6156.16,1234.32
+SO-01569,2025-06-04,East,Technology,Router,2,140.04,0.05,266.08,50.58
+SO-01564,2025-06-04,West,Furniture,Cabinet,3,263.67,0.0,791.01,170.83
+SO-00653,2025-06-04,West,Furniture,Desk,5,300.9,0.05,1429.28,196.05
+SO-00517,2025-06-04,North,Furniture,Cabinet,6,279.54,0.0,1677.24,367.38
+SO-01010,2025-06-04,South,Office Supplies,Folders,5,5.65,0.0,28.25,8.75
+SO-00224,2025-06-04,East,Office Supplies,Pen Set,2,12.17,0.0,24.34,6.66
+SO-01985,2025-06-04,South,Furniture,Cabinet,2,260.51,0.1,468.92,82.48
+SO-00576,2025-06-05,North,Technology,Laptop,7,806.94,0.0,5648.58,1369.56
+SO-00831,2025-06-05,West,Office Supplies,Pen Set,3,11.01,0.1,29.73,9.8
+SO-00954,2025-06-05,North,Furniture,Bookshelf,1,217.8,0.05,206.91,45.66
+SO-00855,2025-06-05,West,Furniture,Bookshelf,3,192.14,0.0,576.42,100.53
+SO-01987,2025-06-05,East,Furniture,Table,4,241.11,0.0,964.44,183.0
+SO-01682,2025-06-06,North,Office Supplies,Folders,7,4.25,0.05,28.26,8.69
+SO-01271,2025-06-06,North,Technology,Router,1,112.37,0.0,112.37,30.84
+SO-01162,2025-06-06,Central,Technology,Printer,7,197.49,0.05,1313.31,271.55
+SO-02191,2025-06-06,West,Technology,Printer,6,193.65,0.0,1161.9,268.43
+SO-02173,2025-06-06,South,Technology,Monitor,3,253.7,0.15,646.93,105.33
+SO-00437,2025-06-07,West,Furniture,Desk,4,299.88,0.05,1139.54,181.58
+SO-00019,2025-06-07,West,Office Supplies,Stapler,2,12.85,0.05,24.42,7.75
+SO-00691,2025-06-07,South,Technology,Router,5,131.87,0.0,659.35,153.27
+SO-01408,2025-06-07,North,Furniture,Bookshelf,1,190.75,0.0,190.75,43.39
+SO-01615,2025-06-07,North,Furniture,Desk,6,289.65,0.0,1737.9,403.53
+SO-00734,2025-06-07,North,Furniture,Office Chair,1,161.52,0.0,161.52,19.38
+SO-00204,2025-06-08,North,Technology,Monitor,7,265.36,0.0,1857.52,471.47
+SO-00710,2025-06-08,East,Technology,Router,1,109.38,0.0,109.38,27.08
+SO-01816,2025-06-08,West,Furniture,Cabinet,5,233.09,0.1,1048.9,176.36
+SO-01397,2025-06-08,Central,Technology,Router,6,116.84,0.05,665.99,189.51
+SO-00635,2025-06-08,South,Office Supplies,Stapler,8,14.97,0.0,119.76,40.54
+SO-00616,2025-06-08,Central,Office Supplies,Pen Set,6,13.15,0.05,74.96,24.65
+SO-00825,2025-06-08,South,Furniture,Office Chair,3,171.08,0.0,513.24,104.5
+SO-01393,2025-06-08,West,Furniture,Office Chair,2,151.26,0.05,287.39,45.99
+SO-00034,2025-06-08,North,Office Supplies,Paper Ream,1,5.77,0.1,5.19,1.54
+SO-01922,2025-06-09,West,Technology,Keyboard,4,44.63,0.0,178.52,36.7
+SO-01308,2025-06-09,South,Office Supplies,Notebook,2,9.33,0.1,16.79,5.27
+SO-02149,2025-06-09,East,Furniture,Bookshelf,3,213.47,0.05,608.39,79.11
+SO-01546,2025-06-09,Central,Technology,Printer,1,186.63,0.0,186.63,44.59
+SO-00801,2025-06-09,East,Technology,Router,3,126.28,0.0,378.84,85.94
+SO-01488,2025-06-09,North,Furniture,Desk,2,336.24,0.05,638.86,117.58
+SO-01426,2025-06-09,West,Furniture,Bookshelf,1,196.2,0.0,196.2,38.44
+SO-00007,2025-06-09,West,Office Supplies,Folders,6,4.73,0.0,28.38,9.06
+SO-00986,2025-06-10,East,Technology,Keyboard,3,49.96,0.05,142.39,20.67
+SO-00236,2025-06-10,East,Office Supplies,Notebook,7,8.85,0.0,61.95,20.02
+SO-01861,2025-06-10,Central,Technology,Keyboard,7,59.86,0.0,419.02,78.71
+SO-01441,2025-06-10,West,Technology,Monitor,3,303.54,0.0,910.62,148.49
+SO-00272,2025-06-10,West,Office Supplies,Folders,5,4.79,0.05,22.75,7.88
+SO-00287,2025-06-10,Central,Technology,Printer,4,201.36,0.1,724.9,161.14
+SO-00668,2025-06-10,East,Furniture,Bookshelf,2,215.76,0.0,431.52,97.66
+SO-02078,2025-06-10,West,Technology,Router,3,130.26,0.05,371.24,93.35
+SO-00587,2025-06-10,West,Technology,Laptop,8,837.9,0.05,6368.04,1593.99
+SO-00519,2025-06-10,South,Office Supplies,Paper Ream,8,6.41,0.05,48.72,14.79
+SO-01491,2025-06-10,West,Furniture,Cabinet,1,293.48,0.0,293.48,51.45
+SO-00740,2025-06-10,Central,Technology,Printer,4,207.17,0.0,828.68,171.65
+SO-01159,2025-06-10,South,Furniture,Desk,5,305.09,0.1,1372.9,95.07
+SO-00001,2025-06-10,Central,Office Supplies,Stapler,1,12.54,0.0,12.54,3.95
+SO-00859,2025-06-10,West,Technology,Laptop,8,782.96,0.0,6263.68,1197.08
+SO-00799,2025-06-11,North,Furniture,Cabinet,1,278.51,0.0,278.51,45.9
+SO-02101,2025-06-11,North,Office Supplies,Stapler,6,13.52,0.05,77.06,22.96
+SO-01552,2025-06-11,South,Technology,Keyboard,3,50.86,0.0,152.58,37.04
+SO-00003,2025-06-11,South,Office Supplies,Paper Ream,1,6.42,0.0,6.42,1.98
+SO-01005,2025-06-11,West,Furniture,Office Chair,4,157.0,0.15,533.8,74.43
+SO-01310,2025-06-11,South,Office Supplies,Stapler,8,13.47,0.0,107.76,33.95
+SO-00469,2025-06-11,South,Furniture,Table,2,230.68,0.0,461.36,68.9
+SO-00660,2025-06-12,North,Office Supplies,Stapler,5,14.53,0.1,65.38,24.76
+SO-00015,2025-06-12,South,Office Supplies,Paper Ream,2,5.19,0.05,9.86,2.49
+SO-00896,2025-06-12,East,Furniture,Office Chair,5,225.79,0.0,1128.95,210.05
+SO-00307,2025-06-12,Central,Office Supplies,Notebook,3,8.11,0.0,24.33,6.92
+SO-01452,2025-06-12,North,Office Supplies,Notebook,6,7.97,0.05,45.43,12.2
+SO-00939,2025-06-12,North,Technology,Laptop,7,863.82,0.0,6046.74,995.83
+SO-01481,2025-06-13,North,Technology,Laptop,4,779.4,0.0,3117.6,706.91
+SO-01614,2025-06-13,West,Office Supplies,Stapler,3,14.75,0.0,44.25,14.43
+SO-00126,2025-06-13,North,Technology,Printer,5,195.95,0.0,979.75,145.52
+SO-01978,2025-06-13,East,Furniture,Cabinet,3,261.52,0.0,784.56,119.22
+SO-00854,2025-06-13,West,Office Supplies,Stapler,8,14.64,0.05,111.26,26.23
+SO-01214,2025-06-13,South,Furniture,Bookshelf,8,177.47,0.05,1348.77,249.98
+SO-01989,2025-06-13,South,Office Supplies,Paper Ream,4,5.59,0.1,20.12,5.51
+SO-02045,2025-06-14,South,Technology,Monitor,6,247.4,0.05,1410.18,382.48
+SO-00281,2025-06-14,North,Office Supplies,Paper Ream,4,6.0,0.0,24.0,7.7
+SO-00170,2025-06-14,South,Technology,Router,8,122.18,0.0,977.44,266.61
+SO-00477,2025-06-14,West,Office Supplies,Notebook,2,8.13,0.05,15.45,4.56
+SO-00858,2025-06-15,North,Office Supplies,Paper Ream,6,5.74,0.0,34.44,10.7
+SO-02139,2025-06-15,South,Technology,Router,3,133.27,0.05,379.82,91.72
+SO-00105,2025-06-15,West,Technology,Monitor,8,224.81,0.0,1798.48,394.4
+SO-01037,2025-06-15,West,Furniture,Office Chair,6,200.43,0.1,1082.32,211.81
+SO-00713,2025-06-15,North,Office Supplies,Paper Ream,4,6.38,0.0,25.52,6.63
+SO-00172,2025-06-15,West,Office Supplies,Notebook,1,8.42,0.1,7.58,2.27
+SO-01464,2025-06-15,West,Technology,Keyboard,1,45.9,0.0,45.9,7.16
+SO-00064,2025-06-15,South,Technology,Router,2,127.88,0.05,242.97,49.63
+SO-01530,2025-06-15,South,Technology,Monitor,6,255.61,0.0,1533.66,354.11
+SO-01851,2025-06-15,East,Technology,Router,6,119.03,0.0,714.18,147.72
+SO-00061,2025-06-15,West,Technology,Laptop,4,796.0,0.0,3184.0,756.47
+SO-00473,2025-06-15,East,Technology,Keyboard,7,52.66,0.1,331.76,45.85
+SO-02022,2025-06-16,West,Furniture,Bookshelf,6,182.6,0.05,1040.82,236.89
+SO-01466,2025-06-16,West,Technology,Printer,1,187.35,0.1,168.62,50.46
+SO-01130,2025-06-16,Central,Office Supplies,Pen Set,4,12.62,0.0,50.48,15.52
+SO-01825,2025-06-16,South,Furniture,Cabinet,4,262.04,0.0,1048.16,175.95
+SO-01629,2025-06-16,East,Office Supplies,Stapler,5,12.08,0.05,57.38,17.04
+SO-01819,2025-06-16,South,Furniture,Desk,8,272.21,0.05,2068.8,316.89
+SO-02103,2025-06-16,East,Furniture,Cabinet,8,271.97,0.0,2175.76,521.83
+SO-01687,2025-06-16,East,Furniture,Bookshelf,4,227.18,0.15,772.41,60.65
+SO-00347,2025-06-17,North,Office Supplies,Folders,4,5.0,0.0,20.0,6.12
+SO-00468,2025-06-18,East,Furniture,Table,5,270.45,0.0,1352.25,255.41
+SO-02110,2025-06-18,North,Technology,Router,3,132.42,0.05,377.4,97.28
+SO-00689,2025-06-18,North,Furniture,Cabinet,4,292.18,0.0,1168.72,206.52
+SO-00155,2025-06-18,West,Office Supplies,Stapler,6,14.52,0.0,87.12,21.67
+SO-00720,2025-06-18,West,Technology,Monitor,2,252.52,0.05,479.79,111.89
+SO-01883,2025-06-18,South,Office Supplies,Paper Ream,1,6.12,0.0,6.12,1.76
+SO-00836,2025-06-19,West,Office Supplies,Notebook,2,6.71,0.0,13.42,4.12
+SO-01554,2025-06-19,Central,Office Supplies,Paper Ream,7,6.09,0.1,38.37,11.82
+SO-01750,2025-06-19,West,Technology,Laptop,5,879.36,0.1,3957.12,391.64
+SO-01177,2025-06-19,South,Technology,Router,3,124.56,0.0,373.68,74.36
+SO-02120,2025-06-19,East,Technology,Router,8,123.46,0.1,888.91,181.01
+SO-00494,2025-06-20,West,Office Supplies,Folders,2,4.76,0.05,9.04,2.52
+SO-01660,2025-06-20,South,Furniture,Desk,7,275.59,0.0,1929.13,450.62
+SO-00460,2025-06-20,East,Office Supplies,Stapler,2,15.59,0.05,29.62,8.71
+SO-00594,2025-06-20,Central,Office Supplies,Notebook,6,7.89,0.0,47.34,11.53
+SO-01406,2025-06-21,East,Technology,Keyboard,2,58.24,0.15,99.01,11.02
+SO-00958,2025-06-21,West,Technology,Laptop,1,985.9,0.0,985.9,256.4
+SO-00151,2025-06-21,North,Office Supplies,Pen Set,7,11.32,0.0,79.24,28.91
+SO-00550,2025-06-21,West,Technology,Keyboard,1,59.73,0.0,59.73,13.99
+SO-02013,2025-06-21,North,Office Supplies,Notebook,1,9.21,0.0,9.21,3.43
+SO-01434,2025-06-21,East,Furniture,Office Chair,8,177.99,0.0,1423.92,267.9
+SO-00952,2025-06-21,East,Technology,Laptop,4,700.21,0.1,2520.76,591.08
+SO-01506,2025-06-22,North,Technology,Monitor,1,275.22,0.0,275.22,79.1
+SO-00556,2025-06-22,South,Furniture,Cabinet,5,281.5,0.0,1407.5,157.41
+SO-00530,2025-06-22,East,Office Supplies,Stapler,7,14.48,0.0,101.36,31.33
+SO-00023,2025-06-22,South,Furniture,Bookshelf,8,199.72,0.0,1597.76,278.6
+SO-00717,2025-06-22,South,Office Supplies,Notebook,4,7.77,0.1,27.97,9.57
+SO-01355,2025-06-22,North,Technology,Keyboard,7,57.65,0.0,403.55,98.54
+SO-02160,2025-06-22,East,Furniture,Table,8,249.68,0.0,1997.44,353.48
+SO-01265,2025-06-22,East,Technology,Keyboard,4,59.56,0.0,238.24,58.27
+SO-01136,2025-06-23,North,Furniture,Cabinet,3,238.34,0.0,715.02,130.79
+SO-00756,2025-06-23,East,Office Supplies,Notebook,7,8.82,0.05,58.65,13.75
+SO-00663,2025-06-23,West,Technology,Printer,6,193.44,0.0,1160.64,251.69
+SO-00776,2025-06-23,East,Technology,Monitor,2,272.66,0.0,545.32,100.25
+SO-00297,2025-06-23,West,Technology,Printer,6,181.16,0.0,1086.96,171.7
+SO-00109,2025-06-23,Central,Furniture,Table,5,230.38,0.1,1036.71,168.55
+SO-00674,2025-06-23,Central,Furniture,Cabinet,4,265.4,0.1,955.44,251.92
+SO-00040,2025-06-23,North,Technology,Monitor,5,295.96,0.0,1479.8,267.14
+SO-00818,2025-06-23,North,Office Supplies,Pen Set,8,11.74,0.05,89.22,28.97
+SO-01112,2025-06-23,West,Office Supplies,Pen Set,6,12.99,0.05,74.04,22.4
+SO-01368,2025-06-23,East,Technology,Laptop,3,796.89,0.15,2032.07,273.19
+SO-00075,2025-06-23,South,Furniture,Bookshelf,1,203.16,0.05,193.0,32.54
+SO-01748,2025-06-24,East,Furniture,Office Chair,3,180.78,0.0,542.34,111.29
+SO-00138,2025-06-24,North,Technology,Laptop,5,846.83,0.0,4234.15,978.74
+SO-01274,2025-06-24,West,Furniture,Desk,2,332.21,0.05,631.2,138.36
+SO-01956,2025-06-24,North,Office Supplies,Paper Ream,5,5.7,0.05,27.08,7.87
+SO-01152,2025-06-24,Central,Furniture,Office Chair,5,174.15,0.0,870.75,140.62
+SO-01055,2025-06-24,West,Technology,Laptop,3,809.62,0.1,2185.97,393.14
+SO-00486,2025-06-24,Central,Office Supplies,Notebook,6,8.5,0.0,51.0,17.96
+SO-01733,2025-06-24,East,Technology,Keyboard,8,57.05,0.05,433.58,108.34
+SO-00328,2025-06-24,West,Office Supplies,Paper Ream,8,6.05,0.0,48.4,16.52
+SO-00375,2025-06-25,East,Furniture,Desk,1,303.51,0.0,303.51,61.78
+SO-00619,2025-06-25,South,Office Supplies,Stapler,6,15.11,0.0,90.66,20.84
+SO-00543,2025-06-25,Central,Furniture,Bookshelf,2,233.87,0.1,420.97,91.54
+SO-00754,2025-06-26,South,Office Supplies,Stapler,6,11.36,0.0,68.16,26.26
+SO-00510,2025-06-26,Central,Technology,Printer,3,180.16,0.0,540.48,154.45
+SO-01073,2025-06-26,North,Technology,Printer,2,189.73,0.05,360.49,60.67
+SO-00787,2025-06-26,Central,Office Supplies,Stapler,7,11.89,0.05,79.07,28.19
+SO-02142,2025-06-26,South,Technology,Router,3,112.8,0.1,304.56,66.29
+SO-01549,2025-06-26,West,Technology,Keyboard,3,56.59,0.0,169.77,36.69
+SO-02187,2025-06-26,Central,Office Supplies,Pen Set,4,11.03,0.05,41.91,15.68
+SO-00767,2025-06-27,West,Furniture,Cabinet,8,216.69,0.1,1560.17,285.24
+SO-01728,2025-06-27,East,Office Supplies,Paper Ream,3,6.1,0.1,16.47,5.84
+SO-00412,2025-06-27,South,Office Supplies,Paper Ream,5,5.97,0.1,26.86,8.33
+SO-01854,2025-06-27,North,Furniture,Desk,3,296.94,0.1,801.74,151.81
+SO-02117,2025-06-27,South,Furniture,Bookshelf,6,201.34,0.0,1208.04,233.34
+SO-01034,2025-06-27,East,Office Supplies,Folders,7,5.26,0.0,36.82,11.74
+SO-01419,2025-06-28,North,Technology,Laptop,5,820.75,0.05,3898.56,690.18
+SO-01981,2025-06-28,West,Office Supplies,Folders,8,4.8,0.0,38.4,10.35
+SO-00050,2025-06-28,West,Furniture,Table,6,234.31,0.1,1265.27,231.12
+SO-00730,2025-06-28,North,Technology,Router,4,116.56,0.0,466.24,113.15
+SO-00056,2025-06-28,North,Technology,Keyboard,6,52.49,0.0,314.94,79.54
+SO-01803,2025-06-28,South,Office Supplies,Pen Set,6,12.1,0.0,72.6,23.61
+SO-01324,2025-06-29,North,Office Supplies,Paper Ream,6,6.07,0.0,36.42,9.33
+SO-01323,2025-06-29,East,Technology,Router,7,123.17,0.0,862.19,215.32
+SO-00666,2025-06-29,North,Office Supplies,Paper Ream,8,5.62,0.05,42.71,14.92
+SO-01099,2025-06-29,West,Furniture,Office Chair,3,181.79,0.0,545.37,124.67
+SO-02019,2025-06-30,South,Technology,Router,2,113.2,0.0,226.4,41.53
+SO-00228,2025-06-30,East,Office Supplies,Paper Ream,8,5.84,0.0,46.72,15.44
+SO-00798,2025-06-30,North,Technology,Keyboard,1,50.5,0.05,47.97,8.87
+SO-02153,2025-06-30,East,Technology,Monitor,4,264.41,0.05,1004.76,219.65
+SO-02086,2025-06-30,West,Furniture,Cabinet,3,261.51,0.0,784.53,174.64
+SO-01126,2025-07-01,Central,Office Supplies,Notebook,3,7.55,0.1,20.38,7.34
+SO-01760,2025-07-01,South,Technology,Monitor,8,271.06,0.0,2168.48,575.08
+SO-02034,2025-07-01,East,Technology,Monitor,6,278.24,0.0,1669.44,329.66
+SO-00505,2025-07-01,East,Office Supplies,Folders,2,4.63,0.1,8.33,2.56
+SO-00607,2025-07-01,North,Technology,Keyboard,2,49.27,0.0,98.54,22.85
+SO-01632,2025-07-02,North,Office Supplies,Stapler,4,13.25,0.0,53.0,14.72
+SO-00173,2025-07-02,West,Furniture,Desk,7,351.39,0.15,2090.77,508.41
+SO-00500,2025-07-02,South,Technology,Laptop,2,769.72,0.05,1462.47,314.97
+SO-01983,2025-07-02,North,Office Supplies,Folders,1,4.33,0.0,4.33,1.14
+SO-00936,2025-07-02,North,Technology,Router,3,106.54,0.05,303.64,57.69
+SO-01201,2025-07-02,West,Technology,Printer,6,180.48,0.0,1082.88,220.78
+SO-01507,2025-07-02,North,Furniture,Office Chair,5,172.58,0.0,862.9,116.93
+SO-01836,2025-07-02,North,Office Supplies,Stapler,4,16.77,0.0,67.08,22.8
+SO-01535,2025-07-02,West,Technology,Monitor,3,224.75,0.0,674.25,151.51
+SO-01238,2025-07-02,West,Office Supplies,Folders,1,4.32,0.0,4.32,1.15
+SO-01484,2025-07-02,West,Furniture,Office Chair,4,190.5,0.1,685.8,123.05
+SO-01145,2025-07-03,West,Technology,Router,4,108.33,0.0,433.32,92.39
+SO-01789,2025-07-03,North,Technology,Printer,6,201.97,0.0,1211.82,305.09
+SO-01884,2025-07-03,North,Furniture,Office Chair,2,179.18,0.05,340.44,58.83
+SO-00775,2025-07-03,South,Technology,Monitor,4,258.39,0.0,1033.56,152.06
+SO-01478,2025-07-03,Central,Technology,Router,8,117.24,0.0,937.92,284.42
+SO-01826,2025-07-04,East,Furniture,Desk,4,366.35,0.1,1318.86,311.65
+SO-02100,2025-07-04,East,Furniture,Bookshelf,6,201.8,0.05,1150.26,206.92
+SO-00208,2025-07-04,East,Technology,Printer,4,178.44,0.05,678.07,133.97
+SO-02115,2025-07-04,East,Technology,Laptop,7,881.12,0.05,5859.45,793.71
+SO-00043,2025-07-04,Central,Technology,Printer,7,188.52,0.0,1319.64,400.81
+SO-00033,2025-07-04,West,Technology,Monitor,7,253.05,0.0,1771.35,454.59
+SO-00480,2025-07-04,West,Technology,Printer,7,192.59,0.1,1213.32,252.85
+SO-00654,2025-07-05,North,Technology,Router,4,112.46,0.1,404.86,108.58
+SO-00784,2025-07-05,Central,Technology,Keyboard,8,58.44,0.0,467.52,79.09
+SO-01846,2025-07-05,North,Office Supplies,Notebook,4,7.99,0.1,28.76,7.67
+SO-01151,2025-07-05,West,Office Supplies,Stapler,1,12.84,0.0,12.84,4.06
+SO-00487,2025-07-05,Central,Technology,Laptop,7,794.72,0.0,5563.04,1276.19
+SO-02125,2025-07-05,North,Furniture,Bookshelf,1,194.64,0.0,194.64,39.8
+SO-00337,2025-07-06,South,Technology,Keyboard,1,50.27,0.0,50.27,11.51
+SO-01622,2025-07-06,North,Office Supplies,Folders,5,5.16,0.0,25.8,7.22
+SO-01275,2025-07-06,West,Office Supplies,Pen Set,6,12.61,0.0,75.66,24.64
+SO-01815,2025-07-06,South,Technology,Router,8,114.04,0.0,912.32,149.43
+SO-00987,2025-07-06,West,Office Supplies,Folders,8,4.71,0.05,35.8,10.76
+SO-00781,2025-07-06,West,Technology,Keyboard,3,54.71,0.05,155.92,30.79
+SO-02037,2025-07-06,South,Technology,Router,8,112.66,0.0,901.28,280.77
+SO-01300,2025-07-07,Central,Technology,Keyboard,7,52.77,0.0,369.39,81.39
+SO-01161,2025-07-07,East,Office Supplies,Notebook,4,8.14,0.15,27.68,8.42
+SO-00545,2025-07-07,West,Furniture,Bookshelf,5,224.94,0.1,1012.23,221.67
+SO-00077,2025-07-07,West,Technology,Printer,5,189.14,0.1,851.13,181.45
+SO-00129,2025-07-07,North,Furniture,Table,1,230.32,0.0,230.32,35.67
+SO-00893,2025-07-07,East,Office Supplies,Folders,1,4.6,0.0,4.6,1.47
+SO-00750,2025-07-07,Central,Furniture,Desk,1,275.82,0.05,262.03,14.56
+SO-00388,2025-07-07,West,Furniture,Table,6,274.88,0.0,1649.28,238.73
+SO-01007,2025-07-07,South,Office Supplies,Pen Set,6,10.91,0.0,65.46,23.55
+SO-01831,2025-07-08,South,Office Supplies,Stapler,5,14.77,0.0,73.85,24.44
+SO-01058,2025-07-08,South,Technology,Router,8,108.39,0.0,867.12,250.95
+SO-00147,2025-07-08,East,Office Supplies,Pen Set,4,11.78,0.0,47.12,14.75
+SO-01541,2025-07-08,South,Office Supplies,Pen Set,6,11.7,0.15,59.67,17.15
+SO-00418,2025-07-08,South,Technology,Keyboard,8,52.11,0.0,416.88,103.24
+SO-00393,2025-07-08,West,Office Supplies,Pen Set,3,13.64,0.0,40.92,13.04
+SO-01319,2025-07-08,North,Furniture,Desk,8,350.76,0.0,2806.08,514.01
+SO-01495,2025-07-08,West,Technology,Router,6,118.25,0.0,709.5,192.17
+SO-01131,2025-07-08,East,Technology,Router,7,125.18,0.15,744.82,135.94
+SO-01702,2025-07-08,Central,Office Supplies,Pen Set,8,11.55,0.0,92.4,34.4
+SO-01798,2025-07-09,Central,Technology,Keyboard,1,54.72,0.05,51.98,11.19
+SO-00980,2025-07-09,Central,Furniture,Cabinet,5,279.27,0.0,1396.35,186.54
+SO-01405,2025-07-09,South,Technology,Printer,6,195.57,0.0,1173.42,318.41
+SO-01391,2025-07-09,East,Technology,Printer,3,198.87,0.05,566.78,153.47
+SO-01858,2025-07-09,West,Office Supplies,Folders,1,4.87,0.15,4.14,1.29
+SO-00804,2025-07-09,East,Furniture,Table,2,228.84,0.05,434.8,86.42
+SO-00629,2025-07-09,South,Office Supplies,Paper Ream,5,6.0,0.05,28.5,9.06
+SO-00078,2025-07-09,South,Office Supplies,Folders,7,5.24,0.0,36.68,12.35
+SO-00495,2025-07-09,North,Technology,Laptop,5,887.17,0.0,4435.85,1074.33
+SO-01938,2025-07-10,South,Office Supplies,Stapler,5,14.8,0.15,62.9,17.56
+SO-01054,2025-07-10,West,Technology,Monitor,8,257.91,0.0,2063.28,426.6
+SO-01160,2025-07-10,South,Office Supplies,Folders,6,5.37,0.0,32.22,7.73
+SO-01384,2025-07-10,Central,Office Supplies,Notebook,6,8.25,0.15,42.08,15.52
+SO-02105,2025-07-10,Central,Furniture,Table,7,262.17,0.0,1835.19,321.1
+SO-01192,2025-07-10,West,Technology,Laptop,7,900.86,0.0,6306.02,1320.08
+SO-00539,2025-07-10,Central,Office Supplies,Paper Ream,7,6.03,0.0,42.21,12.45
+SO-01950,2025-07-10,South,Technology,Keyboard,4,49.09,0.0,196.36,48.96
+SO-01072,2025-07-11,North,Furniture,Office Chair,1,141.67,0.05,134.59,7.74
+SO-00687,2025-07-11,Central,Furniture,Table,2,243.5,0.0,487.0,112.61
+SO-00511,2025-07-11,Central,Technology,Monitor,7,293.53,0.0,2054.71,411.73
+SO-01031,2025-07-11,East,Furniture,Office Chair,1,185.99,0.0,185.99,32.42
+SO-01762,2025-07-11,West,Office Supplies,Notebook,5,8.28,0.05,39.33,13.49
+SO-01628,2025-07-11,West,Furniture,Table,2,245.79,0.0,491.58,77.95
+SO-01781,2025-07-12,East,Furniture,Cabinet,2,243.26,0.0,486.52,106.56
+SO-01696,2025-07-12,West,Technology,Monitor,2,290.91,0.0,581.82,108.86
+SO-00606,2025-07-12,South,Furniture,Bookshelf,2,201.77,0.05,383.36,50.42
+SO-01655,2025-07-12,West,Office Supplies,Pen Set,8,12.11,0.05,92.04,30.67
+SO-00150,2025-07-12,South,Furniture,Office Chair,5,137.8,0.0,689.0,134.57
+SO-00200,2025-07-12,South,Office Supplies,Stapler,7,14.73,0.1,92.8,30.97
+SO-00377,2025-07-12,Central,Technology,Printer,5,213.95,0.0,1069.75,162.48
+SO-00335,2025-07-12,North,Technology,Printer,2,188.56,0.05,358.26,74.06
+SO-01237,2025-07-13,East,Technology,Printer,2,168.56,0.0,337.12,58.95
+SO-00651,2025-07-13,West,Technology,Keyboard,6,49.14,0.0,294.84,49.2
+SO-02164,2025-07-14,West,Furniture,Table,6,258.74,0.0,1552.44,219.75
+SO-01680,2025-07-14,East,Office Supplies,Folders,2,4.48,0.1,8.06,2.11
+SO-01233,2025-07-14,South,Furniture,Office Chair,3,192.26,0.15,490.26,89.44
+SO-00420,2025-07-14,West,Technology,Laptop,2,917.7,0.05,1743.63,335.47
+SO-02058,2025-07-14,West,Technology,Keyboard,2,54.19,0.0,108.38,30.7
+SO-00128,2025-07-14,West,Furniture,Table,6,237.46,0.05,1353.52,176.27
+SO-01576,2025-07-15,East,Furniture,Office Chair,8,201.99,0.05,1535.12,300.44
+SO-01630,2025-07-15,West,Technology,Laptop,3,774.54,0.0,2323.62,606.75
+SO-00314,2025-07-15,East,Furniture,Cabinet,2,283.35,0.0,566.7,99.87
+SO-00557,2025-07-15,South,Office Supplies,Paper Ream,6,5.6,0.1,30.24,10.24
+SO-02001,2025-07-15,North,Furniture,Bookshelf,6,208.36,0.05,1187.65,234.44
+SO-00490,2025-07-16,Central,Technology,Router,7,113.03,0.1,712.09,167.19
+SO-01906,2025-07-16,West,Technology,Router,2,117.27,0.0,234.54,65.68
+SO-00843,2025-07-16,East,Technology,Router,6,107.98,0.0,647.88,135.69
+SO-00644,2025-07-16,North,Technology,Laptop,4,795.01,0.0,3180.04,622.17
+SO-01896,2025-07-16,West,Office Supplies,Stapler,5,14.32,0.0,71.6,23.35
+SO-00585,2025-07-16,North,Furniture,Office Chair,5,173.17,0.0,865.85,100.87
+SO-00164,2025-07-16,North,Office Supplies,Stapler,4,15.1,0.1,54.36,15.64
+SO-00915,2025-07-16,West,Furniture,Office Chair,5,200.82,0.05,953.89,193.44
+SO-00216,2025-07-17,West,Office Supplies,Notebook,7,8.26,0.15,49.15,12.08
+SO-00256,2025-07-17,Central,Technology,Printer,3,192.22,0.05,547.83,120.15
+SO-01102,2025-07-17,West,Office Supplies,Notebook,7,8.7,0.0,60.9,15.73
+SO-02005,2025-07-17,South,Technology,Keyboard,7,50.01,0.1,315.06,49.64
+SO-01183,2025-07-17,West,Furniture,Office Chair,1,168.37,0.1,151.53,25.13
+SO-02165,2025-07-18,West,Office Supplies,Pen Set,2,14.03,0.0,28.06,8.27
+SO-00062,2025-07-18,West,Office Supplies,Pen Set,1,12.05,0.15,10.24,2.98
+SO-01681,2025-07-18,Central,Office Supplies,Notebook,2,8.02,0.0,16.04,4.27
+SO-01101,2025-07-18,North,Furniture,Cabinet,8,261.63,0.05,1988.39,325.65
+SO-00795,2025-07-18,South,Office Supplies,Pen Set,6,11.06,0.0,66.36,18.88
+SO-00024,2025-07-18,Central,Office Supplies,Pen Set,2,10.39,0.05,19.74,5.74
+SO-00302,2025-07-18,East,Furniture,Cabinet,3,238.84,0.15,609.04,130.73
+SO-00727,2025-07-18,South,Office Supplies,Pen Set,6,12.85,0.0,77.1,23.84
+SO-00391,2025-07-18,East,Technology,Keyboard,1,52.59,0.15,44.7,12.04
+SO-01154,2025-07-19,South,Office Supplies,Stapler,3,13.77,0.1,37.18,10.45
+SO-01223,2025-07-19,West,Office Supplies,Paper Ream,4,6.31,0.05,23.98,6.44
+SO-01199,2025-07-19,West,Office Supplies,Pen Set,2,11.87,0.0,23.74,6.7
+SO-00026,2025-07-19,East,Technology,Router,3,128.05,0.1,345.74,63.58
+SO-00614,2025-07-20,Central,Technology,Laptop,1,895.28,0.05,850.52,187.54
+SO-01279,2025-07-20,North,Furniture,Bookshelf,8,218.15,0.05,1657.94,216.34
+SO-00361,2025-07-20,East,Technology,Keyboard,3,55.06,0.0,165.18,44.87
+SO-00235,2025-07-20,West,Technology,Router,2,123.1,0.0,246.2,42.84
+SO-02060,2025-07-20,South,Office Supplies,Paper Ream,2,6.1,0.0,12.2,3.82
+SO-00773,2025-07-20,East,Technology,Laptop,8,785.16,0.0,6281.28,1475.0
+SO-00933,2025-07-21,North,Technology,Keyboard,5,53.2,0.1,239.4,39.24
+SO-00792,2025-07-21,West,Furniture,Office Chair,4,164.9,0.0,659.6,139.88
+SO-01917,2025-07-21,North,Technology,Laptop,5,845.14,0.0,4225.7,836.9
+SO-02000,2025-07-21,West,Office Supplies,Paper Ream,3,6.71,0.05,19.12,5.87
+SO-00693,2025-07-21,West,Technology,Printer,6,167.29,0.05,953.55,207.75
+SO-00706,2025-07-21,South,Furniture,Table,3,264.43,0.0,793.29,119.04
+SO-01804,2025-07-21,West,Office Supplies,Notebook,6,9.21,0.05,52.5,16.48
+SO-00699,2025-07-22,East,Technology,Router,5,116.98,0.1,526.41,166.91
+SO-02129,2025-07-22,East,Office Supplies,Folders,8,4.93,0.05,37.47,13.02
+SO-00058,2025-07-22,Central,Technology,Monitor,4,290.81,0.0,1163.24,221.31
+SO-00779,2025-07-22,West,Office Supplies,Notebook,8,8.72,0.1,62.78,17.67
+SO-00489,2025-07-22,West,Technology,Monitor,2,274.3,0.0,548.6,132.68
+SO-01243,2025-07-22,North,Furniture,Desk,4,335.34,0.0,1341.36,243.71
+SO-02041,2025-07-23,North,Office Supplies,Notebook,3,8.96,0.0,26.88,8.07
+SO-00497,2025-07-23,South,Technology,Printer,3,201.81,0.1,544.89,81.49
+SO-01688,2025-07-23,West,Technology,Printer,7,201.6,0.1,1270.08,192.22
+SO-00898,2025-07-23,West,Technology,Monitor,3,269.41,0.0,808.23,199.19
+SO-00120,2025-07-23,Central,Technology,Router,4,137.14,0.05,521.13,138.33
+SO-00011,2025-07-24,South,Furniture,Office Chair,5,192.35,0.0,961.75,165.76
+SO-02162,2025-07-24,West,Furniture,Bookshelf,3,194.55,0.0,583.65,78.53
+SO-01862,2025-07-24,West,Office Supplies,Pen Set,5,11.91,0.0,59.55,19.83
+SO-00786,2025-07-24,East,Furniture,Office Chair,3,174.23,0.1,470.42,65.04
+SO-01354,2025-07-24,North,Technology,Keyboard,2,50.03,0.0,100.06,15.76
+SO-02018,2025-07-24,South,Furniture,Office Chair,8,173.64,0.0,1389.12,292.39
+SO-02107,2025-07-24,South,Office Supplies,Stapler,2,14.79,0.05,28.1,8.06
+SO-01844,2025-07-25,East,Technology,Laptop,2,949.46,0.15,1614.08,388.34
+SO-00770,2025-07-25,North,Office Supplies,Notebook,8,8.62,0.05,65.51,19.42
+SO-00533,2025-07-25,East,Office Supplies,Pen Set,3,10.8,0.1,29.16,9.87
+SO-00459,2025-07-25,East,Furniture,Table,7,256.7,0.0,1796.9,408.13
+SO-01443,2025-07-25,Central,Technology,Laptop,5,771.8,0.0,3859.0,784.12
+SO-00764,2025-07-26,South,Furniture,Desk,5,306.14,0.0,1530.7,292.18
+SO-00972,2025-07-26,East,Furniture,Desk,3,315.06,0.05,897.92,159.36
+SO-01676,2025-07-26,East,Technology,Laptop,8,873.34,0.05,6637.38,1615.93
+SO-01227,2025-07-26,South,Technology,Laptop,4,837.04,0.1,3013.34,572.17
+SO-02134,2025-07-26,West,Furniture,Office Chair,8,195.1,0.0,1560.8,215.92
+SO-00499,2025-07-26,North,Technology,Monitor,1,244.96,0.05,232.71,47.87
+SO-00408,2025-07-26,South,Furniture,Bookshelf,2,193.32,0.0,386.64,66.56
+SO-01090,2025-07-26,West,Technology,Keyboard,2,62.58,0.0,125.16,26.43
+SO-01185,2025-07-26,South,Technology,Keyboard,6,54.15,0.0,324.9,70.15
+SO-00241,2025-07-27,East,Furniture,Bookshelf,6,193.88,0.0,1163.28,244.25
+SO-00908,2025-07-27,South,Furniture,Table,4,213.23,0.05,810.27,168.57
+SO-00922,2025-07-27,North,Technology,Laptop,8,906.35,0.0,7250.8,2089.95
+SO-01710,2025-07-27,South,Furniture,Table,3,254.1,0.0,762.3,113.35
+SO-01228,2025-07-27,West,Technology,Laptop,2,748.18,0.0,1496.36,364.55
+SO-01640,2025-07-28,East,Office Supplies,Folders,1,5.69,0.05,5.41,1.7
+SO-00301,2025-07-28,North,Furniture,Cabinet,6,281.36,0.0,1688.16,174.12
+SO-01342,2025-07-28,North,Furniture,Bookshelf,8,237.54,0.0,1900.32,469.26
+SO-00917,2025-07-28,South,Office Supplies,Folders,7,5.48,0.1,34.52,12.37
+SO-00430,2025-07-28,South,Technology,Keyboard,6,52.93,0.0,317.58,67.75
+SO-00071,2025-07-28,North,Furniture,Table,2,211.64,0.0,423.28,94.26
+SO-01328,2025-07-28,East,Office Supplies,Notebook,3,7.78,0.0,23.34,6.61
+SO-01085,2025-07-28,North,Technology,Printer,7,193.12,0.0,1351.84,221.62
+SO-01056,2025-07-29,West,Office Supplies,Stapler,6,14.59,0.05,83.16,26.88
+SO-02193,2025-07-29,North,Office Supplies,Paper Ream,1,5.8,0.05,5.51,1.91
+SO-00455,2025-07-29,North,Technology,Laptop,3,852.8,0.05,2430.48,645.79
+SO-01059,2025-07-29,West,Office Supplies,Folders,6,4.86,0.05,27.7,7.89
+SO-01898,2025-07-29,West,Technology,Printer,2,193.17,0.0,386.34,77.18
+SO-00405,2025-07-29,Central,Office Supplies,Folders,3,5.56,0.1,15.01,4.84
+SO-00409,2025-07-29,East,Technology,Router,3,116.23,0.0,348.69,50.81
+SO-01568,2025-07-29,Central,Technology,Router,7,117.2,0.15,697.34,109.02
+SO-01088,2025-07-30,Central,Technology,Router,7,133.27,0.0,932.89,233.85
+SO-01489,2025-07-30,West,Furniture,Office Chair,6,189.2,0.05,1078.44,184.15
+SO-00568,2025-07-30,Central,Office Supplies,Stapler,7,15.37,0.1,96.83,32.46
+SO-00868,2025-07-31,Central,Furniture,Cabinet,2,258.64,0.05,491.42,121.29
+SO-00608,2025-07-31,North,Furniture,Bookshelf,1,197.31,0.0,197.31,35.96
+SO-00992,2025-07-31,West,Office Supplies,Stapler,2,14.18,0.1,25.52,7.66
+SO-02066,2025-07-31,East,Furniture,Desk,5,310.15,0.1,1395.68,231.93
+SO-00052,2025-07-31,West,Technology,Router,1,119.36,0.1,107.42,18.6
+SO-00956,2025-07-31,Central,Technology,Monitor,8,310.88,0.05,2362.69,643.13
+SO-01856,2025-07-31,South,Technology,Router,1,118.06,0.0,118.06,30.85
+SO-01016,2025-08-01,West,Technology,Laptop,8,811.9,0.05,6170.44,1340.63
+SO-00259,2025-08-01,South,Furniture,Bookshelf,7,231.38,0.1,1457.69,293.65
+SO-00125,2025-08-02,North,Office Supplies,Paper Ream,5,5.9,0.1,26.55,7.08
+SO-00189,2025-08-02,North,Technology,Keyboard,3,50.34,0.0,151.02,25.24
+SO-01729,2025-08-02,East,Furniture,Office Chair,4,198.69,0.0,794.76,199.47
+SO-01332,2025-08-02,North,Technology,Laptop,1,808.07,0.0,808.07,207.73
+SO-02177,2025-08-02,South,Furniture,Cabinet,3,299.63,0.0,898.89,165.61
+SO-00515,2025-08-02,East,Technology,Monitor,2,238.61,0.0,477.22,100.84
+SO-01002,2025-08-02,North,Office Supplies,Folders,8,4.9,0.0,39.2,13.98
+SO-00089,2025-08-03,Central,Office Supplies,Pen Set,4,11.51,0.0,46.04,12.64
+SO-01193,2025-08-03,West,Technology,Printer,5,164.36,0.05,780.71,165.84
+SO-00999,2025-08-03,East,Technology,Printer,8,163.03,0.1,1173.82,290.4
+SO-01022,2025-08-03,East,Furniture,Desk,4,325.37,0.0,1301.48,291.5
+SO-00342,2025-08-03,South,Office Supplies,Pen Set,6,11.04,0.0,66.24,15.92
+SO-02004,2025-08-04,West,Technology,Keyboard,5,52.49,0.1,236.2,52.72
+SO-00928,2025-08-04,South,Technology,Keyboard,2,57.6,0.1,103.68,23.52
+SO-00627,2025-08-04,West,Technology,Monitor,3,253.39,0.1,684.15,163.37
+SO-01556,2025-08-04,West,Technology,Monitor,7,284.32,0.05,1890.73,381.83
+SO-01695,2025-08-04,East,Office Supplies,Paper Ream,8,5.76,0.05,43.78,14.96
+SO-01413,2025-08-05,East,Technology,Laptop,8,752.29,0.05,5717.4,1571.21
+SO-01021,2025-08-05,West,Office Supplies,Paper Ream,5,6.2,0.0,31.0,9.88
+SO-01366,2025-08-05,North,Technology,Laptop,4,848.44,0.1,3054.38,706.3
+SO-00053,2025-08-05,West,Office Supplies,Paper Ream,8,6.02,0.1,43.34,11.33
+SO-00735,2025-08-06,East,Furniture,Cabinet,4,244.54,0.0,978.16,171.33
+SO-00501,2025-08-06,West,Office Supplies,Pen Set,6,11.45,0.05,65.26,23.27
+SO-00806,2025-08-06,Central,Office Supplies,Pen Set,7,11.92,0.1,75.1,23.42
+SO-00905,2025-08-06,West,Technology,Keyboard,8,49.79,0.1,358.49,71.44
+SO-01954,2025-08-06,East,Furniture,Cabinet,3,265.41,0.05,756.42,118.32
+SO-01944,2025-08-06,South,Office Supplies,Paper Ream,2,5.58,0.0,11.16,3.38
+SO-01057,2025-08-06,West,Technology,Router,2,118.62,0.0,237.24,44.62
+SO-00127,2025-08-06,South,Technology,Laptop,7,792.54,0.0,5547.78,980.03
+SO-00918,2025-08-06,North,Furniture,Bookshelf,5,199.79,0.0,998.95,113.92
+SO-00384,2025-08-07,North,Technology,Laptop,8,822.08,0.1,5918.98,1323.39
+SO-01017,2025-08-07,Central,Technology,Laptop,5,775.56,0.0,3877.8,846.42
+SO-00348,2025-08-07,Central,Office Supplies,Paper Ream,6,6.04,0.05,34.43,9.58
+SO-00031,2025-08-07,Central,Technology,Monitor,1,273.38,0.0,273.38,55.83
+SO-01459,2025-08-07,South,Furniture,Office Chair,3,182.23,0.05,519.36,83.7
+SO-00746,2025-08-07,South,Furniture,Bookshelf,2,230.26,0.05,437.49,85.19
+SO-02094,2025-08-08,North,Technology,Monitor,5,267.93,0.0,1339.65,256.15
+SO-01074,2025-08-08,North,Office Supplies,Paper Ream,2,7.07,0.0,14.14,4.65
+SO-00762,2025-08-08,South,Technology,Printer,6,184.94,0.0,1109.64,339.7
+SO-00048,2025-08-09,South,Furniture,Desk,2,342.11,0.0,684.22,114.17
+SO-00448,2025-08-09,West,Technology,Laptop,1,893.04,0.05,848.39,160.06
+SO-01575,2025-08-09,East,Office Supplies,Paper Ream,4,6.07,0.05,23.07,7.48
+SO-00647,2025-08-09,North,Office Supplies,Stapler,8,12.82,0.0,102.56,29.29
+SO-01635,2025-08-09,Central,Furniture,Office Chair,1,176.64,0.05,167.81,28.59
+SO-01147,2025-08-09,East,Furniture,Office Chair,3,196.51,0.05,560.05,102.26
+SO-00899,2025-08-10,North,Furniture,Bookshelf,1,220.98,0.0,220.98,44.38
+SO-00989,2025-08-10,Central,Furniture,Office Chair,6,181.13,0.0,1086.78,219.54
+SO-02109,2025-08-10,South,Technology,Monitor,6,242.73,0.0,1456.38,285.77
+SO-01848,2025-08-10,South,Furniture,Cabinet,3,318.85,0.0,956.55,179.61
+SO-02049,2025-08-10,North,Technology,Monitor,4,288.27,0.1,1037.77,250.68
+SO-00243,2025-08-10,Central,Technology,Printer,4,198.38,0.05,753.84,177.77
+SO-01025,2025-08-10,North,Furniture,Bookshelf,2,202.72,0.1,364.9,65.1
+SO-01365,2025-08-11,South,Technology,Printer,1,200.68,0.15,170.58,46.47
+SO-00135,2025-08-11,East,Technology,Monitor,4,252.47,0.05,959.39,192.27
+SO-00163,2025-08-11,South,Office Supplies,Paper Ream,3,6.57,0.0,19.71,6.27
+SO-01395,2025-08-11,South,Technology,Monitor,2,271.75,0.0,543.5,132.9
+SO-01697,2025-08-12,Central,Office Supplies,Folders,2,5.51,0.05,10.47,3.68
+SO-01401,2025-08-12,North,Furniture,Table,8,236.54,0.0,1892.32,243.34
+SO-02179,2025-08-12,North,Furniture,Desk,6,355.45,0.05,2026.06,394.0
+SO-02090,2025-08-12,East,Office Supplies,Folders,3,4.9,0.0,14.7,3.85
+SO-00552,2025-08-12,South,Technology,Keyboard,2,56.69,0.0,113.38,18.94
+SO-00069,2025-08-12,North,Office Supplies,Stapler,1,13.85,0.0,13.85,3.28
+SO-00368,2025-08-12,East,Technology,Keyboard,5,54.84,0.05,260.49,59.37
+SO-00686,2025-08-13,Central,Technology,Printer,3,179.48,0.05,511.52,127.31
+SO-01834,2025-08-13,East,Furniture,Table,3,227.75,0.0,683.25,96.04
+SO-00586,2025-08-13,West,Office Supplies,Stapler,4,13.59,0.05,51.64,12.57
+SO-00404,2025-08-13,East,Furniture,Bookshelf,2,193.35,0.1,348.03,76.12
+SO-00844,2025-08-14,North,Technology,Monitor,5,226.33,0.0,1131.65,211.46
+SO-01364,2025-08-14,East,Technology,Router,4,133.47,0.05,507.19,112.72
+SO-00209,2025-08-14,North,Technology,Router,5,104.75,0.0,523.75,112.63
+SO-00913,2025-08-15,West,Technology,Monitor,3,256.36,0.0,769.08,108.33
+SO-00258,2025-08-15,West,Office Supplies,Paper Ream,3,5.28,0.0,15.84,4.94
+SO-01662,2025-08-15,South,Office Supplies,Stapler,8,12.36,0.05,93.94,35.26
+SO-00279,2025-08-15,Central,Furniture,Office Chair,8,163.85,0.0,1310.8,312.62
+SO-00531,2025-08-15,South,Office Supplies,Notebook,4,7.49,0.15,25.47,6.83
+SO-01880,2025-08-16,North,Technology,Router,4,109.23,0.1,393.23,90.2
+SO-01340,2025-08-16,East,Office Supplies,Stapler,1,13.0,0.0,13.0,4.09
+SO-01026,2025-08-17,West,Furniture,Office Chair,6,180.08,0.1,972.43,132.81
+SO-01453,2025-08-17,East,Furniture,Table,6,208.6,0.05,1189.02,160.75
+SO-01225,2025-08-17,North,Technology,Keyboard,5,53.1,0.1,238.95,72.35
+SO-00283,2025-08-17,South,Technology,Keyboard,4,55.41,0.0,221.64,31.73
+SO-01997,2025-08-17,West,Technology,Laptop,8,997.74,0.05,7582.82,1752.6
+SO-00826,2025-08-17,North,Office Supplies,Pen Set,4,11.58,0.0,46.32,18.02
+SO-01608,2025-08-17,Central,Office Supplies,Notebook,6,8.67,0.0,52.02,15.41
+SO-01865,2025-08-18,Central,Office Supplies,Pen Set,3,11.84,0.05,33.74,13.73
+SO-01810,2025-08-18,West,Office Supplies,Folders,5,6.02,0.0,30.1,8.99
+SO-01972,2025-08-18,West,Office Supplies,Stapler,6,14.19,0.0,85.14,26.73
+SO-01874,2025-08-18,East,Furniture,Cabinet,4,291.62,0.0,1166.48,150.93
+SO-02194,2025-08-18,East,Technology,Printer,2,204.6,0.0,409.2,103.63
+SO-01772,2025-08-18,West,Office Supplies,Notebook,4,8.05,0.0,32.2,9.13
+SO-00046,2025-08-18,West,Office Supplies,Notebook,6,7.93,0.05,45.2,13.56
+SO-01559,2025-08-18,West,Office Supplies,Folders,7,4.86,0.05,32.32,11.36
+SO-01879,2025-08-18,West,Technology,Printer,4,195.51,0.15,664.73,116.01
+SO-00244,2025-08-18,North,Technology,Monitor,8,231.38,0.0,1851.04,360.7
+SO-00090,2025-08-18,Central,Furniture,Desk,6,343.04,0.0,2058.24,431.36
+SO-01927,2025-08-19,Central,Office Supplies,Paper Ream,2,5.83,0.1,10.49,3.85
+SO-01431,2025-08-19,East,Furniture,Office Chair,1,164.41,0.0,164.41,32.37
+SO-01246,2025-08-19,Central,Office Supplies,Paper Ream,2,5.55,0.0,11.1,3.36
+SO-01832,2025-08-19,North,Technology,Keyboard,8,53.39,0.05,405.76,87.88
+SO-01652,2025-08-19,South,Technology,Laptop,8,744.61,0.0,5956.88,1174.74
+SO-01304,2025-08-20,West,Office Supplies,Pen Set,2,13.57,0.0,27.14,9.8
+SO-02196,2025-08-20,Central,Technology,Printer,1,172.86,0.0,172.86,39.31
+SO-00354,2025-08-20,East,Furniture,Bookshelf,8,196.82,0.15,1338.38,248.31
+SO-01686,2025-08-20,South,Technology,Laptop,8,759.2,0.0,6073.6,1456.02
+SO-01515,2025-08-20,Central,Technology,Keyboard,2,51.68,0.0,103.36,15.68
+SO-01732,2025-08-20,Central,Furniture,Cabinet,4,292.08,0.0,1168.32,224.62
+SO-01543,2025-08-20,Central,Technology,Keyboard,3,57.8,0.0,173.4,38.96
+SO-01234,2025-08-20,Central,Technology,Keyboard,8,48.91,0.0,391.28,64.44
+SO-01146,2025-08-20,East,Furniture,Office Chair,6,201.08,0.15,1025.51,218.66
+SO-00197,2025-08-20,Central,Furniture,Table,7,210.06,0.0,1470.42,321.57
+SO-00632,2025-08-21,Central,Office Supplies,Folders,6,4.72,0.05,26.9,8.15
+SO-00206,2025-08-21,East,Furniture,Bookshelf,8,230.71,0.05,1753.4,120.77
+SO-01461,2025-08-22,East,Technology,Monitor,4,256.79,0.05,975.8,184.71
+SO-00911,2025-08-22,East,Furniture,Desk,1,285.97,0.05,271.67,50.49
+SO-01457,2025-08-22,Central,Furniture,Office Chair,3,145.49,0.1,392.82,83.24
+SO-01766,2025-08-22,West,Technology,Router,4,104.36,0.0,417.44,123.59
+SO-00638,2025-08-22,East,Furniture,Desk,4,298.89,0.15,1016.23,76.74
+SO-00153,2025-08-22,North,Furniture,Desk,5,301.0,0.0,1505.0,326.55
+SO-00239,2025-08-23,Central,Furniture,Cabinet,5,255.13,0.05,1211.87,209.0
+SO-02161,2025-08-23,West,Technology,Printer,4,202.82,0.1,730.15,146.42
+SO-00704,2025-08-23,Central,Furniture,Bookshelf,8,201.6,0.05,1532.16,184.59
+SO-01121,2025-08-23,East,Office Supplies,Notebook,1,7.73,0.1,6.96,2.25
+SO-00974,2025-08-23,South,Office Supplies,Pen Set,2,11.99,0.0,23.98,6.8
+SO-00830,2025-08-24,West,Office Supplies,Stapler,8,15.69,0.05,119.24,45.57
+SO-01932,2025-08-24,East,Furniture,Office Chair,5,161.68,0.0,808.4,155.44
+SO-00612,2025-08-24,North,Technology,Monitor,6,288.13,0.0,1728.78,547.85
+SO-00274,2025-08-24,West,Technology,Monitor,7,266.53,0.0,1865.71,373.76
+SO-01722,2025-08-24,East,Technology,Printer,6,177.19,0.0,1063.14,247.22
+SO-01713,2025-08-24,West,Furniture,Table,8,235.46,0.05,1789.5,406.16
+SO-00159,2025-08-25,South,Furniture,Office Chair,6,180.04,0.0,1080.24,209.14
+SO-00581,2025-08-25,West,Office Supplies,Paper Ream,6,6.04,0.0,36.24,10.1
+SO-01203,2025-08-25,West,Technology,Laptop,1,866.79,0.1,780.11,156.95
+SO-01711,2025-08-25,West,Furniture,Desk,1,332.59,0.0,332.59,86.24
+SO-00087,2025-08-25,West,Furniture,Bookshelf,7,193.06,0.0,1351.42,281.47
+SO-00609,2025-08-26,North,Furniture,Table,5,212.86,0.05,1011.09,87.37
+SO-01872,2025-08-26,East,Office Supplies,Folders,4,5.01,0.0,20.04,6.34
+SO-01704,2025-08-26,West,Technology,Laptop,2,1000.83,0.0,2001.66,441.08
+SO-01369,2025-08-26,North,Office Supplies,Stapler,6,14.0,0.0,84.0,32.66
+SO-02028,2025-08-27,West,Technology,Router,8,128.21,0.0,1025.68,248.08
+SO-00943,2025-08-27,West,Office Supplies,Folders,6,5.25,0.0,31.5,8.08
+SO-01907,2025-08-27,East,Office Supplies,Pen Set,7,13.25,0.0,92.75,30.32
+SO-00423,2025-08-27,Central,Furniture,Bookshelf,5,224.03,0.0,1120.15,254.77
+SO-01955,2025-08-27,North,Technology,Monitor,2,278.7,0.0,557.4,123.91
+SO-00010,2025-08-27,West,Technology,Router,4,116.79,0.05,443.8,100.53
+SO-00340,2025-08-28,Central,Technology,Printer,8,177.07,0.0,1416.56,250.58
+SO-00867,2025-08-28,West,Office Supplies,Pen Set,8,12.54,0.1,90.29,23.61
+SO-01690,2025-08-28,South,Technology,Printer,8,181.44,0.0,1451.52,291.83
+SO-01915,2025-08-28,North,Technology,Router,7,119.98,0.05,797.87,148.22
+SO-01509,2025-08-28,South,Office Supplies,Pen Set,6,12.92,0.0,77.52,19.77
+SO-02020,2025-08-28,East,Furniture,Table,5,251.67,0.05,1195.43,101.95
+SO-01293,2025-08-29,West,Office Supplies,Paper Ream,2,6.06,0.0,12.12,3.77
+SO-01205,2025-08-29,East,Office Supplies,Paper Ream,4,5.86,0.0,23.44,7.35
+SO-00394,2025-08-29,North,Office Supplies,Pen Set,5,13.38,0.05,63.56,21.12
+SO-00752,2025-08-29,South,Furniture,Desk,2,319.63,0.0,639.26,139.97
+SO-00496,2025-08-29,South,Technology,Laptop,8,807.86,0.05,6139.74,1125.36
+SO-01343,2025-08-29,South,Furniture,Office Chair,7,197.69,0.1,1245.45,254.05
+SO-01412,2025-08-29,West,Office Supplies,Folders,8,5.28,0.0,42.24,13.18
+SO-00025,2025-08-29,West,Technology,Monitor,8,249.61,0.0,1996.88,344.67
+SO-00887,2025-08-29,South,Office Supplies,Paper Ream,8,5.95,0.05,45.22,14.59
+SO-01583,2025-08-29,West,Furniture,Desk,8,310.61,0.1,2236.39,330.82
+SO-01599,2025-08-30,North,Office Supplies,Stapler,5,12.94,0.0,64.7,19.93
+SO-00035,2025-08-30,Central,Furniture,Bookshelf,5,206.24,0.1,928.08,176.06
+SO-01264,2025-08-30,South,Office Supplies,Pen Set,3,14.38,0.0,43.14,12.11
+SO-01376,2025-08-30,North,Furniture,Table,1,263.26,0.05,250.1,56.6
+SO-01437,2025-08-30,East,Office Supplies,Stapler,6,11.8,0.05,67.26,17.35
+SO-02016,2025-08-31,South,Technology,Laptop,3,946.34,0.0,2839.02,841.98
+SO-00950,2025-08-31,North,Technology,Laptop,5,771.59,0.05,3665.05,665.08
+SO-01174,2025-08-31,West,Furniture,Bookshelf,3,209.08,0.0,627.24,118.69
+SO-00344,2025-08-31,South,Technology,Monitor,4,256.25,0.0,1025.0,226.08
+SO-00009,2025-08-31,West,Office Supplies,Stapler,3,13.28,0.0,39.84,11.91
+SO-00518,2025-08-31,Central,Office Supplies,Folders,5,4.6,0.0,23.0,6.72
+SO-01726,2025-08-31,North,Technology,Printer,5,178.72,0.0,893.6,247.8
+SO-02030,2025-08-31,Central,Technology,Keyboard,6,51.0,0.1,275.4,48.64
+SO-02073,2025-09-01,West,Technology,Monitor,3,257.22,0.0,771.66,207.41
+SO-01445,2025-09-01,East,Office Supplies,Paper Ream,1,6.29,0.0,6.29,1.48
+SO-00242,2025-09-01,Central,Office Supplies,Folders,7,5.34,0.1,33.64,10.75
+SO-01592,2025-09-02,East,Office Supplies,Notebook,1,7.7,0.0,7.7,2.52
+SO-01918,2025-09-02,North,Technology,Keyboard,4,55.11,0.0,220.44,48.71
+SO-01512,2025-09-02,North,Furniture,Cabinet,8,248.62,0.0,1988.96,379.59
+SO-01524,2025-09-02,West,Furniture,Office Chair,1,162.7,0.15,138.29,26.08
+SO-00334,2025-09-02,South,Office Supplies,Notebook,8,8.21,0.05,62.4,17.35
+SO-00592,2025-09-02,West,Technology,Monitor,4,240.34,0.0,961.36,263.48
+SO-00280,2025-09-02,East,Technology,Keyboard,4,58.03,0.1,208.91,56.1
+SO-00066,2025-09-02,North,Office Supplies,Notebook,7,8.13,0.1,51.22,18.11
+SO-02043,2025-09-03,West,Technology,Laptop,6,875.21,0.0,5251.26,972.82
+SO-01986,2025-09-03,West,Technology,Laptop,5,798.53,0.0,3992.65,825.67
+SO-02026,2025-09-03,North,Office Supplies,Pen Set,8,12.52,0.0,100.16,27.85
+SO-00374,2025-09-03,East,Office Supplies,Pen Set,7,12.68,0.15,75.45,18.38
+SO-01341,2025-09-04,North,Office Supplies,Notebook,5,6.74,0.05,32.02,8.63
+SO-00187,2025-09-04,North,Furniture,Cabinet,3,253.42,0.0,760.26,147.96
+SO-01496,2025-09-04,North,Technology,Monitor,8,234.81,0.0,1878.48,461.02
+SO-00102,2025-09-05,North,Office Supplies,Pen Set,1,10.57,0.0,10.57,3.57
+SO-00853,2025-09-05,Central,Office Supplies,Paper Ream,6,6.08,0.05,34.66,10.47
+SO-01164,2025-09-05,North,Office Supplies,Stapler,2,15.31,0.0,30.62,8.44
+SO-01013,2025-09-05,North,Office Supplies,Stapler,6,14.75,0.05,84.08,26.56
+SO-00748,2025-09-05,South,Furniture,Cabinet,6,232.84,0.0,1397.04,247.47
+SO-00914,2025-09-05,South,Office Supplies,Pen Set,7,11.44,0.0,80.08,23.93
+SO-01051,2025-09-05,North,Technology,Router,8,121.77,0.05,925.45,174.65
+SO-02113,2025-09-05,South,Technology,Router,6,118.67,0.0,712.02,204.59
+SO-01976,2025-09-05,East,Furniture,Office Chair,6,185.55,0.15,946.31,153.94
+SO-01425,2025-09-05,East,Technology,Monitor,6,279.41,0.0,1676.46,310.28
+SO-02053,2025-09-06,West,Technology,Keyboard,2,57.3,0.0,114.6,27.11
+SO-01040,2025-09-06,Central,Furniture,Bookshelf,4,205.96,0.05,782.65,123.13
+SO-01218,2025-09-06,West,Technology,Laptop,8,996.21,0.1,7172.71,1514.88
+SO-01194,2025-09-06,Central,Office Supplies,Pen Set,4,11.54,0.05,43.85,15.28
+SO-01864,2025-09-06,North,Technology,Laptop,3,844.18,0.0,2532.54,477.73
+SO-01990,2025-09-07,North,Technology,Monitor,1,236.53,0.0,236.53,68.32
+SO-00680,2025-09-07,East,Technology,Laptop,4,811.9,0.0,3247.6,761.04
+SO-01720,2025-09-07,North,Technology,Monitor,4,270.97,0.0,1083.88,309.68
+SO-00852,2025-09-08,North,Technology,Router,5,126.99,0.1,571.45,124.51
+SO-00580,2025-09-08,South,Office Supplies,Folders,3,4.93,0.0,14.79,4.94
+SO-00049,2025-09-08,South,Technology,Laptop,7,967.8,0.1,6097.14,1628.52
+SO-01285,2025-09-08,East,Office Supplies,Folders,3,4.6,0.0,13.8,3.57
+SO-00427,2025-09-08,East,Office Supplies,Pen Set,5,13.77,0.0,68.85,17.86
+SO-00714,2025-09-08,South,Office Supplies,Paper Ream,2,6.15,0.0,12.3,3.7
+SO-00760,2025-09-09,South,Technology,Monitor,7,255.12,0.05,1696.55,455.47
+SO-01600,2025-09-09,East,Technology,Router,3,104.3,0.0,312.9,72.13
+SO-00275,2025-09-09,Central,Technology,Keyboard,1,59.84,0.05,56.85,13.94
+SO-01540,2025-09-09,North,Office Supplies,Notebook,6,7.55,0.05,43.04,14.63
+SO-01261,2025-09-09,North,Office Supplies,Notebook,5,8.12,0.0,40.6,11.04
+SO-00981,2025-09-10,South,Office Supplies,Stapler,5,13.64,0.05,64.79,18.4
+SO-01914,2025-09-10,Central,Furniture,Desk,2,307.39,0.05,584.04,124.04
+SO-01269,2025-09-10,West,Technology,Keyboard,6,54.51,0.15,278.0,69.33
+SO-01470,2025-09-10,North,Furniture,Cabinet,1,278.39,0.05,264.47,41.95
+SO-02111,2025-09-10,West,Office Supplies,Folders,7,4.99,0.15,29.69,9.85
+SO-01513,2025-09-10,Central,Office Supplies,Paper Ream,1,5.18,0.0,5.18,1.6
+SO-00598,2025-09-10,East,Office Supplies,Paper Ream,7,6.46,0.0,45.22,16.25
+SO-00431,2025-09-11,North,Office Supplies,Pen Set,4,12.11,0.05,46.02,16.25
+SO-01351,2025-09-11,North,Technology,Keyboard,4,57.91,0.0,231.64,53.28
+SO-00365,2025-09-11,West,Technology,Keyboard,1,54.85,0.0,54.85,10.99
+SO-00745,2025-09-11,East,Technology,Keyboard,6,50.66,0.05,288.76,57.22
+SO-00990,2025-09-11,South,Technology,Keyboard,7,50.95,0.0,356.65,92.4
+SO-01493,2025-09-11,North,Office Supplies,Pen Set,7,11.21,0.05,74.55,21.73
+SO-01303,2025-09-11,West,Office Supplies,Pen Set,6,12.23,0.05,69.71,19.45
+SO-01633,2025-09-12,East,Office Supplies,Folders,2,4.31,0.1,7.76,2.01
+SO-00014,2025-09-12,West,Technology,Keyboard,4,55.05,0.0,220.2,52.68
+SO-00823,2025-09-12,West,Technology,Printer,8,193.64,0.0,1549.12,373.23
+SO-00449,2025-09-12,East,Technology,Monitor,5,261.34,0.05,1241.36,301.51
+SO-01166,2025-09-12,North,Technology,Keyboard,4,58.36,0.1,210.1,33.19
+SO-00395,2025-09-12,Central,Furniture,Desk,8,314.53,0.1,2264.62,244.54
+SO-00113,2025-09-12,North,Technology,Printer,8,199.84,0.0,1598.72,350.85
+SO-02182,2025-09-12,North,Furniture,Cabinet,6,267.35,0.05,1523.9,297.95
+SO-01801,2025-09-13,West,Furniture,Office Chair,3,167.25,0.05,476.66,96.78
+SO-01818,2025-09-13,South,Technology,Laptop,3,760.3,0.0,2280.9,615.21
+SO-00512,2025-09-13,North,Technology,Monitor,5,242.98,0.05,1154.15,303.84
+SO-00182,2025-09-13,South,Office Supplies,Notebook,8,7.64,0.0,61.12,20.65
+SO-01479,2025-09-13,South,Furniture,Desk,1,311.07,0.05,295.52,72.46
+SO-02137,2025-09-14,Central,Office Supplies,Pen Set,7,10.2,0.0,71.4,21.7
+SO-01841,2025-09-14,West,Technology,Laptop,6,796.62,0.0,4779.72,1034.22
+SO-00080,2025-09-15,West,Technology,Monitor,7,278.62,0.0,1950.34,372.95
+SO-01359,2025-09-15,West,Office Supplies,Notebook,2,7.16,0.0,14.32,4.12
+SO-00350,2025-09-15,South,Technology,Monitor,6,238.29,0.0,1429.74,312.31
+SO-00682,2025-09-15,North,Furniture,Cabinet,7,252.46,0.0,1767.22,286.44
+SO-00118,2025-09-15,North,Technology,Laptop,5,930.77,0.0,4653.85,833.85
+SO-00975,2025-09-15,Central,Furniture,Bookshelf,3,222.75,0.05,634.84,114.88
+SO-01382,2025-09-15,South,Technology,Keyboard,5,47.74,0.0,238.7,53.79
+SO-01525,2025-09-16,West,Technology,Keyboard,1,56.96,0.0,56.96,11.94
+SO-01358,2025-09-16,North,Furniture,Cabinet,1,264.6,0.05,251.37,46.78
+SO-01047,2025-09-16,South,Technology,Keyboard,3,58.61,0.0,175.83,31.04
+SO-01254,2025-09-16,Central,Furniture,Desk,4,335.05,0.15,1139.17,257.42
+SO-00282,2025-09-16,West,Office Supplies,Pen Set,1,11.86,0.05,11.27,3.24
+SO-01476,2025-09-16,North,Furniture,Table,8,259.06,0.0,2072.48,390.86
+SO-00648,2025-09-16,West,Office Supplies,Paper Ream,1,5.93,0.0,5.93,2.66
+SO-02063,2025-09-16,West,Technology,Printer,5,210.18,0.05,998.36,219.27
+SO-01307,2025-09-17,West,Office Supplies,Paper Ream,7,5.39,0.05,35.84,10.02
+SO-00450,2025-09-17,South,Furniture,Desk,1,322.99,0.0,322.99,29.16
+SO-02089,2025-09-17,Central,Furniture,Office Chair,3,193.72,0.0,581.16,87.5
+SO-01503,2025-09-17,West,Office Supplies,Folders,4,5.27,0.0,21.08,7.19
+SO-01109,2025-09-17,North,Office Supplies,Folders,7,5.35,0.1,33.7,10.33
+SO-01231,2025-09-17,Central,Technology,Printer,1,203.28,0.0,203.28,44.24
+SO-01908,2025-09-18,West,Technology,Printer,5,198.37,0.05,942.26,191.02
+SO-00323,2025-09-18,Central,Office Supplies,Paper Ream,4,6.18,0.0,24.72,7.36
+SO-00737,2025-09-18,South,Furniture,Desk,4,330.81,0.05,1257.08,208.75
+SO-01866,2025-09-18,North,Technology,Keyboard,7,50.73,0.0,355.11,87.87
+SO-00092,2025-09-18,West,Office Supplies,Pen Set,8,13.2,0.05,100.32,30.09
+SO-01137,2025-09-18,North,Office Supplies,Folders,6,4.78,0.05,27.25,9.12
+SO-01578,2025-09-18,North,Technology,Printer,2,170.58,0.0,341.16,73.26
+SO-00969,2025-09-18,Central,Technology,Keyboard,8,62.54,0.1,450.29,94.92
+SO-01091,2025-09-18,West,Furniture,Desk,4,381.37,0.1,1372.93,306.83
+SO-00605,2025-09-18,North,Office Supplies,Stapler,1,14.47,0.15,12.3,4.63
+SO-01428,2025-09-18,North,Office Supplies,Paper Ream,6,5.78,0.05,32.95,11.05
+SO-01852,2025-09-19,West,Furniture,Cabinet,1,254.05,0.0,254.05,47.32
+SO-01703,2025-09-19,North,Technology,Monitor,6,224.43,0.05,1279.25,246.76
+SO-00017,2025-09-19,East,Office Supplies,Pen Set,6,11.67,0.0,70.02,24.06
+SO-01823,2025-09-19,West,Office Supplies,Paper Ream,4,6.13,0.05,23.29,7.26
+SO-01859,2025-09-20,North,Technology,Router,4,130.42,0.0,521.68,119.49
+SO-01626,2025-09-20,South,Furniture,Cabinet,6,269.56,0.1,1455.62,284.05
+SO-00373,2025-09-20,East,Office Supplies,Folders,4,4.75,0.05,18.05,4.43
+SO-00920,2025-09-20,North,Furniture,Table,1,227.58,0.0,227.58,52.63
+SO-00816,2025-09-20,West,Office Supplies,Stapler,6,14.6,0.1,78.84,22.19
+SO-01449,2025-09-20,Central,Technology,Printer,5,189.1,0.15,803.68,140.34
+SO-00807,2025-09-20,North,Furniture,Table,5,228.02,0.15,969.08,92.36
+SO-01644,2025-09-20,West,Furniture,Desk,4,332.66,0.1,1197.58,239.48
+SO-00904,2025-09-20,North,Technology,Keyboard,8,56.4,0.0,451.2,101.37
+SO-01800,2025-09-20,South,Technology,Monitor,3,275.16,0.1,742.93,172.59
+SO-01951,2025-09-20,East,Furniture,Table,5,245.69,0.0,1228.45,212.42
+SO-01197,2025-09-20,West,Technology,Monitor,3,258.63,0.1,698.3,171.31
+SO-01349,2025-09-21,Central,Office Supplies,Notebook,5,7.29,0.15,30.98,10.55
+SO-00093,2025-09-21,Central,Office Supplies,Paper Ream,5,6.34,0.1,28.53,11.12
+SO-01372,2025-09-21,Central,Technology,Printer,6,183.27,0.05,1044.64,269.92
+SO-00086,2025-09-21,East,Furniture,Table,4,207.62,0.0,830.48,122.04
+SO-01993,2025-09-21,Central,Technology,Printer,2,209.51,0.05,398.07,109.9
+SO-01783,2025-09-21,West,Furniture,Office Chair,7,165.17,0.1,1040.57,232.19
+SO-01542,2025-09-21,West,Office Supplies,Notebook,2,8.29,0.0,16.58,4.63
+SO-01796,2025-09-22,North,Office Supplies,Pen Set,5,11.24,0.05,53.39,17.5
+SO-00036,2025-09-22,North,Furniture,Desk,2,384.45,0.0,768.9,196.13
+SO-00379,2025-09-22,East,Office Supplies,Notebook,3,8.06,0.0,24.18,8.59
+SO-00932,2025-09-22,Central,Furniture,Cabinet,3,268.88,0.0,806.64,138.52
+SO-01998,2025-09-22,East,Office Supplies,Notebook,7,8.94,0.05,59.45,17.23
+SO-01659,2025-09-22,Central,Furniture,Desk,2,342.13,0.05,650.05,142.31
+SO-00522,2025-09-22,East,Technology,Printer,1,190.85,0.05,181.31,37.85
+SO-01624,2025-09-23,South,Office Supplies,Paper Ream,1,6.91,0.1,6.22,1.82
+SO-01968,2025-09-23,West,Technology,Router,3,133.25,0.0,399.75,95.28
+SO-01333,2025-09-23,West,Furniture,Table,6,229.65,0.1,1240.11,177.69
+SO-00504,2025-09-23,West,Technology,Router,5,129.62,0.0,648.1,179.58
+SO-01707,2025-09-23,West,Office Supplies,Notebook,6,8.36,0.05,47.65,16.92
+SO-01528,2025-09-24,South,Furniture,Desk,2,330.57,0.0,661.14,69.2
+SO-01336,2025-09-24,North,Office Supplies,Pen Set,6,12.29,0.05,70.05,24.11
+SO-00652,2025-09-24,Central,Technology,Laptop,8,772.64,0.0,6181.12,1106.6
+SO-01738,2025-09-25,North,Office Supplies,Folders,4,4.67,0.0,18.68,5.15
+SO-01009,2025-09-25,North,Technology,Printer,5,199.25,0.0,996.25,225.86
+SO-00542,2025-09-25,Central,Technology,Router,5,106.44,0.1,478.98,80.18
+SO-00160,2025-09-25,West,Office Supplies,Paper Ream,6,5.41,0.0,32.46,11.94
+SO-00940,2025-09-25,West,Office Supplies,Notebook,3,6.09,0.1,16.44,5.45
+SO-01698,2025-09-26,South,Technology,Laptop,5,897.37,0.0,4486.85,1008.38
+SO-00122,2025-09-26,North,Technology,Router,3,114.66,0.0,343.98,58.07
+SO-00266,2025-09-26,West,Office Supplies,Pen Set,8,12.39,0.0,99.12,28.88
+SO-01302,2025-09-26,South,Furniture,Table,8,237.24,0.0,1897.92,200.77
+SO-01727,2025-09-26,West,Office Supplies,Folders,2,5.12,0.15,8.7,3.03
+SO-00051,2025-09-26,North,Technology,Laptop,5,854.79,0.1,3846.56,1026.45
+SO-00897,2025-09-26,West,Furniture,Cabinet,5,215.12,0.1,968.04,175.5
+SO-00231,2025-09-26,East,Furniture,Office Chair,5,181.58,0.05,862.5,194.06
+SO-00123,2025-09-27,South,Office Supplies,Pen Set,1,12.01,0.05,11.41,3.63
+SO-00885,2025-09-27,Central,Technology,Laptop,8,902.84,0.1,6500.45,1586.4
+SO-00433,2025-09-27,East,Office Supplies,Folders,2,4.27,0.1,7.69,2.92
+SO-01563,2025-09-27,West,Office Supplies,Stapler,7,13.3,0.0,93.1,34.89
+SO-00330,2025-09-27,West,Technology,Printer,7,174.08,0.05,1157.63,217.72
+SO-01387,2025-09-28,North,Office Supplies,Notebook,3,7.67,0.05,21.86,6.33
+SO-00107,2025-09-28,East,Furniture,Table,5,214.72,0.0,1073.6,229.14
+SO-01276,2025-09-28,West,Office Supplies,Notebook,2,7.35,0.0,14.7,4.44
+SO-00739,2025-09-28,South,Office Supplies,Stapler,6,14.17,0.0,85.02,17.02
+SO-01200,2025-09-28,South,Technology,Keyboard,7,59.56,0.05,396.07,77.54
+SO-00667,2025-09-28,South,Furniture,Cabinet,7,283.28,0.05,1883.81,303.91
+SO-00250,2025-09-28,East,Furniture,Cabinet,7,244.82,0.05,1628.05,317.66
+SO-01553,2025-09-29,North,Technology,Printer,1,191.95,0.0,191.95,30.42
+SO-00454,2025-09-29,North,Office Supplies,Notebook,5,7.45,0.0,37.25,12.75
+SO-00596,2025-09-29,West,Office Supplies,Notebook,3,7.94,0.0,23.82,7.77
+SO-00116,2025-09-29,South,Office Supplies,Pen Set,3,10.91,0.1,29.46,7.81
+SO-00675,2025-09-29,North,Technology,Router,6,123.56,0.05,704.29,161.87
+SO-00984,2025-09-30,East,Office Supplies,Paper Ream,4,7.23,0.1,26.03,8.72
+SO-01980,2025-09-30,Central,Furniture,Bookshelf,7,235.16,0.0,1646.12,307.05
+SO-01962,2025-09-30,South,Office Supplies,Notebook,5,9.07,0.15,38.55,11.49
+SO-00626,2025-09-30,North,Technology,Printer,7,170.95,0.1,1076.98,247.84
+SO-00697,2025-09-30,West,Technology,Laptop,5,890.11,0.0,4450.55,1418.69
+SO-01913,2025-09-30,East,Furniture,Bookshelf,2,197.36,0.0,394.72,64.57
+SO-00566,2025-09-30,East,Technology,Router,8,128.27,0.0,1026.16,274.67
+SO-02065,2025-10-01,East,Technology,Monitor,6,265.89,0.1,1435.81,272.07
+SO-01262,2025-10-01,North,Technology,Router,7,146.42,0.1,922.45,162.89
+SO-00095,2025-10-01,South,Office Supplies,Folders,1,5.7,0.0,5.7,1.65
+SO-01745,2025-10-01,West,Office Supplies,Pen Set,6,13.68,0.1,73.87,29.43
+SO-00871,2025-10-01,South,Office Supplies,Notebook,2,8.44,0.1,15.19,4.24
+SO-01751,2025-10-01,North,Technology,Router,7,135.25,0.0,946.75,206.44
+SO-01070,2025-10-01,Central,Furniture,Cabinet,4,316.61,0.1,1139.8,205.82
+SO-01230,2025-10-02,Central,Office Supplies,Folders,6,5.41,0.1,29.21,7.86
+SO-00432,2025-10-02,Central,Furniture,Office Chair,3,227.22,0.05,647.58,98.58
+SO-01855,2025-10-02,West,Furniture,Bookshelf,6,251.87,0.0,1511.22,169.67
+SO-01573,2025-10-03,West,Technology,Laptop,7,1034.48,0.0,7241.36,1692.63
+SO-02150,2025-10-03,West,Office Supplies,Folders,4,6.22,0.05,23.64,7.51
+SO-01724,2025-10-03,South,Furniture,Office Chair,1,212.85,0.05,202.21,29.34
+SO-01244,2025-10-03,South,Technology,Router,5,141.35,0.05,671.41,156.24
+SO-00399,2025-10-03,North,Furniture,Cabinet,1,264.22,0.05,251.01,50.2
+SO-01664,2025-10-04,East,Technology,Printer,7,210.89,0.0,1476.23,265.22
+SO-01283,2025-10-04,Central,Furniture,Cabinet,8,315.83,0.0,2526.64,282.74
+SO-00353,2025-10-04,East,Office Supplies,Pen Set,2,12.82,0.0,25.64,8.29
+SO-00574,2025-10-04,East,Technology,Monitor,4,279.79,0.05,1063.2,160.14
+SO-00960,2025-10-04,South,Office Supplies,Stapler,4,14.58,0.0,58.32,19.8
+SO-01417,2025-10-04,Central,Technology,Router,1,146.45,0.05,139.13,36.46
+SO-01753,2025-10-04,South,Office Supplies,Pen Set,6,15.03,0.0,90.18,31.47
+SO-00838,2025-10-05,Central,Furniture,Cabinet,1,328.11,0.0,328.11,33.65
+SO-01178,2025-10-05,South,Technology,Router,1,161.07,0.0,161.07,33.39
+SO-00100,2025-10-05,North,Office Supplies,Stapler,4,18.32,0.1,65.95,17.7
+SO-02006,2025-10-05,East,Furniture,Table,1,300.98,0.05,285.93,30.46
+SO-00240,2025-10-05,East,Office Supplies,Folders,1,4.89,0.0,4.89,1.64
+SO-00971,2025-10-06,East,Office Supplies,Notebook,7,8.7,0.0,60.9,17.06
+SO-00875,2025-10-06,North,Technology,Router,3,130.36,0.1,351.97,78.36
+SO-00055,2025-10-06,West,Furniture,Cabinet,5,292.29,0.05,1388.38,282.72
+SO-00098,2025-10-06,West,Technology,Printer,6,209.73,0.05,1195.46,201.67
+SO-01068,2025-10-06,South,Technology,Keyboard,8,59.68,0.0,477.44,149.83
+SO-01544,2025-10-06,Central,Technology,Router,7,132.68,0.1,835.88,191.62
+SO-01977,2025-10-06,South,Technology,Keyboard,3,59.32,0.0,177.96,44.47
+SO-00167,2025-10-06,East,Office Supplies,Pen Set,6,14.33,0.0,85.98,28.07
+SO-00665,2025-10-07,Central,Office Supplies,Folders,6,5.6,0.1,30.24,11.15
+SO-01584,2025-10-07,North,Office Supplies,Stapler,2,17.42,0.05,33.1,11.89
+SO-01658,2025-10-07,North,Office Supplies,Pen Set,7,14.66,0.0,102.62,34.28
+SO-01150,2025-10-07,North,Technology,Monitor,1,319.87,0.0,319.87,78.31
+SO-01860,2025-10-08,East,Furniture,Office Chair,7,204.67,0.0,1432.69,321.34
+SO-02031,2025-10-08,East,Office Supplies,Paper Ream,3,6.98,0.0,20.94,6.54
+SO-02198,2025-10-08,West,Technology,Keyboard,5,57.26,0.0,286.3,68.53
+SO-01839,2025-10-09,North,Furniture,Bookshelf,3,246.03,0.1,664.28,131.29
+SO-00429,2025-10-09,Central,Office Supplies,Stapler,1,17.38,0.0,17.38,4.81
+SO-01941,2025-10-09,East,Office Supplies,Folders,1,5.57,0.05,5.29,1.42
+SO-00070,2025-10-09,North,Technology,Router,2,134.19,0.15,228.12,54.09
+SO-01778,2025-10-10,South,Furniture,Table,2,281.43,0.0,562.86,90.03
+SO-02154,2025-10-10,South,Office Supplies,Folders,8,6.61,0.0,52.88,18.04
+SO-00140,2025-10-10,Central,Office Supplies,Paper Ream,8,6.45,0.15,43.86,11.54
+SO-00722,2025-10-10,West,Technology,Keyboard,1,62.66,0.0,62.66,14.03
+SO-01061,2025-10-10,West,Furniture,Cabinet,8,304.47,0.05,2313.97,302.25
+SO-02195,2025-10-11,Central,Technology,Keyboard,2,66.46,0.1,119.63,25.88
+SO-01299,2025-10-11,North,Technology,Printer,8,234.36,0.05,1781.14,414.26
+SO-00670,2025-10-11,East,Technology,Laptop,3,1116.01,0.0,3348.03,396.51
+SO-01252,2025-10-11,West,Furniture,Table,2,272.98,0.0,545.96,102.51
+SO-01404,2025-10-11,West,Office Supplies,Notebook,5,9.6,0.05,45.6,10.47
+SO-01623,2025-10-11,East,Office Supplies,Notebook,6,8.7,0.1,46.98,16.28
+SO-01657,2025-10-11,West,Office Supplies,Pen Set,2,15.62,0.1,28.12,9.37
+SO-00690,2025-10-11,East,Technology,Monitor,5,265.13,0.1,1193.08,330.64
+SO-01771,2025-10-11,North,Office Supplies,Stapler,8,16.81,0.0,134.48,51.21
+SO-00219,2025-10-12,East,Technology,Keyboard,2,62.08,0.05,117.95,28.13
+SO-00673,2025-10-12,West,Technology,Printer,7,216.25,0.0,1513.75,399.4
+SO-01663,2025-10-12,North,Technology,Laptop,2,1087.57,0.05,2066.38,493.98
+SO-02163,2025-10-12,West,Furniture,Cabinet,6,291.39,0.05,1660.92,397.78
+SO-00725,2025-10-12,South,Technology,Keyboard,5,59.53,0.0,297.65,44.53
+SO-00115,2025-10-12,West,Furniture,Bookshelf,5,202.59,0.0,1012.95,121.69
+SO-01337,2025-10-12,East,Office Supplies,Notebook,5,9.07,0.0,45.35,18.02
+SO-00059,2025-10-12,East,Office Supplies,Pen Set,2,15.13,0.15,25.72,8.84
+SO-01930,2025-10-12,East,Furniture,Cabinet,3,338.61,0.0,1015.83,153.06
+SO-00649,2025-10-13,West,Office Supplies,Stapler,2,19.16,0.0,38.32,11.7
+SO-01604,2025-10-13,Central,Furniture,Cabinet,7,320.9,0.0,2246.3,438.55
+SO-00229,2025-10-13,East,Furniture,Cabinet,4,309.03,0.1,1112.51,279.7
+SO-00808,2025-10-13,North,Technology,Router,1,131.35,0.05,124.78,23.96
+SO-01897,2025-10-13,Central,Office Supplies,Notebook,8,10.76,0.05,81.78,25.82
+SO-01182,2025-10-13,East,Furniture,Desk,4,382.52,0.1,1377.07,235.73
+SO-01890,2025-10-13,Central,Office Supplies,Paper Ream,2,6.71,0.0,13.42,3.94
+SO-00255,2025-10-13,North,Furniture,Bookshelf,4,201.33,0.1,724.79,176.57
+SO-01422,2025-10-13,North,Furniture,Office Chair,4,203.07,0.1,731.05,91.62
+SO-01965,2025-10-14,East,Technology,Printer,2,202.76,0.1,364.97,75.98
+SO-00863,2025-10-14,South,Office Supplies,Stapler,3,14.48,0.0,43.44,12.39
+SO-00013,2025-10-14,West,Furniture,Bookshelf,4,234.68,0.1,844.85,139.8
+SO-01807,2025-10-14,West,Technology,Monitor,1,274.48,0.0,274.48,72.99
+SO-01409,2025-10-14,North,Office Supplies,Notebook,2,10.61,0.0,21.22,5.7
+SO-00944,2025-10-14,South,Furniture,Bookshelf,4,204.14,0.0,816.56,158.3
+SO-02136,2025-10-14,Central,Technology,Laptop,8,1113.74,0.1,8018.93,1705.41
+SO-01650,2025-10-14,East,Technology,Printer,2,205.53,0.0,411.06,69.15
+SO-00304,2025-10-14,Central,Technology,Printer,2,201.34,0.05,382.55,85.61
+SO-01367,2025-10-14,West,Office Supplies,Folders,8,5.64,0.05,42.86,14.24
+SO-01394,2025-10-15,Central,Furniture,Office Chair,7,221.13,0.0,1547.91,344.37
+SO-01671,2025-10-15,West,Technology,Router,1,164.1,0.0,164.1,36.15
+SO-01516,2025-10-15,North,Furniture,Desk,8,395.09,0.0,3160.72,700.71
+SO-00426,2025-10-15,North,Technology,Monitor,1,338.46,0.05,321.54,48.43
+SO-00154,2025-10-15,North,Technology,Printer,6,235.26,0.0,1411.56,254.1
+SO-00316,2025-10-15,South,Office Supplies,Paper Ream,5,7.41,0.0,37.05,12.19
+SO-00234,2025-10-15,South,Technology,Keyboard,4,65.83,0.0,263.32,51.44
+SO-02071,2025-10-15,North,Technology,Monitor,3,287.39,0.1,775.95,179.84
+SO-01296,2025-10-15,West,Technology,Keyboard,5,62.96,0.05,299.06,63.64
+SO-00112,2025-10-16,East,Furniture,Office Chair,3,194.88,0.0,584.64,103.9
+SO-00701,2025-10-16,West,Office Supplies,Stapler,6,16.81,0.05,95.82,29.54
+SO-01701,2025-10-16,South,Technology,Printer,3,190.89,0.0,572.67,117.75
+SO-00639,2025-10-16,East,Technology,Router,3,142.48,0.15,363.32,74.54
+SO-00300,2025-10-16,East,Office Supplies,Notebook,1,10.34,0.1,9.31,1.75
+SO-00572,2025-10-17,West,Office Supplies,Paper Ream,4,7.43,0.0,29.72,9.63
+SO-01291,2025-10-17,Central,Technology,Monitor,5,290.37,0.0,1451.85,309.72
+SO-01411,2025-10-17,East,Technology,Router,7,146.57,0.0,1025.99,272.96
+SO-00749,2025-10-17,East,Office Supplies,Stapler,6,16.61,0.0,99.66,24.69
+SO-00124,2025-10-17,North,Office Supplies,Folders,5,5.88,0.15,24.99,7.67
+SO-00217,2025-10-18,East,Technology,Printer,4,250.63,0.1,902.27,242.75
+SO-00222,2025-10-18,West,Furniture,Office Chair,2,250.29,0.1,450.52,52.84
+SO-01631,2025-10-18,South,Technology,Router,1,155.11,0.1,139.6,36.55
+SO-01758,2025-10-18,East,Furniture,Table,5,276.4,0.1,1243.8,155.46
+SO-00820,2025-10-18,North,Technology,Keyboard,8,69.31,0.1,499.03,95.84
+SO-00260,2025-10-18,East,Office Supplies,Stapler,2,14.19,0.05,26.96,9.17
+SO-01708,2025-10-18,East,Furniture,Office Chair,4,228.8,0.05,869.44,182.0
+SO-00006,2025-10-18,East,Technology,Router,2,132.08,0.0,264.16,49.4
+SO-01297,2025-10-19,West,Technology,Monitor,3,318.31,0.1,859.44,182.48
+SO-01812,2025-10-19,South,Technology,Laptop,2,863.65,0.0,1727.3,325.25
+SO-00196,2025-10-19,North,Technology,Monitor,7,348.12,0.05,2315.0,460.13
+SO-00583,2025-10-19,East,Office Supplies,Pen Set,7,14.42,0.05,95.89,32.15
+SO-00924,2025-10-19,East,Furniture,Table,1,279.53,0.05,265.55,49.24
+SO-00097,2025-10-20,Central,Furniture,Bookshelf,4,214.38,0.0,857.52,172.81
+SO-01251,2025-10-20,West,Furniture,Bookshelf,8,256.24,0.0,2049.92,389.35
+SO-00549,2025-10-20,South,Office Supplies,Folders,1,6.11,0.05,5.8,1.92
+SO-00478,2025-10-20,South,Technology,Laptop,3,1082.91,0.0,3248.73,593.32
+SO-01420,2025-10-20,Central,Furniture,Table,6,277.06,0.0,1662.36,280.4
+SO-00509,2025-10-20,West,Office Supplies,Notebook,2,10.31,0.0,20.62,6.36
+SO-01116,2025-10-20,East,Furniture,Cabinet,4,293.59,0.0,1174.36,212.27
+SO-02003,2025-10-20,North,Technology,Monitor,7,292.35,0.0,2046.45,558.78
+SO-00253,2025-10-20,South,Office Supplies,Paper Ream,5,7.12,0.0,35.6,10.07
+SO-02186,2025-10-21,Central,Technology,Router,4,149.24,0.0,596.96,141.46
+SO-01190,2025-10-21,North,Furniture,Table,4,256.79,0.05,975.8,247.77
+SO-00037,2025-10-21,East,Office Supplies,Stapler,6,18.11,0.0,108.66,30.52
+SO-01669,2025-10-21,North,Furniture,Cabinet,2,351.95,0.05,668.7,149.9
+SO-01882,2025-10-21,West,Furniture,Cabinet,3,318.76,0.1,860.65,178.17
+SO-01619,2025-10-22,West,Technology,Laptop,8,856.27,0.1,6165.14,931.83
+SO-01706,2025-10-22,South,Office Supplies,Folders,8,6.42,0.1,46.22,14.46
+SO-02114,2025-10-22,East,Technology,Router,7,135.01,0.05,897.82,180.64
+SO-00417,2025-10-22,South,Furniture,Table,6,250.83,0.0,1504.98,245.46
+SO-02124,2025-10-22,South,Furniture,Table,4,239.95,0.05,911.81,111.83
+SO-01139,2025-10-22,North,Office Supplies,Stapler,3,18.04,0.0,54.12,14.73
+SO-00428,2025-10-22,Central,Office Supplies,Folders,7,5.89,0.05,39.17,11.51
+SO-02178,2025-10-22,Central,Office Supplies,Notebook,1,8.73,0.0,8.73,2.49
+SO-00657,2025-10-23,South,Furniture,Bookshelf,2,254.11,0.05,482.81,71.28
+SO-01093,2025-10-23,West,Furniture,Table,4,270.52,0.15,919.77,149.11
+SO-00578,2025-10-23,North,Office Supplies,Stapler,7,14.77,0.15,87.88,31.75
+SO-01163,2025-10-23,South,Furniture,Table,5,300.26,0.05,1426.24,200.78
+SO-00018,2025-10-23,South,Technology,Monitor,5,271.31,0.0,1356.55,302.35
+SO-00597,2025-10-23,West,Technology,Router,2,136.8,0.0,273.6,52.18
+SO-00537,2025-10-23,West,Furniture,Bookshelf,4,263.51,0.15,895.93,103.75
+SO-00929,2025-10-23,East,Technology,Laptop,6,909.82,0.0,5458.92,956.06
+SO-01948,2025-10-24,West,Furniture,Cabinet,1,283.9,0.1,255.51,36.01
+SO-01504,2025-10-24,East,Office Supplies,Notebook,2,9.61,0.0,19.22,4.89
+SO-00068,2025-10-24,North,Office Supplies,Notebook,6,9.17,0.0,55.02,18.82
+SO-00761,2025-10-24,Central,Technology,Router,1,148.34,0.0,148.34,36.59
+SO-01821,2025-10-25,West,Office Supplies,Stapler,6,15.43,0.15,78.69,15.35
+SO-01574,2025-10-25,Central,Furniture,Desk,2,350.48,0.05,665.91,138.22
+SO-02056,2025-10-25,North,Furniture,Office Chair,5,220.84,0.0,1104.2,142.91
+SO-00451,2025-10-25,North,Technology,Laptop,6,1074.72,0.0,6448.32,1612.69
+SO-01730,2025-10-25,West,Technology,Laptop,2,916.72,0.0,1833.44,398.77
+SO-01326,2025-10-25,West,Office Supplies,Folders,7,6.0,0.05,39.9,9.76
+SO-00778,2025-10-26,South,Office Supplies,Folders,4,5.23,0.05,19.87,6.95
+SO-01587,2025-10-26,West,Technology,Printer,1,271.16,0.05,257.6,58.55
+SO-00220,2025-10-26,Central,Technology,Printer,2,234.52,0.0,469.04,76.74
+SO-00193,2025-10-27,East,Office Supplies,Notebook,2,9.84,0.0,19.68,6.67
+SO-01902,2025-10-27,East,Technology,Keyboard,2,59.04,0.05,112.18,28.14
+SO-01390,2025-10-27,East,Technology,Keyboard,4,62.05,0.0,248.2,72.06
+SO-02135,2025-10-27,South,Office Supplies,Folders,3,5.73,0.0,17.19,4.78
+SO-01389,2025-10-27,East,Technology,Keyboard,6,64.53,0.05,367.82,65.98
+SO-00012,2025-10-27,South,Office Supplies,Notebook,1,9.55,0.0,9.55,3.22
+SO-00383,2025-10-27,East,Technology,Router,2,150.31,0.05,285.59,72.19
+SO-02044,2025-10-27,Central,Office Supplies,Notebook,2,9.26,0.05,17.59,6.77
+SO-02032,2025-10-27,South,Furniture,Cabinet,5,294.88,0.05,1400.68,270.44
+SO-01501,2025-10-27,Central,Office Supplies,Stapler,6,16.46,0.0,98.76,33.21
+SO-00906,2025-10-28,West,Technology,Router,3,133.35,0.05,380.05,104.51
+SO-00179,2025-10-28,East,Office Supplies,Pen Set,4,13.97,0.0,55.88,20.2
+SO-00661,2025-10-28,East,Furniture,Bookshelf,1,234.13,0.0,234.13,46.07
+SO-00892,2025-10-28,South,Office Supplies,Stapler,3,16.0,0.05,45.6,13.02
+SO-00833,2025-10-29,South,Technology,Monitor,6,307.33,0.0,1843.98,525.74
+SO-01373,2025-10-29,East,Furniture,Table,8,257.11,0.0,2056.88,394.93
+SO-01465,2025-10-29,West,Technology,Keyboard,3,63.92,0.0,191.76,40.19
+SO-01928,2025-10-29,West,Technology,Monitor,2,315.81,0.05,600.04,178.29
+SO-01717,2025-10-29,West,Technology,Printer,2,225.15,0.0,450.3,61.67
+SO-00821,2025-10-30,South,Office Supplies,Notebook,5,9.27,0.15,39.4,13.88
+SO-01468,2025-10-30,South,Office Supplies,Stapler,2,16.43,0.1,29.57,8.8
+SO-00601,2025-10-30,North,Furniture,Cabinet,1,272.86,0.0,272.86,48.16
+SO-01734,2025-10-30,West,Technology,Monitor,5,290.9,0.05,1381.78,263.75
+SO-00728,2025-10-30,Central,Furniture,Table,5,287.05,0.0,1435.25,244.78
+SO-01637,2025-10-31,East,Office Supplies,Notebook,4,9.97,0.0,39.88,12.83
+SO-00042,2025-10-31,North,Technology,Monitor,1,331.66,0.05,315.08,71.28
+SO-02099,2025-11-01,West,Office Supplies,Pen Set,6,13.3,0.0,79.8,24.43
+SO-00872,2025-11-01,North,Office Supplies,Notebook,1,9.59,0.05,9.11,3.14
+SO-01248,2025-11-01,South,Technology,Monitor,8,325.55,0.05,2474.18,592.73
+SO-00521,2025-11-01,East,Technology,Keyboard,4,61.4,0.1,221.04,46.32
+SO-01505,2025-11-01,South,Furniture,Table,4,280.99,0.0,1123.96,244.35
+SO-01477,2025-11-01,North,Technology,Keyboard,7,67.65,0.15,402.52,74.68
+SO-00882,2025-11-02,South,Furniture,Table,5,220.4,0.0,1102.0,239.71
+SO-00846,2025-11-02,East,Office Supplies,Notebook,3,9.44,0.1,25.49,8.14
+SO-00840,2025-11-02,South,Office Supplies,Notebook,3,9.44,0.1,25.49,9.72
+SO-02167,2025-11-02,East,Furniture,Cabinet,7,299.43,0.1,1886.41,298.17
+SO-01375,2025-11-02,East,Office Supplies,Notebook,1,8.26,0.05,7.85,2.91
+SO-01215,2025-11-02,West,Technology,Router,4,147.88,0.0,591.52,95.96
+SO-02147,2025-11-02,Central,Technology,Monitor,5,337.78,0.0,1688.9,355.45
+SO-00074,2025-11-03,South,Furniture,Desk,2,343.85,0.05,653.32,105.61
+SO-01537,2025-11-03,North,Furniture,Table,6,352.63,0.0,2115.78,266.94
+SO-00873,2025-11-03,North,Office Supplies,Paper Ream,5,7.31,0.05,34.72,10.1
+SO-01566,2025-11-03,North,Office Supplies,Notebook,4,10.0,0.0,40.0,11.1
+SO-00002,2025-11-03,North,Office Supplies,Stapler,4,17.55,0.0,70.2,21.95
+SO-01992,2025-11-03,West,Office Supplies,Notebook,1,10.26,0.15,8.72,2.16
+SO-01502,2025-11-03,East,Office Supplies,Paper Ream,4,7.62,0.0,30.48,10.34
+SO-01407,2025-11-04,West,Technology,Router,8,123.45,0.0,987.6,274.05
+SO-00084,2025-11-04,East,Technology,Printer,4,226.56,0.0,906.24,208.73
+SO-00738,2025-11-04,South,Technology,Router,7,154.17,0.1,971.27,179.38
+SO-01032,2025-11-04,East,Office Supplies,Stapler,1,16.57,0.05,15.74,5.12
+SO-02140,2025-11-04,North,Technology,Keyboard,7,62.24,0.1,392.11,75.1
+SO-01805,2025-11-04,Central,Technology,Router,7,156.55,0.1,986.27,264.98
+SO-02190,2025-11-04,North,Technology,Printer,1,216.09,0.0,216.09,53.04
+SO-00315,2025-11-04,South,Furniture,Office Chair,1,223.59,0.15,190.05,34.13
+SO-01642,2025-11-05,West,Technology,Router,7,165.52,0.0,1158.64,169.9
+SO-00747,2025-11-05,North,Office Supplies,Notebook,1,7.44,0.0,7.44,2.21
+SO-01019,2025-11-05,South,Technology,Printer,2,241.67,0.0,483.34,95.52
+SO-02145,2025-11-05,South,Technology,Laptop,1,1084.5,0.1,976.05,162.74
+SO-00968,2025-11-05,East,Furniture,Bookshelf,6,264.56,0.0,1587.36,162.46
+SO-00967,2025-11-05,East,Technology,Printer,3,230.3,0.0,690.9,130.78
+SO-02166,2025-11-05,East,Technology,Printer,5,251.78,0.1,1133.01,257.66
+SO-01579,2025-11-05,East,Furniture,Office Chair,5,206.33,0.0,1031.65,311.37
+SO-01220,2025-11-05,Central,Office Supplies,Folders,6,6.19,0.1,33.43,9.16
+SO-01827,2025-11-05,West,Office Supplies,Pen Set,5,14.33,0.0,71.65,19.78
+SO-00278,2025-11-05,South,Office Supplies,Paper Ream,7,7.12,0.0,49.84,12.87
+SO-01684,2025-11-06,North,Furniture,Desk,6,394.34,0.0,2366.04,379.88
+SO-01217,2025-11-06,North,Furniture,Bookshelf,4,254.67,0.05,967.75,184.55
+SO-01767,2025-11-06,East,Furniture,Desk,1,370.23,0.0,370.23,54.9
+SO-01598,2025-11-06,West,Technology,Keyboard,5,62.4,0.0,312.0,68.89
+SO-01350,2025-11-06,East,Technology,Laptop,4,1017.52,0.0,4070.08,1139.05
+SO-01011,2025-11-07,South,Furniture,Office Chair,1,218.04,0.1,196.24,35.15
+SO-01712,2025-11-07,North,Office Supplies,Notebook,6,8.37,0.0,50.22,17.57
+SO-01089,2025-11-07,South,Furniture,Table,8,282.26,0.05,2145.18,357.14
+SO-00520,2025-11-07,Central,Office Supplies,Notebook,1,9.2,0.0,9.2,2.91
+SO-02008,2025-11-08,North,Office Supplies,Notebook,2,9.01,0.05,17.12,5.15
+SO-00411,2025-11-08,North,Office Supplies,Paper Ream,1,7.85,0.0,7.85,2.89
+SO-01318,2025-11-08,North,Technology,Printer,3,228.37,0.1,616.6,165.07
+SO-01388,2025-11-08,South,Furniture,Table,1,280.45,0.0,280.45,38.89
+SO-00919,2025-11-08,West,Office Supplies,Folders,1,7.06,0.05,6.71,2.13
+SO-00165,2025-11-08,South,Office Supplies,Folders,7,5.95,0.0,41.65,11.64
+SO-01683,2025-11-08,West,Furniture,Bookshelf,7,228.87,0.15,1361.78,249.26
+SO-00570,2025-11-09,West,Office Supplies,Stapler,8,18.72,0.0,149.76,45.88
+SO-00763,2025-11-09,West,Technology,Monitor,4,281.25,0.05,1068.75,216.13
+SO-01718,2025-11-09,West,Technology,Keyboard,1,63.96,0.0,63.96,11.6
+SO-00205,2025-11-09,North,Office Supplies,Stapler,8,13.77,0.1,99.14,33.17
+SO-01588,2025-11-09,West,Technology,Monitor,8,325.63,0.05,2474.79,565.73
+SO-02157,2025-11-10,North,Technology,Keyboard,7,61.19,0.0,428.33,88.99
+SO-01439,2025-11-10,East,Office Supplies,Paper Ream,7,6.9,0.05,45.89,17.54
+SO-00047,2025-11-10,East,Furniture,Table,7,289.91,0.05,1927.9,318.34
+SO-01759,2025-11-10,South,Technology,Printer,7,236.45,0.15,1406.88,240.12
+SO-00131,2025-11-10,Central,Technology,Printer,2,190.81,0.0,381.62,84.4
+SO-02174,2025-11-10,South,Technology,Printer,7,239.81,0.0,1678.67,431.85
+SO-00218,2025-11-11,East,Furniture,Bookshelf,4,249.67,0.0,998.68,229.65
+SO-01886,2025-11-11,East,Furniture,Bookshelf,8,249.06,0.0,1992.48,432.94
+SO-01809,2025-11-11,East,Technology,Router,8,142.84,0.05,1085.58,248.02
+SO-00238,2025-11-11,South,Furniture,Cabinet,3,311.96,0.0,935.88,141.7
+SO-00161,2025-11-11,South,Office Supplies,Folders,8,5.77,0.0,46.16,13.69
+SO-00332,2025-11-11,South,Office Supplies,Paper Ream,8,7.39,0.0,59.12,18.43
+SO-01316,2025-11-11,West,Office Supplies,Stapler,1,16.4,0.0,16.4,5.6
+SO-00265,2025-11-12,North,Technology,Printer,7,214.61,0.1,1352.04,212.4
+SO-01327,2025-11-12,South,Office Supplies,Pen Set,6,14.27,0.05,81.34,25.85
+SO-01322,2025-11-12,Central,Technology,Router,8,126.56,0.0,1012.48,304.14
+SO-01814,2025-11-12,North,Office Supplies,Folders,2,5.3,0.0,10.6,3.7
+SO-01001,2025-11-12,South,Technology,Monitor,1,317.14,0.0,317.14,68.88
+SO-00364,2025-11-12,South,Technology,Monitor,3,252.33,0.0,756.99,211.05
+SO-00742,2025-11-12,North,Office Supplies,Notebook,1,10.05,0.1,9.05,2.79
+SO-01221,2025-11-12,North,Technology,Monitor,1,273.01,0.0,273.01,45.17
+SO-01314,2025-11-12,South,Furniture,Office Chair,5,220.87,0.0,1104.35,148.26
+SO-01371,2025-11-13,South,Furniture,Bookshelf,8,275.69,0.0,2205.52,421.13
+SO-00444,2025-11-13,North,Office Supplies,Stapler,5,16.38,0.0,81.9,27.2
+SO-00604,2025-11-13,North,Technology,Laptop,8,1034.68,0.0,8277.44,1418.86
+SO-01278,2025-11-13,Central,Furniture,Office Chair,1,193.13,0.05,183.47,23.03
+SO-01511,2025-11-13,West,Technology,Keyboard,5,63.15,0.0,315.75,85.12
+SO-00039,2025-11-13,East,Office Supplies,Folders,5,5.38,0.0,26.9,10.32
+SO-00471,2025-11-14,Central,Office Supplies,Notebook,6,10.24,0.05,58.37,17.46
+SO-01665,2025-11-14,East,Technology,Router,2,131.99,0.15,224.38,50.82
+SO-00817,2025-11-14,East,Technology,Router,7,119.2,0.0,834.4,228.75
+SO-01400,2025-11-14,South,Furniture,Table,7,252.6,0.05,1679.79,360.32
+SO-01752,2025-11-15,East,Furniture,Desk,6,364.63,0.0,2187.78,305.4
+SO-02104,2025-11-15,South,Office Supplies,Pen Set,3,15.2,0.0,45.6,14.51
+SO-01313,2025-11-15,East,Technology,Monitor,2,288.62,0.05,548.38,115.69
+SO-00446,2025-11-15,West,Furniture,Cabinet,2,326.1,0.0,652.2,142.86
+SO-01360,2025-11-15,South,Technology,Monitor,2,302.85,0.0,605.7,122.4
+SO-00183,2025-11-16,Central,Furniture,Office Chair,8,192.23,0.0,1537.84,254.47
+SO-00785,2025-11-16,East,Furniture,Desk,5,349.39,0.0,1746.95,278.78
+SO-00462,2025-11-16,South,Office Supplies,Stapler,6,14.97,0.1,80.84,27.5
+SO-01869,2025-11-16,West,Furniture,Desk,2,395.35,0.1,711.63,104.86
+SO-00698,2025-11-16,South,Technology,Router,7,145.92,0.0,1021.44,222.54
+SO-00413,2025-11-16,North,Office Supplies,Paper Ream,7,6.96,0.0,48.72,16.4
+SO-01533,2025-11-17,West,Technology,Printer,5,200.15,0.05,950.71,223.87
+SO-00907,2025-11-17,North,Office Supplies,Stapler,1,17.04,0.0,17.04,6.83
+SO-00888,2025-11-17,West,Furniture,Bookshelf,6,255.45,0.1,1379.43,249.86
+SO-00780,2025-11-17,North,Technology,Router,5,125.3,0.1,563.85,133.51
+SO-00060,2025-11-17,Central,Technology,Monitor,6,346.17,0.0,2077.02,418.92
+SO-00525,2025-11-17,Central,Technology,Printer,4,218.01,0.05,828.44,92.66
+SO-00640,2025-11-18,North,Office Supplies,Stapler,6,15.94,0.0,95.64,32.54
+SO-00957,2025-11-19,North,Technology,Laptop,6,1038.21,0.05,5917.8,1645.64
+SO-01451,2025-11-19,East,Office Supplies,Notebook,6,8.48,0.0,50.88,13.03
+SO-01062,2025-11-19,North,Office Supplies,Stapler,6,18.55,0.05,105.74,31.23
+SO-02144,2025-11-19,South,Office Supplies,Stapler,4,18.28,0.05,69.46,18.8
+SO-01988,2025-11-20,West,Furniture,Bookshelf,8,299.16,0.0,2393.28,365.68
+SO-00555,2025-11-20,West,Furniture,Cabinet,8,346.2,0.0,2769.6,614.74
+SO-01847,2025-11-20,West,Office Supplies,Folders,2,5.18,0.0,10.36,3.49
+SO-00631,2025-11-20,South,Office Supplies,Paper Ream,4,7.41,0.0,29.64,9.89
+SO-01052,2025-11-20,Central,Office Supplies,Notebook,4,8.0,0.0,32.0,9.86
+SO-00390,2025-11-20,East,Technology,Keyboard,4,61.26,0.15,208.28,52.2
+SO-00436,2025-11-20,East,Technology,Router,2,142.67,0.0,285.34,62.9
+SO-01555,2025-11-20,North,Technology,Printer,2,200.45,0.05,380.85,68.21
+SO-00553,2025-11-21,West,Furniture,Office Chair,5,218.38,0.0,1091.9,217.12
+SO-00991,2025-11-21,South,Office Supplies,Stapler,1,19.91,0.0,19.91,6.08
+SO-01920,2025-11-21,South,Technology,Laptop,6,932.37,0.1,5034.8,1150.26
+SO-01078,2025-11-22,Central,Furniture,Desk,2,366.17,0.05,695.72,118.98
+SO-02033,2025-11-22,West,Office Supplies,Notebook,6,8.98,0.1,48.49,14.63
+SO-00538,2025-11-22,Central,Office Supplies,Pen Set,7,14.76,0.05,98.15,27.87
+SO-00772,2025-11-22,South,Office Supplies,Folders,4,6.72,0.05,25.54,8.47
+SO-01756,2025-11-22,West,Technology,Monitor,1,301.77,0.0,301.77,72.01
+SO-01438,2025-11-23,West,Technology,Keyboard,6,73.41,0.0,440.46,135.05
+SO-01933,2025-11-23,North,Furniture,Cabinet,6,298.36,0.0,1790.16,335.4
+SO-01277,2025-11-23,North,Technology,Keyboard,7,73.13,0.1,460.72,80.05
+SO-01776,2025-11-23,South,Technology,Printer,7,203.49,0.0,1424.43,350.68
+SO-01249,2025-11-23,West,Technology,Printer,2,226.82,0.0,453.64,98.48
+SO-02141,2025-11-23,East,Furniture,Office Chair,5,220.19,0.15,935.81,161.74
+SO-00877,2025-11-23,North,Office Supplies,Stapler,4,17.36,0.05,65.97,21.45
+SO-01045,2025-11-23,West,Office Supplies,Folders,5,6.84,0.05,32.49,9.24
+SO-00158,2025-11-23,South,Office Supplies,Stapler,5,16.68,0.05,79.23,24.98
+SO-02092,2025-11-23,South,Furniture,Desk,1,311.82,0.05,296.23,43.34
+SO-01414,2025-11-24,West,Technology,Monitor,7,278.49,0.1,1754.49,350.02
+SO-00057,2025-11-24,West,Technology,Router,6,139.93,0.0,839.58,179.59
+SO-01739,2025-11-24,South,Technology,Laptop,2,1022.52,0.0,2045.04,376.31
+SO-01125,2025-11-24,West,Office Supplies,Stapler,4,15.32,0.0,61.28,17.59
+SO-01309,2025-11-24,East,Technology,Router,7,141.46,0.05,940.71,185.55
+SO-01226,2025-11-24,South,Furniture,Desk,6,341.74,0.15,1742.87,222.25
+SO-01087,2025-11-24,South,Office Supplies,Paper Ream,4,6.76,0.0,27.04,8.77
+SO-02169,2025-11-25,West,Office Supplies,Paper Ream,5,7.43,0.0,37.15,13.04
+SO-00994,2025-11-25,North,Office Supplies,Folders,8,5.43,0.0,43.44,15.53
+SO-00402,2025-11-25,Central,Technology,Printer,5,232.08,0.0,1160.4,171.29
+SO-01769,2025-11-26,West,Technology,Laptop,7,1079.03,0.0,7553.21,1799.53
+SO-00474,2025-11-26,East,Office Supplies,Folders,1,5.82,0.0,5.82,1.81
+SO-00213,2025-11-26,North,Technology,Keyboard,3,66.73,0.1,180.17,53.42
+SO-00133,2025-11-26,Central,Technology,Router,7,157.77,0.0,1104.39,324.13
+SO-01790,2025-11-26,West,Office Supplies,Paper Ream,1,6.37,0.0,6.37,2.2
+SO-00656,2025-11-26,Central,Technology,Laptop,5,1049.24,0.0,5246.2,943.62
+SO-01410,2025-11-27,West,Technology,Printer,8,216.94,0.05,1648.74,367.45
+SO-02197,2025-11-27,East,Furniture,Office Chair,8,182.59,0.0,1460.72,178.25
+SO-01170,2025-11-27,Central,Furniture,Cabinet,6,311.24,0.1,1680.7,142.94
+SO-01480,2025-11-27,North,Technology,Keyboard,1,57.46,0.1,51.71,15.18
+SO-01379,2025-11-28,East,Office Supplies,Stapler,7,16.4,0.0,114.8,29.83
+SO-00910,2025-11-28,West,Technology,Laptop,3,1064.87,0.0,3194.61,650.03
+SO-01392,2025-11-28,West,Furniture,Cabinet,4,358.59,0.15,1219.21,145.0
+SO-00571,2025-11-28,East,Office Supplies,Pen Set,6,15.71,0.0,94.26,29.42
+SO-00346,2025-11-29,Central,Furniture,Cabinet,7,296.14,0.0,2072.98,438.68
+SO-01779,2025-11-29,Central,Office Supplies,Pen Set,4,13.75,0.0,55.0,12.21
+SO-01949,2025-11-29,North,Technology,Monitor,5,287.37,0.0,1436.85,333.11
+SO-00387,2025-11-29,North,Furniture,Desk,8,350.18,0.1,2521.3,457.51
+SO-01567,2025-11-29,South,Office Supplies,Stapler,4,16.2,0.0,64.8,21.17
+SO-02038,2025-11-29,North,Furniture,Bookshelf,7,228.29,0.05,1518.13,342.95
+SO-01148,2025-11-29,West,Office Supplies,Notebook,3,10.45,0.0,31.35,11.85
+SO-00857,2025-11-29,East,Office Supplies,Paper Ream,4,6.48,0.0,25.92,7.12
+SO-02148,2025-11-30,North,Technology,Printer,1,243.53,0.0,243.53,53.87
+SO-01374,2025-11-30,Central,Furniture,Cabinet,2,240.29,0.0,480.58,80.28
+SO-01677,2025-11-30,South,Office Supplies,Stapler,4,17.57,0.0,70.28,25.03
+SO-02130,2025-11-30,West,Technology,Keyboard,8,52.13,0.05,396.19,61.63
+SO-01167,2025-11-30,South,Technology,Router,5,141.01,0.05,669.8,156.76
+SO-00839,2025-11-30,Central,Office Supplies,Pen Set,7,16.34,0.0,114.38,33.98
+SO-00162,2025-11-30,West,Technology,Router,8,148.58,0.0,1188.64,161.28
+SO-00560,2025-11-30,North,Technology,Monitor,8,320.49,0.1,2307.53,384.2
+SO-00194,2025-12-01,East,Office Supplies,Folders,7,5.37,0.0,37.59,9.87
+SO-01385,2025-12-01,East,Office Supplies,Paper Ream,2,6.28,0.0,12.56,3.32
+SO-00845,2025-12-01,South,Technology,Printer,2,245.29,0.15,416.99,62.33
+SO-02168,2025-12-01,West,Furniture,Desk,7,391.43,0.0,2740.01,534.03
+SO-02050,2025-12-01,South,Technology,Laptop,3,1017.04,0.1,2746.01,369.59
+SO-01448,2025-12-01,North,Technology,Keyboard,3,67.87,0.15,173.07,38.36
+SO-00264,2025-12-02,South,Technology,Monitor,6,336.95,0.05,1920.61,373.4
+SO-01306,2025-12-02,East,Office Supplies,Pen Set,6,12.34,0.05,70.34,22.61
+SO-01111,2025-12-02,North,Office Supplies,Paper Ream,8,7.05,0.05,53.58,16.24
+SO-02123,2025-12-02,Central,Technology,Keyboard,4,66.47,0.0,265.88,58.93
+SO-00726,2025-12-02,North,Office Supplies,Notebook,2,8.53,0.0,17.06,3.14
+SO-00467,2025-12-02,South,Furniture,Cabinet,2,302.0,0.0,604.0,114.98
+SO-00976,2025-12-02,North,Technology,Router,8,140.17,0.0,1121.36,247.16
+SO-01969,2025-12-02,West,Office Supplies,Stapler,1,16.1,0.0,16.1,5.53
+SO-00041,2025-12-03,North,Technology,Printer,2,199.54,0.0,399.08,84.0
+SO-01184,2025-12-03,West,Office Supplies,Pen Set,4,15.59,0.1,56.12,18.64
+SO-01180,2025-12-03,South,Technology,Laptop,5,970.7,0.0,4853.5,953.81
+SO-00400,2025-12-03,Central,Technology,Laptop,7,1034.22,0.0,7239.54,1482.65
+SO-01290,2025-12-03,South,Technology,Printer,7,216.82,0.0,1517.74,347.52
+SO-00299,2025-12-04,Central,Technology,Monitor,5,295.27,0.05,1402.53,332.99
+SO-00021,2025-12-04,East,Technology,Monitor,4,301.35,0.05,1145.13,184.56
+SO-01937,2025-12-04,North,Technology,Keyboard,3,68.01,0.0,204.03,54.55
+SO-00562,2025-12-04,South,Technology,Monitor,7,339.87,0.1,2141.18,625.31
+SO-00082,2025-12-04,South,Office Supplies,Folders,6,6.27,0.0,37.62,12.18
+SO-01242,2025-12-04,West,Furniture,Desk,8,400.81,0.1,2885.83,509.09
+SO-01613,2025-12-05,North,Technology,Monitor,2,300.43,0.1,540.77,143.35
+SO-01666,2025-12-05,North,Technology,Router,2,142.33,0.0,284.66,43.54
+SO-00407,2025-12-05,South,Furniture,Table,4,270.88,0.0,1083.52,256.2
+SO-01746,2025-12-05,West,Technology,Keyboard,1,70.95,0.0,70.95,11.26
+SO-00819,2025-12-05,East,Office Supplies,Pen Set,3,13.45,0.0,40.35,12.12
+SO-00091,2025-12-05,East,Technology,Router,4,140.83,0.05,535.15,123.34
+SO-00860,2025-12-05,West,Furniture,Cabinet,1,326.04,0.05,309.74,60.12
+SO-01135,2025-12-06,West,Furniture,Table,5,280.91,0.05,1334.32,245.63
+SO-01119,2025-12-06,West,Furniture,Table,5,293.05,0.15,1245.46,202.04
+SO-00452,2025-12-06,Central,Office Supplies,Pen Set,2,14.32,0.05,27.21,8.0
+SO-01492,2025-12-06,West,Technology,Keyboard,3,61.64,0.0,184.92,40.69
+SO-01086,2025-12-06,North,Technology,Monitor,8,296.05,0.05,2249.98,429.67
+SO-00230,2025-12-06,West,Office Supplies,Stapler,8,17.13,0.0,137.04,47.9
+SO-00329,2025-12-06,North,Technology,Laptop,8,865.43,0.05,6577.27,1259.2
+SO-00595,2025-12-06,South,Office Supplies,Folders,5,5.8,0.05,27.55,8.87
+SO-00507,2025-12-07,Central,Technology,Laptop,5,1062.48,0.05,5046.78,1293.82
+SO-00851,2025-12-07,South,Technology,Printer,5,213.63,0.0,1068.15,231.74
+SO-01113,2025-12-07,Central,Technology,Laptop,3,924.21,0.0,2772.63,719.8
+SO-01421,2025-12-07,West,Technology,Router,5,122.29,0.05,580.88,91.28
+SO-00171,2025-12-07,Central,Furniture,Table,6,293.0,0.0,1758.0,320.79
+SO-02188,2025-12-07,East,Furniture,Office Chair,6,217.19,0.1,1172.83,271.04
+SO-01018,2025-12-08,West,Technology,Router,3,146.71,0.05,418.12,129.28
+SO-00569,2025-12-08,East,Office Supplies,Folders,2,5.29,0.0,10.58,3.17
+SO-00398,2025-12-08,South,Technology,Printer,8,231.51,0.15,1574.27,326.15
+SO-00514,2025-12-08,East,Technology,Laptop,4,958.29,0.05,3641.5,991.15
+SO-00032,2025-12-08,North,Furniture,Office Chair,1,213.94,0.0,213.94,44.02
+SO-01919,2025-12-08,South,Furniture,Bookshelf,8,267.9,0.0,2143.2,394.26
+SO-00926,2025-12-08,North,Technology,Keyboard,2,66.53,0.05,126.41,28.1
+SO-01082,2025-12-09,North,Office Supplies,Notebook,6,11.2,0.05,63.84,21.4
+SO-00257,2025-12-09,West,Office Supplies,Notebook,8,9.29,0.1,66.89,16.8
+SO-01714,2025-12-09,North,Technology,Laptop,1,1006.99,0.1,906.29,202.97
+SO-01510,2025-12-10,South,Technology,Monitor,2,312.87,0.0,625.74,156.13
+SO-01487,2025-12-10,South,Furniture,Cabinet,2,314.45,0.15,534.56,73.61
+SO-00577,2025-12-10,Central,Furniture,Cabinet,4,317.29,0.1,1142.24,325.61
+SO-01210,2025-12-10,West,Furniture,Office Chair,5,195.79,0.1,881.06,196.6
+SO-01207,2025-12-11,West,Furniture,Cabinet,5,338.86,0.0,1694.3,380.95
+SO-01208,2025-12-11,South,Furniture,Table,8,295.65,0.0,2365.2,230.26
+SO-01003,2025-12-11,East,Technology,Keyboard,8,65.03,0.05,494.23,81.42
+SO-00837,2025-12-11,North,Technology,Router,8,135.2,0.0,1081.6,250.77
+SO-01912,2025-12-11,West,Office Supplies,Paper Ream,1,7.15,0.0,7.15,2.04
+SO-02095,2025-12-11,North,Furniture,Table,6,264.44,0.05,1507.31,262.15
+SO-01947,2025-12-11,South,Technology,Laptop,6,1021.13,0.1,5514.1,932.61
+SO-00362,2025-12-11,West,Technology,Router,1,142.23,0.0,142.23,34.11
+SO-01586,2025-12-12,South,Furniture,Office Chair,5,228.33,0.0,1141.65,243.49
+SO-00201,2025-12-12,South,Technology,Router,1,141.86,0.05,134.77,26.42
+SO-02076,2025-12-12,East,Furniture,Desk,8,394.18,0.0,3153.44,603.72
+SO-01785,2025-12-12,East,Technology,Laptop,7,958.13,0.0,6706.91,1240.91
+SO-00030,2025-12-12,Central,Technology,Router,2,161.13,0.0,322.26,68.58
+SO-01361,2025-12-12,South,Technology,Monitor,8,273.32,0.1,1967.9,323.65
+SO-01996,2025-12-12,Central,Furniture,Bookshelf,3,252.65,0.0,757.95,114.23
+SO-00498,2025-12-13,South,Furniture,Table,4,260.84,0.0,1043.36,125.29
+SO-01257,2025-12-13,West,Technology,Laptop,2,992.47,0.0,1984.94,326.81
+SO-01424,2025-12-13,South,Office Supplies,Pen Set,7,12.61,0.0,88.27,27.98
+SO-01935,2025-12-13,South,Office Supplies,Paper Ream,2,7.38,0.0,14.76,4.2
+SO-01471,2025-12-13,West,Office Supplies,Pen Set,6,15.88,0.05,90.52,22.52
+SO-01106,2025-12-14,West,Furniture,Cabinet,5,345.56,0.0,1727.8,341.32
+SO-00935,2025-12-14,South,Technology,Monitor,1,305.56,0.0,305.56,83.17
+SO-01822,2025-12-14,West,Office Supplies,Stapler,7,14.64,0.0,102.48,30.32
+SO-01959,2025-12-14,West,Technology,Printer,7,222.12,0.0,1554.84,327.07
+SO-01931,2025-12-14,East,Office Supplies,Stapler,2,16.73,0.05,31.79,10.46
+SO-01538,2025-12-14,East,Office Supplies,Notebook,7,10.08,0.0,70.56,20.6
+SO-00621,2025-12-14,South,Technology,Monitor,4,281.17,0.15,955.98,186.68
+SO-01668,2025-12-14,West,Furniture,Office Chair,6,190.56,0.1,1029.02,224.57
+SO-02087,2025-12-15,East,Technology,Keyboard,8,55.51,0.0,444.08,108.92
+SO-00916,2025-12-15,Central,Technology,Monitor,4,271.1,0.0,1084.4,202.07
+SO-00502,2025-12-15,South,Furniture,Cabinet,1,318.57,0.05,302.64,58.35
+SO-00137,2025-12-15,South,Technology,Laptop,2,1009.74,0.05,1918.51,368.85
+SO-02128,2025-12-15,East,Office Supplies,Stapler,4,18.15,0.0,72.6,27.34
+SO-01926,2025-12-15,West,Furniture,Cabinet,8,290.35,0.1,2090.52,307.49
+SO-00166,2025-12-15,Central,Technology,Keyboard,8,67.17,0.1,483.62,82.37
+SO-01259,2025-12-16,Central,Technology,Laptop,3,1083.48,0.1,2925.4,687.39
+SO-02185,2025-12-16,West,Furniture,Bookshelf,3,230.72,0.0,692.16,111.74
+SO-01611,2025-12-16,Central,Furniture,Bookshelf,2,243.02,0.0,486.04,100.36
+SO-00834,2025-12-16,North,Office Supplies,Paper Ream,8,7.3,0.0,58.4,19.04
+SO-01723,2025-12-16,North,Technology,Laptop,3,989.8,0.0,2969.4,656.85
+SO-01673,2025-12-17,West,Office Supplies,Stapler,4,16.48,0.0,65.92,23.06
+SO-01539,2025-12-17,South,Furniture,Desk,3,379.83,0.0,1139.49,230.58
+SO-00094,2025-12-17,East,Furniture,Cabinet,6,276.8,0.15,1411.68,268.16
+SO-00246,2025-12-17,South,Office Supplies,Pen Set,3,14.34,0.15,36.57,12.4
+SO-00139,2025-12-17,West,Furniture,Office Chair,6,212.19,0.0,1273.14,217.91
+SO-00955,2025-12-18,West,Office Supplies,Stapler,2,15.58,0.1,28.04,8.06
+SO-00797,2025-12-18,Central,Technology,Laptop,3,1002.91,0.0,3008.73,723.21
+SO-00979,2025-12-18,North,Office Supplies,Stapler,4,16.84,0.0,67.36,20.16
+SO-01347,2025-12-18,Central,Furniture,Office Chair,3,203.85,0.1,550.4,88.05
+SO-01770,2025-12-18,East,Furniture,Office Chair,7,210.19,0.0,1471.33,116.06
+SO-01609,2025-12-18,West,Furniture,Cabinet,1,338.3,0.0,338.3,67.58
+SO-01189,2025-12-19,West,Technology,Printer,8,197.62,0.0,1580.96,401.66
+SO-01287,2025-12-19,South,Office Supplies,Stapler,3,17.28,0.05,49.25,12.6
+SO-00948,2025-12-19,East,Technology,Keyboard,8,68.25,0.0,546.0,108.39
+SO-01974,2025-12-19,West,Technology,Laptop,5,940.29,0.1,4231.3,1257.1
+SO-02171,2025-12-19,North,Office Supplies,Notebook,8,9.15,0.05,69.54,20.31
+SO-00382,2025-12-19,North,Furniture,Table,8,296.14,0.1,2132.21,300.93
+SO-02132,2025-12-19,West,Office Supplies,Folders,8,6.3,0.1,45.36,14.0
+SO-02170,2025-12-20,Central,Furniture,Office Chair,7,210.53,0.05,1400.02,301.92
+SO-00215,2025-12-20,South,Technology,Laptop,7,912.57,0.0,6387.99,1744.85
+SO-00961,2025-12-20,South,Furniture,Desk,3,428.19,0.05,1220.34,237.01
+SO-01110,2025-12-20,North,Furniture,Table,3,259.5,0.05,739.58,83.28
+SO-01399,2025-12-21,East,Furniture,Office Chair,1,174.54,0.0,174.54,28.85
+SO-01168,2025-12-21,South,Furniture,Cabinet,6,267.68,0.1,1445.47,285.93
+SO-00195,2025-12-21,South,Furniture,Desk,7,378.4,0.05,2516.36,510.37
+SO-01754,2025-12-21,North,Technology,Monitor,7,281.13,0.05,1869.51,296.57
+SO-00317,2025-12-21,South,Furniture,Table,8,249.85,0.1,1798.92,364.47
+SO-00492,2025-12-22,West,Office Supplies,Notebook,5,11.73,0.0,58.65,17.65
+SO-01577,2025-12-22,South,Furniture,Desk,8,360.54,0.0,2884.32,316.34
+SO-00681,2025-12-22,West,Office Supplies,Paper Ream,8,6.43,0.0,51.44,16.13
+SO-00650,2025-12-23,North,Office Supplies,Paper Ream,2,6.6,0.1,11.88,3.36
+SO-02029,2025-12-23,South,Furniture,Table,3,282.36,0.0,847.08,74.03
+SO-01284,2025-12-23,Central,Office Supplies,Stapler,7,15.04,0.0,105.28,32.96
+SO-01523,2025-12-23,North,Technology,Laptop,5,1229.74,0.0,6148.7,1230.89
+SO-01035,2025-12-23,East,Furniture,Table,5,268.96,0.0,1344.8,107.59
+SO-01209,2025-12-24,Central,Office Supplies,Stapler,5,15.09,0.1,67.9,20.25
+SO-00921,2025-12-24,Central,Office Supplies,Paper Ream,6,7.52,0.1,40.61,15.11
+SO-01042,2025-12-25,West,Office Supplies,Notebook,8,9.76,0.0,78.08,28.5
+SO-01472,2025-12-25,West,Office Supplies,Stapler,7,19.22,0.15,114.36,30.87
+SO-01418,2025-12-25,South,Technology,Router,8,122.7,0.1,883.44,162.3
+SO-01157,2025-12-25,Central,Technology,Printer,6,200.12,0.0,1200.72,264.86
+SO-01850,2025-12-25,West,Furniture,Cabinet,6,337.55,0.05,1924.04,307.53
+SO-01929,2025-12-26,West,Technology,Keyboard,7,67.74,0.05,450.47,112.86
+SO-00156,2025-12-26,West,Technology,Keyboard,7,57.61,0.0,403.27,94.06
+SO-00864,2025-12-26,North,Furniture,Cabinet,8,326.73,0.0,2613.84,367.24
+SO-00290,2025-12-26,West,Technology,Laptop,5,1056.07,0.0,5280.35,1026.17
+SO-02075,2025-12-26,Central,Furniture,Office Chair,4,203.41,0.0,813.64,128.67
+SO-00261,2025-12-26,South,Office Supplies,Notebook,3,10.34,0.0,31.02,8.75
+SO-01258,2025-12-26,North,Office Supplies,Pen Set,8,15.02,0.0,120.16,27.31
+SO-00305,2025-12-27,North,Office Supplies,Stapler,4,15.32,0.05,58.22,16.02
+SO-02088,2025-12-27,South,Office Supplies,Stapler,7,14.56,0.0,101.92,26.46
+SO-01675,2025-12-27,North,Furniture,Desk,8,357.22,0.15,2429.1,490.47
+SO-01195,2025-12-27,North,Technology,Keyboard,8,63.06,0.0,504.48,128.33
+SO-01526,2025-12-27,East,Office Supplies,Notebook,5,10.72,0.15,45.56,12.66
+SO-00134,2025-12-27,Central,Technology,Router,4,140.54,0.05,534.05,120.29
+SO-02068,2025-12-27,North,Technology,Laptop,8,1086.67,0.05,8258.69,2167.42
+SO-01107,2025-12-27,Central,Furniture,Cabinet,1,330.39,0.05,313.87,51.9
+SO-01270,2025-12-27,South,Technology,Monitor,2,320.1,0.0,640.2,112.38
+SO-01176,2025-12-28,East,Technology,Monitor,5,326.22,0.05,1549.54,330.22
+SO-00695,2025-12-28,East,Technology,Keyboard,2,53.69,0.0,107.38,23.46
+SO-00327,2025-12-28,Central,Office Supplies,Paper Ream,1,6.72,0.0,6.72,2.21
+SO-01202,2025-12-28,North,Office Supplies,Paper Ream,1,6.02,0.0,6.02,1.69
+SO-02155,2025-12-28,Central,Office Supplies,Paper Ream,2,7.64,0.05,14.52,4.6
+SO-01625,2025-12-28,West,Technology,Router,1,151.92,0.0,151.92,32.22
+SO-00789,2025-12-28,Central,Technology,Printer,5,230.95,0.0,1154.75,170.52
+SO-01383,2025-12-29,South,Furniture,Bookshelf,4,236.4,0.05,898.32,190.52
+SO-01889,2025-12-29,North,Office Supplies,Pen Set,3,16.74,0.0,50.22,18.39
+SO-01648,2025-12-29,South,Furniture,Bookshelf,2,276.14,0.15,469.44,67.78
+SO-00157,2025-12-29,East,Office Supplies,Pen Set,7,15.84,0.0,110.88,42.33
+SO-01474,2025-12-29,Central,Technology,Printer,1,260.4,0.1,234.36,44.44
+SO-00642,2025-12-29,South,Office Supplies,Paper Ream,5,7.18,0.0,35.9,10.01
+SO-01960,2025-12-29,West,Furniture,Desk,7,387.62,0.1,2442.01,606.95
+SO-02081,2025-12-29,North,Technology,Keyboard,8,69.38,0.05,527.29,104.4
+SO-01595,2025-12-30,South,Technology,Keyboard,2,69.42,0.1,124.96,24.55
+SO-01173,2025-12-30,West,Office Supplies,Pen Set,5,14.41,0.1,64.84,18.77
+SO-01462,2025-12-30,West,Furniture,Cabinet,5,316.99,0.0,1584.95,261.03
+SO-00445,2025-12-30,South,Technology,Keyboard,6,67.91,0.15,346.34,86.33
+SO-00812,2025-12-30,East,Technology,Router,3,142.85,0.0,428.55,76.37
+SO-01802,2025-12-30,West,Technology,Laptop,6,1066.33,0.05,6078.08,1144.09
+SO-01020,2025-12-30,East,Technology,Monitor,8,289.94,0.0,2319.52,548.66
+SO-01813,2025-12-30,West,Office Supplies,Folders,8,6.39,0.0,51.12,16.92
+SO-00386,2025-12-30,East,Technology,Laptop,2,1109.12,0.0,2218.24,546.75
+SO-00895,2025-12-30,Central,Office Supplies,Stapler,1,15.91,0.0,15.91,5.59
+SO-01830,2025-12-31,North,Technology,Monitor,2,323.22,0.0,646.44,142.12
+SO-00731,2025-12-31,Central,Technology,Router,2,162.59,0.15,276.4,52.11
+SO-00593,2025-12-31,South,Technology,Keyboard,2,62.34,0.15,105.98,21.29
+SO-01853,2025-12-31,West,Office Supplies,Paper Ream,8,6.45,0.05,49.02,12.37
+SO-00339,2025-12-31,East,Technology,Router,3,148.45,0.0,445.35,120.19
